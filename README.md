@@ -1,5 +1,8 @@
 # Cinema Website
 
+[![Frontend](https://github.com/lisovskyi-arsenii/cinema_website/actions/workflows/frontend.yml/badge.svg)](https://github.com/lisovskyi-arsenii/cinema_website/actions/workflows/frontend.yml)
+[![Backend](https://github.com/lisovskyi-arsenii/cinema_website/actions/workflows/backend.yml/badge.svg)](https://github.com/lisovskyi-arsenii/cinema_website/actions/workflows/backend.yml)
+
 A single-page cinema website: films, halls, schedule, online ticket booking and film reviews.
 Course project in web development. The user interface is in Ukrainian.
 
@@ -93,8 +96,6 @@ pnpm install
 pnpm dev                 # http://localhost:5173, /api and OAuth paths are proxied to the backend
 ```
 
-If pnpm stops with `ERR_PNPM_IGNORED_BUILDS`, review the listed package with `pnpm approve-builds`.
-
 ### 3. Demo content (optional)
 
 Adds invented viewers (`@example.com`), reviews and ticket purchases through the public API.
@@ -115,6 +116,17 @@ DEMO_PASSWORD=<8-16 characters> node scripts/demo-data.mjs http://localhost:8080
 | `cd backend && make test` | backend tests on Testcontainers (needs Docker) |
 | `cd backend && make jar` | executable jar |
 | `cd backend && make build-prod` | native Docker image |
+
+## Continuous integration
+
+GitHub Actions runs on every push to `main` and on pull requests that touch the part concerned.
+
+| Workflow | Steps |
+|---|---|
+| [Frontend](.github/workflows/frontend.yml) | frozen install, ESLint, tests, type check and production build |
+| [Backend](.github/workflows/backend.yml) | tests on Testcontainers, executable jar; the test report is kept if they fail |
+
+The native image is not built in CI; Render builds it during deployment.
 
 ## API
 
