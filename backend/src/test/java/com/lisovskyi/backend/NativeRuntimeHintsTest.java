@@ -1,6 +1,7 @@
 package com.lisovskyi.backend;
 
 import com.lisovskyi.backend.review.internal.repository.RatingRow;
+import com.lisovskyi.backend.shared.runtime_hints.NativeRuntimeHints;
 import com.lisovskyi.backend.shared.security.SecurityOidcUser;
 import com.lisovskyi.backend.shared.security.SecurityUser;
 import org.junit.jupiter.api.BeforeEach;

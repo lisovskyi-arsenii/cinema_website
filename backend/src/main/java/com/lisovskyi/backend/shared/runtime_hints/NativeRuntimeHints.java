@@ -1,4 +1,4 @@
-package com.lisovskyi.backend;
+package com.lisovskyi.backend.shared.runtime_hints;
 
 import com.lisovskyi.backend.review.internal.repository.RatingRow;
 import com.lisovskyi.backend.shared.security.SecurityOidcUser;
@@ -13,8 +13,9 @@ import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
 
 import java.io.IOException;
 import java.io.UncheckedIOException;
+import java.util.UUID;
 
-class NativeRuntimeHints implements RuntimeHintsRegistrar {
+public class NativeRuntimeHints implements RuntimeHintsRegistrar {
 
     private static final String JJWT_ROOT = "io/jsonwebtoken/";
     private static final String CLASS_SUFFIX = ".class";
@@ -28,6 +29,7 @@ class NativeRuntimeHints implements RuntimeHintsRegistrar {
         hints.reflection().registerType(SecurityOidcUser.class, MemberCategory.INVOKE_PUBLIC_METHODS);
         // created by name from the JPQL "SELECT new ..." query
         hints.reflection().registerType(RatingRow.class, MemberCategory.INVOKE_DECLARED_CONSTRUCTORS);
+        hints.reflection().registerType(UUID[].class);
     }
 
     // jjwt instantiates its implementation classes by name and ships no native-image metadata
