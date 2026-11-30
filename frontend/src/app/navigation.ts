@@ -48,9 +48,6 @@ export const CINEMA_MENU: MenuItem[] = [
   { label: 'Галерея', to: '/cinema/gallery' },
 ]
 
-/** The home page and the cinema section use the whole window; other pages keep a reading column. */
-export const isWidePage = (pathname: string): boolean => pathname === '/' || /^\/cinema(\/|$)/.test(pathname)
-
 export const CRUMB_LABELS: Record<string, string> = {
   movies: 'Афіша',
   schedule: 'Розклад',

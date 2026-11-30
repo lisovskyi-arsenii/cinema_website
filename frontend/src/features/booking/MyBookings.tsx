@@ -20,7 +20,7 @@ export function MyBookings() {
       {bookings.length === 0 ? (
         <p>Ви ще нічого не купували.</p>
       ) : (
-        <ul className="list">
+        <ul className="list tickets">
           {bookings.map((booking) => (
             <li key={booking.id} className="list__row list__row--top">
               <span>

@@ -10,9 +10,11 @@ export default function ProfilePage() {
   }
 
   return (
-    <div className="stack">
-      <h1>{user.name}</h1>
-      <p>{user.email}</p>
+    <div className="profile">
+      <header className="profile__user">
+        <h1>{user.name}</h1>
+        <p>{user.email}</p>
+      </header>
       <MyBookings />
     </div>
   )

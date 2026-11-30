@@ -1,5 +1,27 @@
 @use '../abstracts' as *;
 
+.contacts-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $space;
+  align-items: start;
+
+  // desktop: the details beside a map as tall as the window allows
+  @include from($breakpoint-desktop) {
+    grid-template-columns: minmax(18rem, 24rem) minmax(0, 1fr);
+
+    > h1 {
+      grid-column: 1 / -1;
+      margin: 0;
+    }
+
+    .map {
+      height: calc(100dvh - 15rem);
+      min-height: 24rem;
+    }
+  }
+}
+
 .contacts {
   font-style: normal;
 

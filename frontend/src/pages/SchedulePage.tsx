@@ -42,21 +42,23 @@ export default function SchedulePage() {
       {error && <ErrorState error={error} onRetry={() => { void screenings.refetch(); void movies.refetch() }} />}
       {screenings.data?.length === 0 && <p>На цей день сеансів немає.</p>}
 
-      {screenings.data && movies.data && groupByMovie(screenings.data).map(([movieId, daily], index) => {
-        const movie = moviesById.get(movieId)
-        return (
-          <article key={movieId} className="schedule-row">
-            <div className="schedule-row__poster">
-              <Poster src={movie?.posterUrl ?? null} title={movie?.title ?? 'Фільм'} width={100} height={150} sizes="80px" priority={index < 3} />
-            </div>
-            <div className="stack">
-              <h3><Link to={`/movies/${movieId}`}>{movie?.title ?? `Фільм №${movieId}`}</Link></h3>
-              {movie && <p className="muted">{movie.genres.join(' · ')} · {movie.durationMin} хв</p>}
-              <ScreeningTimes screenings={daily} />
-            </div>
-          </article>
-        )
-      })}
+      <div className="schedule-list">
+        {screenings.data && movies.data && groupByMovie(screenings.data).map(([movieId, daily], index) => {
+          const movie = moviesById.get(movieId)
+          return (
+            <article key={movieId} className="schedule-row">
+              <div className="schedule-row__poster">
+                <Poster src={movie?.posterUrl ?? null} title={movie?.title ?? 'Фільм'} width={100} height={150} sizes="(min-width: 64rem) 112px, 80px" priority={index < 3} />
+              </div>
+              <div className="stack">
+                <h3><Link to={`/movies/${movieId}`}>{movie?.title ?? `Фільм №${movieId}`}</Link></h3>
+                {movie && <p className="muted">{movie.genres.join(' · ')} · {movie.durationMin} хв</p>}
+                <ScreeningTimes screenings={daily} />
+              </div>
+            </article>
+          )
+        })}
+      </div>
     </div>
   )
 }

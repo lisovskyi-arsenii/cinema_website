@@ -1,4 +1,5 @@
 import { Navigate, useSearchParams } from 'react-router'
+import { AuthLayout } from '../components/AuthLayout'
 import { safeRedirectPath } from '../features/auth/redirect'
 import { LoginForm } from '../features/auth/LoginForm'
 import { useCurrentUser } from '../features/auth/useAuth'
@@ -12,5 +13,9 @@ export default function LoginPage() {
   if (user) {
     return <Navigate to={safeRedirectPath(params.get('from'))} replace />
   }
-  return <LoginForm />
+  return (
+    <AuthLayout>
+      <LoginForm />
+    </AuthLayout>
+  )
 }

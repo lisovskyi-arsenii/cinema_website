@@ -60,17 +60,10 @@
   }
 
   &__inner {
+    // the content takes all the width the window offers
     width: 100%;
-    max-width: $content-width;
-    margin: 0 auto;
     padding: $space * 1.25 $space $space * 3;
     min-width: 0;
-  }
-
-  // the content and the breadcrumbs take all the width the window offers
-  &--wide &__inner,
-  &--wide .breadcrumbs ol {
-    max-width: none;
   }
 }
 

@@ -23,7 +23,7 @@ function MovieSchedule({ movieId }: Readonly<{ movieId: number }>) {
   if (screenings.length === 0) return <p>Найближчими днями сеансів немає.</p>
 
   return (
-    <div className="stack">
+    <div className="stack screening-days">
       {groupByDay(screenings).map(([day, daily]) => (
         <div key={day}>
           <h3 className="day-title">{formatDayLong(day)}</h3>
@@ -45,30 +45,32 @@ export default function MovieDetailsPage() {
   if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
 
   return (
-    <article className="stack stack--large">
+    <article className="movie-page">
       <div className="movie-details">
         <div className="movie-details__poster">
-          <Poster src={movie.posterUrl} title={movie.title} width={600} height={900} priority sizes="(max-width: 52rem) 60vw, 272px" />
+          <Poster src={movie.posterUrl} title={movie.title} width={600} height={900} priority sizes="(max-width: 52rem) 60vw, (max-width: 100rem) 272px, 352px" />
         </div>
-        <div className="stack">
-          <h1>{movie.title}</h1>
-          <ul className="chips">
-            <li>{AGE_LABELS[movie.ageRating]}</li>
-            <li>{movie.durationMin} хв</li>
-            <li>{STATUS_LABELS[movie.status]}</li>
-            {movie.genres.map((genre) => <li key={genre}>{genre}</li>)}
-          </ul>
-          <Rating value={movie.averageRating} count={movie.reviewCount} />
-          {movie.releaseDate && <p className="muted">Прем’єра: {new Date(movie.releaseDate).toLocaleDateString('uk-UA', { dateStyle: 'long' })}</p>}
-          <p>{movie.description}</p>
-          <ShareButtons title={movie.title} />
+        <div className="stack stack--large">
+          <div className="stack">
+            <h1>{movie.title}</h1>
+            <ul className="chips">
+              <li>{AGE_LABELS[movie.ageRating]}</li>
+              <li>{movie.durationMin} хв</li>
+              <li>{STATUS_LABELS[movie.status]}</li>
+              {movie.genres.map((genre) => <li key={genre}>{genre}</li>)}
+            </ul>
+            <Rating value={movie.averageRating} count={movie.reviewCount} />
+            {movie.releaseDate && <p className="muted">Прем’єра: {new Date(movie.releaseDate).toLocaleDateString('uk-UA', { dateStyle: 'long' })}</p>}
+            <p>{movie.description}</p>
+            <ShareButtons title={movie.title} />
+          </div>
+
+          <section aria-labelledby="schedule-title">
+            <h2 id="schedule-title">Сеанси</h2>
+            <MovieSchedule movieId={movieId} />
+          </section>
         </div>
       </div>
-
-      <section aria-labelledby="schedule-title">
-        <h2 id="schedule-title">Сеанси</h2>
-        <MovieSchedule movieId={movieId} />
-      </section>
 
       <section aria-labelledby="reviews-title" className="stack">
         <h2 id="reviews-title">Відгуки</h2>

@@ -1,8 +1,8 @@
 @use '../abstracts' as *;
 
 .main-menu {
-  flex: 1;
-  min-width: 0;
+  // never narrower than its items: on a tight header the user menu wraps instead of overlapping
+  flex: 1 0 auto;
 
   &__burger {
     display: none;

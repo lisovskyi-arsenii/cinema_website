@@ -6,6 +6,25 @@
   grid-template-columns: minmax(0, 1fr);
   gap: $space * 1.25;
 
+  // desktop: the total and the button stay beside the seat map while it scrolls
+  @include from($breakpoint-desktop) {
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 22rem);
+    align-items: start;
+
+    > header,
+    > .banner {
+      grid-column: 1 / -1;
+    }
+
+    .booking__checkout {
+      @include surface;
+      position: sticky;
+      top: 0;
+      max-width: none;
+      padding: $space;
+    }
+  }
+
   // on mobile the total and the button stick to the bottom of the screen
   &__checkout {
     display: grid;
@@ -81,6 +100,12 @@
   @include below($breakpoint-phone) {
     width: 2rem;
     height: 2rem;
+  }
+
+  // seats grow with the window, limited by its height so that the whole hall stays visible
+  @include from($breakpoint-desktop) {
+    width: clamp(2.25rem, min(2.6vw, 5.2vh), 3.5rem);
+    height: clamp(2.25rem, min(2.6vw, 5.2vh), 3.5rem);
   }
 
   &:hover:not(:disabled):not(.seat--selected) {

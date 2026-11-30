@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+.auth {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+
+  // not displayed on narrow screens, so the browser does not download the picture there
+  &__photo {
+    display: none;
+  }
+
+  @include from($breakpoint-desktop) {
+    grid-template-columns: minmax(0, 1fr) minmax(26rem, 34%);
+    gap: $space * 1.5;
+    min-height: calc(100dvh - 12rem);
+
+    &__photo {
+      display: block;
+      border-radius: $radius * 1.5;
+      background: url('/images/hero/1.jpg') center / cover;
+    }
+
+    &__panel {
+      @include surface;
+      display: grid;
+      align-content: center;
+      justify-content: center;
+      grid-template-columns: minmax(0, 24rem);
+      padding: $space * 2;
+    }
+  }
+}

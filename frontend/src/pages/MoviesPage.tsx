@@ -7,15 +7,32 @@ import { MovieFilters } from '../features/movies/MovieFilters'
 import { useMovieList } from '../features/movies/useMovieList'
 import { useMovies } from '../hooks/useCatalog'
 import { usePageTitle } from '../hooks/usePageTitle'
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 
 export default function MoviesPage() {
   usePageTitle('Афіша')
   const { data: movies, isPending, error, refetch } = useMovies()
 
-  if (isPending) return <MovieGridSkeleton />
+  if (isPending) {
+    // same frame as the loaded page, so nothing moves when the movies arrive
+    return (
+      <CatalogueFrame filters={<div className="filters skeleton" aria-hidden />}>
+        <MovieGridSkeleton />
+      </CatalogueFrame>
+    )
+  }
   if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
   return <MovieCatalogue movies={movies} />
+}
+
+function CatalogueFrame({ filters, children }: Readonly<{ filters: ReactNode; children: ReactNode }>) {
+  return (
+    <div className="catalogue">
+      <h1>Афіша</h1>
+      {filters}
+      <div className="catalogue__results stack">{children}</div>
+    </div>
+  )
 }
 
 function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovieList>[0] }>) {
@@ -29,10 +46,9 @@ function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovi
   }
 
   return (
-    <div className="stack">
-      <h1>Афіша</h1>
-      <MovieFilters key={resetCount} filters={filters} genres={genres} onChange={update} onReset={resetFilters} />
-
+    <CatalogueFrame
+      filters={<MovieFilters key={resetCount} filters={filters} genres={genres} onChange={update} onReset={resetFilters} />}
+    >
       <p className="muted" aria-live="polite">{total} {total === 1 ? 'фільм' : 'фільмів'}</p>
 
       {items.length === 0 ? (
@@ -47,6 +63,6 @@ function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovi
       )}
 
       <Pagination page={filters.page} pageCount={pageCount} onChange={(page) => update({ page: String(page) })} />
-    </div>
+    </CatalogueFrame>
   )
 }

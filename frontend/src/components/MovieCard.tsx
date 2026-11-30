@@ -4,7 +4,7 @@ import { usePrefetchMovie } from '../hooks/usePrefetchMovie'
 import type { Movie } from '../types/api'
 import { Poster } from './Poster'
 
-const CARD_SIZES = '(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 190px'
+const CARD_SIZES = '(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw'
 
 interface MovieCardProps {
   movie: Movie

@@ -9,11 +9,65 @@
   padding: $space;
 }
 
+// Catalogue: search and filters on top, movies below across the whole width.
+// A flex column, not a grid: a sticky grid item can't leave its own row.
+.catalogue {
+  display: flex;
+  flex-direction: column;
+  gap: $space;
+
+  .filters.skeleton {
+    min-height: 14rem;
+  }
+
+  // the search stays in view while the list scrolls; on phones it would cover the screen
+  @include from($breakpoint-tablet) {
+    .filters {
+      position: sticky;
+      top: 0;
+      z-index: 5; // above the labels drawn on the posters
+      box-shadow: $shadow-raised;
+    }
+
+    .filters.skeleton {
+      min-height: 5.5rem;
+    }
+  }
+
+  // a page of ten movies makes two full rows
+  @include from($breakpoint-desktop) {
+    .movie-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+}
+
+// Movie page: details on the left, reviews beside them on large screens
+.movie-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $space * 2.5;
+  align-items: start;
+
+  @include from($breakpoint-large) {
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, 28%);
+    gap: $space * 2;
+
+    .form {
+      max-width: none;
+    }
+  }
+}
+
 .movie-details {
   display: grid;
   grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
   gap: $space * 2;
   align-items: start;
+
+  @include from($breakpoint-wide) {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+  }
 
   &__poster .poster {
     border-radius: $radius;

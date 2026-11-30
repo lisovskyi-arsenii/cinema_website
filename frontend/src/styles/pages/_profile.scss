@@ -1,0 +1,40 @@
+@use '../abstracts' as *;
+
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $space;
+  align-items: start;
+
+  &__user {
+    display: grid;
+    gap: $space;
+    overflow-wrap: anywhere;
+  }
+
+  // desktop: the user on the left, tickets as cards in the remaining space
+  @include from($breakpoint-desktop) {
+    grid-template-columns: 18rem minmax(0, 1fr);
+
+    &__user {
+      @include surface;
+      gap: 0.25rem;
+      padding: $space * 1.25;
+
+      p {
+        margin: 0;
+      }
+    }
+
+    .tickets {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+      gap: $space;
+
+      .list__row {
+        @include surface;
+        padding: $space;
+      }
+    }
+  }
+}
