@@ -7,14 +7,18 @@ services:
     plan: free
     region: frankfurt # next to the Neon database (eu-central-1)
     rootDir: backend
-    dockerfilePath: ./Dockerfile.jvm
+    dockerfilePath: ./Dockerfile.native # GraalVM native binary: starts fast and needs little memory
     dockerContext: .
     healthCheckPath: /api/v1/me # answers without touching the database
     envVars:
       - key: SERVER_PORT
         value: "10000"
-      - key: JAVA_TOOL_OPTIONS # the free plan has 512 MB of memory
-        value: -Xmx256m -XX:+UseSerialGC
+      # Render passes these to the Dockerfile as build arguments: its builder has 2 CPUs and 8 GB,
+      # and compiling on more threads than that needs more memory
+      - key: BUILD_WORKERS
+        value: "2"
+      - key: MEM_PERCENT
+        value: "75"
       - key: JWT_SIGNING_KEY
         generateValue: true
       - key: DB_URL # jdbc:postgresql://<host>/<database>?sslmode=require&channelBinding=require
