@@ -1,0 +1,51 @@
+{
+ "cinema-gallery": {
+  "median": {
+   "score": 95,
+   "FCP": 753,
+   "LCP": 3004,
+   "CLS": 0.019,
+   "TBT": 4,
+   "SpeedIndex": 753,
+   "transferKB": 532
+  },
+  "runs": [
+   {
+    "score": 95,
+    "FCP": 754,
+    "LCP": 3006,
+    "CLS": 0.019,
+    "TBT": 10,
+    "SpeedIndex": 770,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 753,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 4,
+    "SpeedIndex": 753,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 752,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

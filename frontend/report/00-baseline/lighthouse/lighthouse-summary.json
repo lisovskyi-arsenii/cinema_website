@@ -1,0 +1,85 @@
+{
+ "home": {
+  "median": {
+   "score": 80,
+   "FCP": 753,
+   "LCP": 4203,
+   "CLS": 0.005,
+   "TBT": 1,
+   "SpeedIndex": 6706,
+   "transferKB": 652
+  },
+  "runs": [
+   {
+    "score": 80,
+    "FCP": 753,
+    "LCP": 4204,
+    "CLS": 0.005,
+    "TBT": 1,
+    "SpeedIndex": 6709,
+    "transferKB": 652,
+    "lcpElement": "<img sizes=\\\"100vw\\\" alt=\\\"Попкорн\\\" width=\\\"1600\\\" height=\\\"640\\\" loading=\\\"lazy\\\" fetchpriority=\\\"auto\\\" decoding=\\\"async\\\" srcset=\\\"/images/hero/2-sm.jpg 800w, /images/hero",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 80,
+    "FCP": 754,
+    "LCP": 4131,
+    "CLS": 0.005,
+    "TBT": 6,
+    "SpeedIndex": 6727,
+    "transferKB": 652,
+    "lcpElement": "<img sizes=\\\"100vw\\\" alt=\\\"Попкорн\\\" width=\\\"1600\\\" height=\\\"640\\\" loading=\\\"lazy\\\" fetchpriority=\\\"auto\\\" decoding=\\\"async\\\" srcset=\\\"/images/hero/2-sm.jpg 800w, /images/hero",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 80,
+    "FCP": 752,
+    "LCP": 4128,
+    "CLS": 0.005,
+    "TBT": 1,
+    "SpeedIndex": 6672,
+    "transferKB": 652,
+    "lcpElement": "<img sizes=\\\"100vw\\\" alt=\\\"Попкорн\\\" width=\\\"1600\\\" height=\\\"640\\\" loading=\\\"lazy\\\" fetchpriority=\\\"auto\\\" decoding=\\\"async\\\" srcset=\\\"/images/hero/2-sm.jpg 800w, /images/hero",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 80,
+    "FCP": 753,
+    "LCP": 4204,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 6682,
+    "transferKB": 652,
+    "lcpElement": "<img sizes=\\\"100vw\\\" alt=\\\"Попкорн\\\" width=\\\"1600\\\" height=\\\"640\\\" loading=\\\"lazy\\\" fetchpriority=\\\"auto\\\" decoding=\\\"async\\\" srcset=\\\"/images/hero/2-sm.jpg 800w, /images/hero",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 54
+   },
+   {
+    "score": 80,
+    "FCP": 752,
+    "LCP": 4203,
+    "CLS": 0.005,
+    "TBT": 5,
+    "SpeedIndex": 6706,
+    "transferKB": 652,
+    "lcpElement": "<img sizes=\\\"100vw\\\" alt=\\\"Попкорн\\\" width=\\\"1600\\\" height=\\\"640\\\" loading=\\\"lazy\\\" fetchpriority=\\\"auto\\\" decoding=\\\"async\\\" srcset=\\\"/images/hero/2-sm.jpg 800w, /images/hero",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   }
+  ]
+ }
+}

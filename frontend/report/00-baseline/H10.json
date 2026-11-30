@@ -1,0 +1,249 @@
+{
+ "scenario": "H10",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "secondVisitRequests": {
+   "median": 35,
+   "runs": [
+    35
+   ]
+  },
+  "secondVisitKB": {
+   "median": 4.8,
+   "runs": [
+    4.8
+   ]
+  }
+ },
+ "runs": [
+  {
+   "metrics": {
+    "secondVisitRequests": 35,
+    "secondVisitKB": 4.8
+   },
+   "detail": {
+    "second": [
+     {
+      "url": "/",
+      "status": 200,
+      "fromCache": false,
+      "bytes": 127,
+      "cacheControl": "no-cache"
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/api/v1/movies",
+      "status": 200,
+      "fromCache": true,
+      "bytes": 0,
+      "cacheControl": "max-age=60, public"
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/assets/HomePage-B58NHY8p.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/MovieCard-Bvy6sZLZ.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 179
+     },
+     {
+      "url": "/api/v1/me",
+      "status": 204,
+      "fromCache": false,
+      "bytes": 267,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate"
+     },
+     {
+      "url": "/favicon.svg",
+      "status": 200,
+      "fromCache": false,
+      "bytes": 127,
+      "cacheControl": "no-cache"
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "status": 401,
+      "fromCache": false,
+      "bytes": 0,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate"
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "status": 304,
+      "fromCache": false,
+      "bytes": 127
+     }
+    ]
+   }
+  }
+ ]
+}

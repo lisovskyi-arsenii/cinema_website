@@ -26,7 +26,7 @@ Course project in web development. The user interface is in Ukrainian.
 | Frontend | React 19 (React Compiler), TypeScript, Vite, React Router, TanStack Query, Sass, Leaflet, Vitest, ESLint |
 | Backend | Java 25, Spring Boot 4.2, Spring Data JPA, Spring Security (OAuth2, JWT), Flyway |
 | Database | PostgreSQL ([Neon](https://neon.tech) in production, Docker locally) |
-| Deployment | Vercel (frontend), Render (backend, GraalVM native image) |
+| Deployment | Vercel (frontend), Render (backend: GraalVM native image built by GitHub Actions) |
 
 ## Project structure
 
@@ -117,6 +117,10 @@ DEMO_PASSWORD=<8-16 characters> node scripts/demo-data.mjs http://localhost:8080
 | `cd backend && make jar` | executable jar |
 | `cd backend && make build-prod` | native Docker image |
 
+## Performance audit
+
+Measurements, fixes (one commit each) and evidence: [frontend/report/REPORT.md](frontend/report/REPORT.md) (in Ukrainian).
+
 ## Continuous integration
 
 GitHub Actions runs on every push to `main` and on pull requests that touch the part concerned.
@@ -125,8 +129,7 @@ GitHub Actions runs on every push to `main` and on pull requests that touch the 
 |---|---|
 | [Frontend](.github/workflows/frontend.yml) | frozen install, ESLint, tests, type check and production build |
 | [Backend](.github/workflows/backend.yml) | tests on Testcontainers, executable jar; the test report is kept if they fail |
-
-The native image is not built in CI; Render builds it during deployment.
+| Backend, `main` only | builds the native image, starts it against PostgreSQL, uses the API, publishes it to GitHub Container Registry |
 
 ## API
 
@@ -153,11 +156,14 @@ Sessions use two `HttpOnly`, `Secure` cookies: a 15-minute access token and a 7-
 The browser must see the frontend and the backend on **one domain**, otherwise the session cookies
 do not work. Vercel serves the frontend and forwards `/api`, `/oauth2` and `/login/oauth2` to Render.
 
-1. **Render:** *New → Blueprint*, choose this repository. [render.yaml](render.yaml) describes the
-   service; Render asks for the secret values.
-2. **Vercel:** import the repository with **Root Directory** `frontend`. If the Render address differs
+1. **Image:** a push to `main` publishes `ghcr.io/lisovskyi-arsenii/cinema-backend:latest`.
+   Make the package public once (GitHub → *Packages* → *Package settings*), so Render can pull it.
+2. **Render:** *New → Blueprint*, choose this repository. [render.yaml](render.yaml) describes the
+   service; Render asks for the secret values. Render does not redeploy an image by itself:
+   after a new image use *Manual Deploy → Deploy latest reference*.
+3. **Vercel:** import the repository with **Root Directory** `frontend`. If the Render address differs
    from the one in [frontend/vercel.json](frontend/vercel.json), update that file.
-3. Set `FRONTEND_URL` and `SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_GOOGLE_REDIRECT_URI`
+4. Set `FRONTEND_URL` and `SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_GOOGLE_REDIRECT_URI`
    (`https://<domain>/login/oauth2/code/google`) in Render, and add the same redirect URI in
    Google Cloud Console.
 

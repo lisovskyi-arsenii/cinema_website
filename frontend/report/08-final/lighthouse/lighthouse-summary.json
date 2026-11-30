@@ -1,0 +1,75 @@
+{
+ "home": {
+  "median": {
+   "score": 94,
+   "FCP": 752,
+   "LCP": 3025,
+   "CLS": 0.005,
+   "TBT": 0,
+   "SpeedIndex": 812,
+   "transferKB": 441
+  },
+  "runs": [
+   {
+    "score": 94,
+    "FCP": 753,
+    "LCP": 3028,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 832,
+    "transferKB": 441,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 94,
+    "FCP": 752,
+    "LCP": 3022,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 812,
+    "transferKB": 441,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 94,
+    "FCP": 752,
+    "LCP": 3025,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 776,
+    "transferKB": 441,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 100,
+    "FCP": 752,
+    "LCP": 752,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 785,
+    "transferKB": 441,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 94,
+    "FCP": 752,
+    "LCP": 3030,
+    "CLS": 0.005,
+    "TBT": 5,
+    "SpeedIndex": 847,
+    "transferKB": 441,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

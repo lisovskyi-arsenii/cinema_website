@@ -1,0 +1,222 @@
+{
+ "scenario": "S2",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "INP": {
+   "median": 16,
+   "runs": [
+    16,
+    16,
+    24,
+    16,
+    16
+   ]
+  },
+  "longTasks": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longTaskTotal": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longestTask": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "updates": {
+   "median": 1,
+   "runs": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "firstKeyToUpdate": {
+   "median": 649,
+   "runs": [
+    647,
+    649,
+    660,
+    656,
+    647
+   ]
+  },
+  "lastKeyToUpdate": {
+   "median": 330,
+   "runs": [
+    329,
+    330,
+    337,
+    333,
+    330
+   ]
+  },
+  "commits": {
+   "median": 4,
+   "runs": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  }
+ },
+ "runs": [
+  {
+   "metrics": {
+    "INP": 16,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "updates": 1,
+    "firstKeyToUpdate": 647,
+    "lastKeyToUpdate": 329,
+    "commits": 4
+   },
+   "detail": {
+    "delays": [
+     647,
+     487,
+     329
+    ],
+    "updates": [
+     {
+      "time": 2542.599999997765,
+      "cards": 2
+     }
+    ],
+    "url": "http://localhost:4173/movies?q=%D0%BE%D1%81%D1%82"
+   }
+  },
+  {
+   "metrics": {
+    "INP": 16,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "updates": 1,
+    "firstKeyToUpdate": 649,
+    "lastKeyToUpdate": 330,
+    "commits": 4
+   },
+   "detail": {
+    "delays": [
+     649,
+     488,
+     330
+    ],
+    "updates": [
+     {
+      "time": 2545.89999999851,
+      "cards": 2
+     }
+    ],
+    "url": "http://localhost:4173/movies?q=%D0%BE%D1%81%D1%82"
+   }
+  },
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "updates": 1,
+    "firstKeyToUpdate": 660,
+    "lastKeyToUpdate": 337,
+    "commits": 4
+   },
+   "detail": {
+    "delays": [
+     660,
+     495,
+     337
+    ],
+    "updates": [
+     {
+      "time": 2571.89999999851,
+      "cards": 2
+     }
+    ],
+    "url": "http://localhost:4173/movies?q=%D0%BE%D1%81%D1%82"
+   }
+  },
+  {
+   "metrics": {
+    "INP": 16,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "updates": 1,
+    "firstKeyToUpdate": 656,
+    "lastKeyToUpdate": 333,
+    "commits": 4
+   },
+   "detail": {
+    "delays": [
+     656,
+     492,
+     333
+    ],
+    "updates": [
+     {
+      "time": 2567.5,
+      "cards": 2
+     }
+    ],
+    "url": "http://localhost:4173/movies?q=%D0%BE%D1%81%D1%82"
+   }
+  },
+  {
+   "metrics": {
+    "INP": 16,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "updates": 1,
+    "firstKeyToUpdate": 647,
+    "lastKeyToUpdate": 330,
+    "commits": 4
+   },
+   "detail": {
+    "delays": [
+     647,
+     485,
+     330
+    ],
+    "updates": [
+     {
+      "time": 2540,
+      "cards": 2
+     }
+    ],
+    "url": "http://localhost:4173/movies?q=%D0%BE%D1%81%D1%82"
+   }
+  }
+ ]
+}

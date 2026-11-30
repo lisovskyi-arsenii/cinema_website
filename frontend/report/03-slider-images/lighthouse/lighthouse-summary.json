@@ -1,0 +1,75 @@
+{
+ "home": {
+  "median": {
+   "score": 87,
+   "FCP": 753,
+   "LCP": 4054,
+   "CLS": 0.005,
+   "TBT": 5,
+   "SpeedIndex": 817,
+   "transferKB": 578
+  },
+  "runs": [
+   {
+    "score": 87,
+    "FCP": 754,
+    "LCP": 4056,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 774,
+    "transferKB": 578,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 100,
+    "FCP": 753,
+    "LCP": 753,
+    "CLS": 0.005,
+    "TBT": 9,
+    "SpeedIndex": 1947,
+    "transferKB": 578,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 88,
+    "FCP": 753,
+    "LCP": 3979,
+    "CLS": 0.005,
+    "TBT": 1,
+    "SpeedIndex": 841,
+    "transferKB": 578,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Дракон з Карпат\\\" width=\\\"300\\\" height=\\\"450\\\" l",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 87,
+    "FCP": 754,
+    "LCP": 4055,
+    "CLS": 0.005,
+    "TBT": 5,
+    "SpeedIndex": 817,
+    "transferKB": 578,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 87,
+    "FCP": 753,
+    "LCP": 4054,
+    "CLS": 0.005,
+    "TBT": 10,
+    "SpeedIndex": 813,
+    "transferKB": 578,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "scenario": "S3",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "INP": {
+   "median": 24,
+   "runs": [
+    24,
+    24,
+    24,
+    24,
+    32
+   ]
+  },
+  "longTasks": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longTaskTotal": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longestTask": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "CLS": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "commits": {
+   "median": 5,
+   "runs": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  }
+ },
+ "runs": [
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "CLS": 0,
+    "commits": 5
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "keydown",
+      "time": 1909.300000000745,
+      "duration": 24
+     },
+     {
+      "name": "keydown",
+      "time": 3344.60000000149,
+      "duration": 24
+     },
+     {
+      "name": "keyup",
+      "time": 3353.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 4056,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4779,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 4779.10000000149,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 4779.10000000149,
+      "duration": 24
+     }
+    ],
+    "url": "http://localhost:4173/movies?sort=newest&page=2",
+    "cards": 8
+   }
+  },
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "CLS": 0,
+    "commits": 5
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "keydown",
+      "time": 1903.6000000014901,
+      "duration": 24
+     },
+     {
+      "name": "keydown",
+      "time": 2617.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 3331.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 4041.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4762.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4762.5,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4762.5,
+      "duration": 16
+     }
+    ],
+    "url": "http://localhost:4173/movies?sort=newest&page=2",
+    "cards": 8
+   }
+  },
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "CLS": 0,
+    "commits": 5
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "keydown",
+      "time": 1909.699999999255,
+      "duration": 24
+     },
+     {
+      "name": "keydown",
+      "time": 2625.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 3338.60000000149,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 4046.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4768.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4768.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4768.199999999255,
+      "duration": 16
+     }
+    ],
+    "url": "http://localhost:4173/movies?sort=newest&page=2",
+    "cards": 8
+   }
+  },
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "CLS": 0,
+    "commits": 5
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "keydown",
+      "time": 1911.0999999977648,
+      "duration": 24
+     },
+     {
+      "name": "keydown",
+      "time": 2629.599999997765,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 3345.39999999851,
+      "duration": 24
+     },
+     {
+      "name": "keyup",
+      "time": 3355.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 4057.599999997765,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4783.099999997765,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 4783.199999999255,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 4783.199999999255,
+      "duration": 24
+     }
+    ],
+    "url": "http://localhost:4173/movies?sort=newest&page=2",
+    "cards": 8
+   }
+  },
+  {
+   "metrics": {
+    "INP": 32,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "CLS": 0,
+    "commits": 5
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "keydown",
+      "time": 1905.199999999255,
+      "duration": 32
+     },
+     {
+      "name": "keydown",
+      "time": 2618.800000000745,
+      "duration": 24
+     },
+     {
+      "name": "keydown",
+      "time": 3339.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "keydown",
+      "time": 4051.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4775.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4775.60000000149,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4775.60000000149,
+      "duration": 16
+     }
+    ],
+    "url": "http://localhost:4173/movies?sort=newest&page=2",
+    "cards": 8
+   }
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "cinema-gallery": {
+  "median": {
+   "score": 95,
+   "FCP": 752,
+   "LCP": 3003,
+   "CLS": 0.019,
+   "TBT": 1,
+   "SpeedIndex": 763,
+   "transferKB": 532
+  },
+  "runs": [
+   {
+    "score": 95,
+    "FCP": 753,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 2,
+    "SpeedIndex": 753,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3003,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 763,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 751,
+    "LCP": 3002,
+    "CLS": 0.019,
+    "TBT": 1,
+    "SpeedIndex": 785,
+    "transferKB": 532,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" srcset=\\\"/images/gallery/g1-small.jpg 1x, /images/gallery/g1-thumb.jpg 2x\\\" sr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ },
+ "contacts": {
+  "median": {
+   "score": 87,
+   "FCP": 752,
+   "LCP": 4104,
+   "CLS": 0.019,
+   "TBT": 0,
+   "SpeedIndex": 1545,
+   "transferKB": 347
+  },
+  "runs": [
+   {
+    "score": 87,
+    "FCP": 752,
+    "LCP": 4106,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 1545,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 87,
+    "FCP": 753,
+    "LCP": 4104,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 1557,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 88,
+    "FCP": 752,
+    "LCP": 3951,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 1422,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   }
+  ]
+ },
+ "movies-1": {
+  "median": {
+   "score": 100,
+   "FCP": 752,
+   "LCP": 752,
+   "CLS": 0.019,
+   "TBT": 1,
+   "SpeedIndex": 752,
+   "transferKB": 183
+  },
+  "runs": [
+   {
+    "score": 100,
+    "FCP": 752,
+    "LCP": 752,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 752,
+    "transferKB": 183,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 100,
+    "FCP": 752,
+    "LCP": 752,
+    "CLS": 0.019,
+    "TBT": 1,
+    "SpeedIndex": 752,
+    "transferKB": 183,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 100,
+    "FCP": 752,
+    "LCP": 752,
+    "CLS": 0.019,
+    "TBT": 3,
+    "SpeedIndex": 752,
+    "transferKB": 183,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   }
+  ]
+ },
+ "movies": {
+  "median": {
+   "score": 100,
+   "FCP": 753,
+   "LCP": 753,
+   "CLS": 0.019,
+   "TBT": 0,
+   "SpeedIndex": 799,
+   "transferKB": 497
+  },
+  "runs": [
+   {
+    "score": 100,
+    "FCP": 753,
+    "LCP": 753,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 799,
+    "transferKB": 497,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 100,
+    "FCP": 753,
+    "LCP": 753,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 823,
+    "transferKB": 497,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 89,
+    "FCP": 752,
+    "LCP": 3829,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 752,
+    "transferKB": 497,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ },
+ "schedule": {
+  "median": {
+   "score": 96,
+   "FCP": 753,
+   "LCP": 2854,
+   "CLS": 0.019,
+   "TBT": 8,
+   "SpeedIndex": 753,
+   "transferKB": 296
+  },
+  "runs": [
+   {
+    "score": 96,
+    "FCP": 752,
+    "LCP": 2853,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 752,
+    "transferKB": 296,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(min-width: 64rem) 112px, 80px\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"100\\\" height=\\\"150\\\" loading=\\\"eager\\\" fetchpriority=\\\"high\\\" decoding=\\\"asy",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 96,
+    "FCP": 753,
+    "LCP": 2855,
+    "CLS": 0.019,
+    "TBT": 33,
+    "SpeedIndex": 753,
+    "transferKB": 296,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(min-width: 64rem) 112px, 80px\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"100\\\" height=\\\"150\\\" loading=\\\"eager\\\" fetchpriority=\\\"high\\\" decoding=\\\"asy",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 96,
+    "FCP": 753,
+    "LCP": 2854,
+    "CLS": 0.019,
+    "TBT": 8,
+    "SpeedIndex": 753,
+    "transferKB": 296,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(min-width: 64rem) 112px, 80px\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"100\\\" height=\\\"150\\\" loading=\\\"eager\\\" fetchpriority=\\\"high\\\" decoding=\\\"asy",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "js": [
+  {
+   "file": "jsx-runtime-D_Haqy6R.js",
+   "bytes": 8951,
+   "unusedPercent": 47
+  },
+  {
+   "file": "httpClient-1kimkoeL.js",
+   "bytes": 29786,
+   "unusedPercent": 59
+  },
+  {
+   "file": "index-DxeMB6jx.js",
+   "bytes": 279795,
+   "unusedPercent": 66
+  },
+  {
+   "file": "HomePage-B58NHY8p.js",
+   "bytes": 4568,
+   "unusedPercent": 12
+  },
+  {
+   "file": "cinema-B9EWwbKD.js",
+   "bytes": 1484,
+   "unusedPercent": 0
+  },
+  {
+   "file": "Skeleton-Qx_3dIIT.js",
+   "bytes": 1610,
+   "unusedPercent": 40
+  },
+  {
+   "file": "MovieCard-Bvy6sZLZ.js",
+   "bytes": 2576,
+   "unusedPercent": 20
+  },
+  {
+   "file": "select-BBrar8Kk.js",
+   "bytes": 128,
+   "unusedPercent": 5
+  },
+  {
+   "file": "Poster-DqSPnXEg.js",
+   "bytes": 1194,
+   "unusedPercent": 35
+  },
+  {
+   "file": "usePageTitle-DeGAZXXm.js",
+   "bytes": 261,
+   "unusedPercent": 5
+  }
+ ],
+ "css": [
+  {
+   "file": "index-XSqz0IV4.css",
+   "bytes": 25701,
+   "unusedPercent": 75
+  }
+ ],
+ "leafletRequested": []
+}

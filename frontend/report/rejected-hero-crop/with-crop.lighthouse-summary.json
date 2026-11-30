@@ -1,0 +1,75 @@
+{
+ "home": {
+  "median": {
+   "score": 89,
+   "FCP": 754,
+   "LCP": 3831,
+   "CLS": 0.005,
+   "TBT": 1,
+   "SpeedIndex": 812,
+   "transferKB": 471
+  },
+  "runs": [
+   {
+    "score": 89,
+    "FCP": 755,
+    "LCP": 3833,
+    "CLS": 0.005,
+    "TBT": 1,
+    "SpeedIndex": 1799,
+    "transferKB": 471,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 89,
+    "FCP": 754,
+    "LCP": 3831,
+    "CLS": 0.005,
+    "TBT": 0,
+    "SpeedIndex": 787,
+    "transferKB": 471,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 89,
+    "FCP": 753,
+    "LCP": 3829,
+    "CLS": 0.005,
+    "TBT": 1,
+    "SpeedIndex": 815,
+    "transferKB": 471,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 89,
+    "FCP": 754,
+    "LCP": 3831,
+    "CLS": 0.005,
+    "TBT": 8,
+    "SpeedIndex": 756,
+    "transferKB": 471,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 89,
+    "FCP": 753,
+    "LCP": 3830,
+    "CLS": 0.005,
+    "TBT": 4,
+    "SpeedIndex": 812,
+    "transferKB": 471,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, (max-width: 100rem) 17vw…\\\" alt=\\\"Постер: Серце степу\\\" width=\\\"300\\\" height=\\\"450\\\" loadi",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

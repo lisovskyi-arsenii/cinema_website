@@ -1,0 +1,149 @@
+{
+ "cinema-gallery": {
+  "median": {
+   "score": 95,
+   "FCP": 752,
+   "LCP": 3004,
+   "CLS": 0.019,
+   "TBT": 1,
+   "SpeedIndex": 753,
+   "transferKB": 531
+  },
+  "runs": [
+   {
+    "score": 95,
+    "FCP": 753,
+    "LCP": 3005,
+    "CLS": 0.019,
+    "TBT": 1,
+    "SpeedIndex": 753,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 2,
+    "SpeedIndex": 802,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 1,
+    "SpeedIndex": 752,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ },
+ "contacts": {
+  "median": {
+   "score": 87,
+   "FCP": 752,
+   "LCP": 4121,
+   "CLS": 0.019,
+   "TBT": 7,
+   "SpeedIndex": 1514,
+   "transferKB": 347
+  },
+  "runs": [
+   {
+    "score": 86,
+    "FCP": 752,
+    "LCP": 4193,
+    "CLS": 0.019,
+    "TBT": 11,
+    "SpeedIndex": 1514,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 7
+   },
+   {
+    "score": 87,
+    "FCP": 752,
+    "LCP": 4121,
+    "CLS": 0.019,
+    "TBT": 7,
+    "SpeedIndex": 1519,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 87,
+    "FCP": 752,
+    "LCP": 4113,
+    "CLS": 0.019,
+    "TBT": 3,
+    "SpeedIndex": 1493,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ },
+ "movies": {
+  "median": {
+   "score": 85,
+   "FCP": 753,
+   "LCP": 4429,
+   "CLS": 0.019,
+   "TBT": 1,
+   "SpeedIndex": 761,
+   "transferKB": 664
+  },
+  "runs": [
+   {
+    "score": 100,
+    "FCP": 753,
+    "LCP": 753,
+    "CLS": 0.019,
+    "TBT": 1,
+    "SpeedIndex": 762,
+    "transferKB": 664,
+    "lcpElement": "<a class=\\\"layout__brand\\\" href=\\\"/\\\" data-discover=\\\"true\\\">",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 85,
+    "FCP": 753,
+    "LCP": 4431,
+    "CLS": 0.019,
+    "TBT": 8,
+    "SpeedIndex": 761,
+    "transferKB": 664,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   },
+   {
+    "score": 85,
+    "FCP": 752,
+    "LCP": 4429,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 752,
+    "transferKB": 664,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [],
+    "fetchTimeSeconds": 6
+   }
+  ]
+ }
+}

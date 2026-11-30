@@ -1,0 +1,1590 @@
+{
+ "scenario": "S4",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "FCP": {
+   "median": 1928,
+   "runs": [
+    1980,
+    1936,
+    1928,
+    1928,
+    1928
+   ]
+  },
+  "LCP": {
+   "median": 3656,
+   "runs": [
+    3684,
+    3656,
+    3648,
+    3664,
+    3648
+   ]
+  },
+  "CLS": {
+   "median": 0.006,
+   "runs": [
+    0.006,
+    0.006,
+    0.006,
+    0.006,
+    0.006
+   ]
+  },
+  "blockingTime": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "totalKB": {
+   "median": 363,
+   "runs": [
+    363,
+    363,
+    363,
+    363,
+    363
+   ]
+  },
+  "imageKB": {
+   "median": 251.8,
+   "runs": [
+    251.8,
+    251.8,
+    251.8,
+    251.8,
+    251.8
+   ]
+  },
+  "requests": {
+   "median": 23,
+   "runs": [
+    23,
+    23,
+    23,
+    23,
+    23
+   ]
+  },
+  "unfinished": [],
+  "photo1FirstImage": {
+   "median": 22,
+   "runs": [
+    24,
+    18,
+    20,
+    22,
+    25
+   ]
+  },
+  "photo1FullImage": {
+   "median": 2650,
+   "runs": [
+    2647,
+    2650,
+    2648,
+    2653,
+    2657
+   ]
+  },
+  "photo1INP": {
+   "median": 32,
+   "runs": [
+    32,
+    32,
+    32,
+    32,
+    40
+   ]
+  },
+  "photo1Source": "g1.jpg",
+  "photo11FirstImage": {
+   "median": 14,
+   "runs": [
+    14,
+    13,
+    13,
+    14,
+    18
+   ]
+  },
+  "photo11FullImage": {
+   "median": 3345,
+   "runs": [
+    3345,
+    3344,
+    3359,
+    3345,
+    3357
+   ]
+  },
+  "photo11INP": {
+   "median": 24,
+   "runs": [
+    24,
+    24,
+    24,
+    24,
+    32
+   ]
+  },
+  "photo11Source": "g11.jpg"
+ },
+ "runs": [
+  {
+   "metrics": {
+    "FCP": 1980,
+    "LCP": 3684,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 363,
+    "imageKB": 251.8,
+    "requests": 23,
+    "unfinished": [],
+    "photo1FirstImage": 24,
+    "photo1FullImage": 2647,
+    "photo1INP": 32,
+    "photo1Source": "g1.jpg",
+    "photo11FirstImage": 14,
+    "photo11FullImage": 3345,
+    "photo11INP": 24,
+    "photo11Source": "g11.jpg"
+   },
+   "detail": {
+    "lcp": {
+     "time": 3684,
+     "element": "IMG. /images/gallery/g3-thumb.jpg",
+     "url": "http://localhost:4173/images/gallery/g3-small.jpg"
+    },
+    "requests": [
+     {
+      "url": "/cinema/gallery",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1047,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-JN0xqu-0.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88592,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88237
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-CviOrRrX.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9788,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9434
+     },
+     {
+      "url": "/assets/index-BCxRcYsF.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6228,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5881
+     },
+     {
+      "url": "/assets/GalleryPage-DphzWRjc.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1474,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1121
+     },
+     {
+      "url": "/assets/photos-BplnYSgv.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 898,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 545
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/images/gallery/g1-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29120,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 28852
+     },
+     {
+      "url": "/images/gallery/g2-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 26638,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 26370
+     },
+     {
+      "url": "/images/gallery/g3-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19604,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19336
+     },
+     {
+      "url": "/images/gallery/g4-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13654,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13386
+     },
+     {
+      "url": "/images/gallery/g5-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23068,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22800
+     },
+     {
+      "url": "/images/gallery/g6-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 17411,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 17143
+     },
+     {
+      "url": "/images/gallery/g7-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21338,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21070
+     },
+     {
+      "url": "/images/gallery/g8-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 25000,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24732
+     },
+     {
+      "url": "/images/gallery/g9-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24269,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24001
+     },
+     {
+      "url": "/images/gallery/g10-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24651,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24383
+     },
+     {
+      "url": "/images/gallery/g11-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13379,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13111
+     },
+     {
+      "url": "/images/gallery/g12-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19761,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19493
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 552,
+      "finished": true,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1936,
+    "LCP": 3656,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 363,
+    "imageKB": 251.8,
+    "requests": 23,
+    "unfinished": [],
+    "photo1FirstImage": 18,
+    "photo1FullImage": 2650,
+    "photo1INP": 32,
+    "photo1Source": "g1.jpg",
+    "photo11FirstImage": 13,
+    "photo11FullImage": 3344,
+    "photo11INP": 24,
+    "photo11Source": "g11.jpg"
+   },
+   "detail": {
+    "lcp": {
+     "time": 3656,
+     "element": "IMG. /images/gallery/g3-thumb.jpg",
+     "url": "http://localhost:4173/images/gallery/g3-small.jpg"
+    },
+    "requests": [
+     {
+      "url": "/cinema/gallery",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1047,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-JN0xqu-0.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88592,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88237
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-CviOrRrX.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9788,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9434
+     },
+     {
+      "url": "/assets/index-BCxRcYsF.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6228,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5881
+     },
+     {
+      "url": "/assets/GalleryPage-DphzWRjc.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1474,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1121
+     },
+     {
+      "url": "/assets/photos-BplnYSgv.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 898,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 545
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/images/gallery/g1-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29120,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 28852
+     },
+     {
+      "url": "/images/gallery/g2-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 26638,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 26370
+     },
+     {
+      "url": "/images/gallery/g3-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19604,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19336
+     },
+     {
+      "url": "/images/gallery/g4-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13654,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13386
+     },
+     {
+      "url": "/images/gallery/g5-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23068,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22800
+     },
+     {
+      "url": "/images/gallery/g6-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 17411,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 17143
+     },
+     {
+      "url": "/images/gallery/g7-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21338,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21070
+     },
+     {
+      "url": "/images/gallery/g8-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 25000,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24732
+     },
+     {
+      "url": "/images/gallery/g9-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24269,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24001
+     },
+     {
+      "url": "/images/gallery/g10-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24651,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24383
+     },
+     {
+      "url": "/images/gallery/g11-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13379,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13111
+     },
+     {
+      "url": "/images/gallery/g12-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19761,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19493
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 552,
+      "finished": true,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1928,
+    "LCP": 3648,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 363,
+    "imageKB": 251.8,
+    "requests": 23,
+    "unfinished": [],
+    "photo1FirstImage": 20,
+    "photo1FullImage": 2648,
+    "photo1INP": 32,
+    "photo1Source": "g1.jpg",
+    "photo11FirstImage": 13,
+    "photo11FullImage": 3359,
+    "photo11INP": 24,
+    "photo11Source": "g11.jpg"
+   },
+   "detail": {
+    "lcp": {
+     "time": 3648,
+     "element": "IMG. /images/gallery/g3-thumb.jpg",
+     "url": "http://localhost:4173/images/gallery/g3-small.jpg"
+    },
+    "requests": [
+     {
+      "url": "/cinema/gallery",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1047,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-JN0xqu-0.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88592,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88237
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-CviOrRrX.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9788,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9434
+     },
+     {
+      "url": "/assets/index-BCxRcYsF.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6228,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5881
+     },
+     {
+      "url": "/assets/GalleryPage-DphzWRjc.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1474,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1121
+     },
+     {
+      "url": "/assets/photos-BplnYSgv.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 898,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 545
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/images/gallery/g1-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29120,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 28852
+     },
+     {
+      "url": "/images/gallery/g2-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 26638,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 26370
+     },
+     {
+      "url": "/images/gallery/g3-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19604,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19336
+     },
+     {
+      "url": "/images/gallery/g4-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13654,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13386
+     },
+     {
+      "url": "/images/gallery/g5-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23068,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22800
+     },
+     {
+      "url": "/images/gallery/g6-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 17411,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 17143
+     },
+     {
+      "url": "/images/gallery/g7-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21338,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21070
+     },
+     {
+      "url": "/images/gallery/g8-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 25000,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24732
+     },
+     {
+      "url": "/images/gallery/g9-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24269,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24001
+     },
+     {
+      "url": "/images/gallery/g10-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24651,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24383
+     },
+     {
+      "url": "/images/gallery/g11-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13379,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13111
+     },
+     {
+      "url": "/images/gallery/g12-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19761,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19493
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 552,
+      "finished": true,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1928,
+    "LCP": 3664,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 363,
+    "imageKB": 251.8,
+    "requests": 23,
+    "unfinished": [],
+    "photo1FirstImage": 22,
+    "photo1FullImage": 2653,
+    "photo1INP": 32,
+    "photo1Source": "g1.jpg",
+    "photo11FirstImage": 14,
+    "photo11FullImage": 3345,
+    "photo11INP": 24,
+    "photo11Source": "g11.jpg"
+   },
+   "detail": {
+    "lcp": {
+     "time": 3664,
+     "element": "IMG. /images/gallery/g3-thumb.jpg",
+     "url": "http://localhost:4173/images/gallery/g3-small.jpg"
+    },
+    "requests": [
+     {
+      "url": "/cinema/gallery",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1047,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-JN0xqu-0.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88592,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88237
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-CviOrRrX.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9788,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9434
+     },
+     {
+      "url": "/assets/index-BCxRcYsF.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6228,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5881
+     },
+     {
+      "url": "/assets/GalleryPage-DphzWRjc.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1474,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1121
+     },
+     {
+      "url": "/assets/photos-BplnYSgv.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 898,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 545
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/images/gallery/g1-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29120,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 28852
+     },
+     {
+      "url": "/images/gallery/g2-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 26638,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 26370
+     },
+     {
+      "url": "/images/gallery/g3-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19604,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19336
+     },
+     {
+      "url": "/images/gallery/g4-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13654,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13386
+     },
+     {
+      "url": "/images/gallery/g5-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23068,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22800
+     },
+     {
+      "url": "/images/gallery/g6-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 17411,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 17143
+     },
+     {
+      "url": "/images/gallery/g7-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21338,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21070
+     },
+     {
+      "url": "/images/gallery/g8-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 25000,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24732
+     },
+     {
+      "url": "/images/gallery/g9-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24269,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24001
+     },
+     {
+      "url": "/images/gallery/g10-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24651,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24383
+     },
+     {
+      "url": "/images/gallery/g11-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13379,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13111
+     },
+     {
+      "url": "/images/gallery/g12-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19761,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19493
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 552,
+      "finished": true,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1928,
+    "LCP": 3648,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 363,
+    "imageKB": 251.8,
+    "requests": 23,
+    "unfinished": [],
+    "photo1FirstImage": 25,
+    "photo1FullImage": 2657,
+    "photo1INP": 40,
+    "photo1Source": "g1.jpg",
+    "photo11FirstImage": 18,
+    "photo11FullImage": 3357,
+    "photo11INP": 32,
+    "photo11Source": "g11.jpg"
+   },
+   "detail": {
+    "lcp": {
+     "time": 3648,
+     "element": "IMG. /images/gallery/g3-thumb.jpg",
+     "url": "http://localhost:4173/images/gallery/g3-small.jpg"
+    },
+    "requests": [
+     {
+      "url": "/cinema/gallery",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1047,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-JN0xqu-0.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88592,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88237
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-CviOrRrX.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9788,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9434
+     },
+     {
+      "url": "/assets/index-BCxRcYsF.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6228,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5881
+     },
+     {
+      "url": "/assets/GalleryPage-DphzWRjc.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1474,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1121
+     },
+     {
+      "url": "/assets/photos-BplnYSgv.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 898,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 545
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/images/gallery/g1-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29120,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 28852
+     },
+     {
+      "url": "/images/gallery/g2-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 26638,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 26370
+     },
+     {
+      "url": "/images/gallery/g3-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19604,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19336
+     },
+     {
+      "url": "/images/gallery/g4-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13654,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13386
+     },
+     {
+      "url": "/images/gallery/g5-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23068,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22800
+     },
+     {
+      "url": "/images/gallery/g6-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 17411,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 17143
+     },
+     {
+      "url": "/images/gallery/g7-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21338,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21070
+     },
+     {
+      "url": "/images/gallery/g8-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 25000,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24732
+     },
+     {
+      "url": "/images/gallery/g9-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24269,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24001
+     },
+     {
+      "url": "/images/gallery/g10-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24651,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24383
+     },
+     {
+      "url": "/images/gallery/g11-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13379,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 13111
+     },
+     {
+      "url": "/images/gallery/g12-small.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 19761,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 19493
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 552,
+      "finished": true,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     }
+    ]
+   }
+  }
+ ]
+}

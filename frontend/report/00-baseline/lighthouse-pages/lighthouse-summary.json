@@ -1,0 +1,167 @@
+{
+ "cinema-gallery": {
+  "median": {
+   "score": 95,
+   "FCP": 752,
+   "LCP": 3003,
+   "CLS": 0.019,
+   "TBT": 5,
+   "SpeedIndex": 752,
+   "transferKB": 531
+  },
+  "runs": [
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3003,
+    "CLS": 0.019,
+    "TBT": 2,
+    "SpeedIndex": 752,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3003,
+    "CLS": 0.019,
+    "TBT": 7,
+    "SpeedIndex": 805,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 52
+   },
+   {
+    "score": 95,
+    "FCP": 752,
+    "LCP": 3004,
+    "CLS": 0.019,
+    "TBT": 5,
+    "SpeedIndex": 752,
+    "transferKB": 531,
+    "lcpElement": "<img alt=\\\"Фойє кінотеатру\\\" width=\\\"300\\\" height=\\\"300\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" src=\\\"/images/gallery/g1-thumb.jpg\\\">",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 52
+   }
+  ]
+ },
+ "contacts": {
+  "median": {
+   "score": 87,
+   "FCP": 753,
+   "LCP": 4104,
+   "CLS": 0.019,
+   "TBT": 2,
+   "SpeedIndex": 1540,
+   "transferKB": 347
+  },
+  "runs": [
+   {
+    "score": 89,
+    "FCP": 753,
+    "LCP": 3816,
+    "CLS": 0.019,
+    "TBT": 5,
+    "SpeedIndex": 1621,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 87,
+    "FCP": 752,
+    "LCP": 4104,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 1409,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 87,
+    "FCP": 753,
+    "LCP": 4125,
+    "CLS": 0.019,
+    "TBT": 2,
+    "SpeedIndex": 1540,
+    "transferKB": 347,
+    "lcpElement": "<img alt=\\\"\\\" src=\\\"https://tile.openstreetmap.org/16/38324/22098.png\\\" class=\\\"leaflet-tile leaflet-tile-loaded\\\" style=\\\"width: 256px; height: 256px; transform: tran",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 54
+   }
+  ]
+ },
+ "movies": {
+  "median": {
+   "score": 85,
+   "FCP": 753,
+   "LCP": 4429,
+   "CLS": 0.019,
+   "TBT": 3,
+   "SpeedIndex": 802,
+   "transferKB": 664
+  },
+  "runs": [
+   {
+    "score": 85,
+    "FCP": 754,
+    "LCP": 4432,
+    "CLS": 0.019,
+    "TBT": 17,
+    "SpeedIndex": 770,
+    "transferKB": 664,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 85,
+    "FCP": 753,
+    "LCP": 4429,
+    "CLS": 0.019,
+    "TBT": 3,
+    "SpeedIndex": 802,
+    "transferKB": 664,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 53
+   },
+   {
+    "score": 85,
+    "FCP": 752,
+    "LCP": 4428,
+    "CLS": 0.019,
+    "TBT": 0,
+    "SpeedIndex": 814,
+    "transferKB": 664,
+    "lcpElement": "<img class=\\\"poster\\\" sizes=\\\"(max-width: 40rem) 46vw, (max-width: 64rem) 22vw, 19vw\\\" alt=\\\"Постер: Остання орбіта\\\" width=\\\"300\\\" height=\\\"450\\\" loading=\\\"eager\\\" fetchpr",
+    "warnings": [
+     "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+    ],
+    "fetchTimeSeconds": 52
+   }
+  ]
+ }
+}

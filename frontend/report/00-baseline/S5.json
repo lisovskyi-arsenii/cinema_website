@@ -1,0 +1,757 @@
+{
+ "scenario": "S5",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "INP": {
+   "median": 32,
+   "runs": [
+    24,
+    32,
+    40,
+    32,
+    24
+   ]
+  },
+  "longTasks": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longTaskTotal": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "longestTask": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "commits": {
+   "median": 8,
+   "runs": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "selected": {
+   "median": 8,
+   "runs": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "seats": {
+   "median": 160,
+   "runs": [
+    160,
+    160,
+    160,
+    160,
+    160
+   ]
+  }
+ },
+ "runs": [
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "commits": 8,
+    "selected": 8,
+    "seats": 160
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "pointerdown",
+      "time": 1874.7999999970198,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 1874.7999999970198,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 1874.7999999970198,
+      "duration": 24
+     },
+     {
+      "name": "pointerdown",
+      "time": 2303.7999999970198,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2303.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2303.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 2725.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2725.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2725.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3145.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3145.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3145.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3565,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3565.099999997765,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3565.099999997765,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3985.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3985.7999999970198,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3985.7999999970198,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4408.79999999702,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4408.79999999702,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4408.79999999702,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4828.29999999702,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4828.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4828.39999999851,
+      "duration": 16
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "INP": 32,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "commits": 8,
+    "selected": 8,
+    "seats": 160
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "pointerdown",
+      "time": 1875.300000000745,
+      "duration": 32
+     },
+     {
+      "name": "pointerup",
+      "time": 1875.4000000022352,
+      "duration": 32
+     },
+     {
+      "name": "click",
+      "time": 1875.4000000022352,
+      "duration": 32
+     },
+     {
+      "name": "pointerdown",
+      "time": 2309.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2309.5,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2309.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 2730.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2730.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2730.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3149.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3149.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3149.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3571.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3571.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3571.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3991.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3991.900000002235,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3991.900000002235,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4412.199999999255,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 4412.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4412.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4830,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4830,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4830,
+      "duration": 16
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "INP": 40,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "commits": 8,
+    "selected": 8,
+    "seats": 160
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "pointerdown",
+      "time": 1873.3999999985099,
+      "duration": 40
+     },
+     {
+      "name": "pointerup",
+      "time": 1873.5999999977648,
+      "duration": 40
+     },
+     {
+      "name": "click",
+      "time": 1873.5999999977648,
+      "duration": 40
+     },
+     {
+      "name": "pointerdown",
+      "time": 2310.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2310.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2310.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 2731.599999997765,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2731.599999997765,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2731.599999997765,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3150.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3150.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3150.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3570.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3570.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3570.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3991.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3992.099999997765,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3992.099999997765,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4414.599999997765,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 4414.699999999255,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 4414.699999999255,
+      "duration": 24
+     },
+     {
+      "name": "pointerdown",
+      "time": 4839.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4839.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4839.39999999851,
+      "duration": 16
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "INP": 32,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "commits": 8,
+    "selected": 8,
+    "seats": 160
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "pointerdown",
+      "time": 1881.4000000022352,
+      "duration": 32
+     },
+     {
+      "name": "pointerup",
+      "time": 1881.699999999255,
+      "duration": 32
+     },
+     {
+      "name": "click",
+      "time": 1881.699999999255,
+      "duration": 32
+     },
+     {
+      "name": "pointerdown",
+      "time": 2316.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2316.5,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2316.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 2739.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2739.5,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2739.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3159.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3159.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3159.199999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3578.900000002235,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 3578.900000002235,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 3578.900000002235,
+      "duration": 24
+     },
+     {
+      "name": "pointerdown",
+      "time": 3998.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3998.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3998.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4421.300000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4421.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4421.400000002235,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4845.400000002235,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 4845.5,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 4845.5,
+      "duration": 24
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "INP": 24,
+    "longTasks": 0,
+    "longTaskTotal": 0,
+    "longestTask": 0,
+    "commits": 8,
+    "selected": 8,
+    "seats": 160
+   },
+   "detail": {
+    "events": [
+     {
+      "name": "pointerdown",
+      "time": 1878.199999999255,
+      "duration": 24
+     },
+     {
+      "name": "pointerup",
+      "time": 1878.199999999255,
+      "duration": 24
+     },
+     {
+      "name": "click",
+      "time": 1878.199999999255,
+      "duration": 24
+     },
+     {
+      "name": "pointerdown",
+      "time": 2307.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2307.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2307.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 2732.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 2732.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 2732.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3153.800000000745,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3153.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3153.89999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3576.5,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3576.60000000149,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3576.60000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 3997,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 3997.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 3997.10000000149,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4415.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4415.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4415.699999999255,
+      "duration": 16
+     },
+     {
+      "name": "pointerdown",
+      "time": 4834.39999999851,
+      "duration": 16
+     },
+     {
+      "name": "pointerup",
+      "time": 4834.5,
+      "duration": 16
+     },
+     {
+      "name": "click",
+      "time": 4834.5,
+      "duration": 16
+     }
+    ]
+   }
+  }
+ ]
+}

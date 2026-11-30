@@ -1,0 +1,2180 @@
+{
+ "scenario": "S1",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "FCP": {
+   "median": 2456,
+   "runs": [
+    2460,
+    2444,
+    2456,
+    2464,
+    2420
+   ]
+  },
+  "LCP": {
+   "median": 4104,
+   "runs": [
+    4112,
+    4100,
+    4104,
+    4108,
+    4080
+   ]
+  },
+  "CLS": {
+   "median": 0.006,
+   "runs": [
+    0.006,
+    0.006,
+    0.006,
+    0.006,
+    0.006
+   ]
+  },
+  "blockingTime": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "totalKB": {
+   "median": 953.3,
+   "runs": [
+    953.3,
+    953.3,
+    953.3,
+    953.3,
+    953.3
+   ]
+  },
+  "imageKB": {
+   "median": 833.9,
+   "runs": [
+    833.9,
+    833.9,
+    833.9,
+    833.9,
+    833.9
+   ]
+  },
+  "requests": {
+   "median": 35,
+   "runs": [
+    35,
+    35,
+    35,
+    35,
+    35
+   ]
+  },
+  "unfinished": [
+   "POST /api/v1/auth/refresh"
+  ]
+ },
+ "runs": [
+  {
+   "metrics": {
+    "FCP": 2460,
+    "LCP": 4112,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 953.3,
+    "imageKB": 833.9,
+    "requests": 35,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 4112,
+     "element": "IMG. /images/hero/1.jpg",
+     "url": "http://localhost:4173/images/hero/1.jpg"
+    },
+    "requests": [
+     {
+      "url": "/",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1045,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-Cay795rn.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88585,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88230
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-BkyPjFum.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6210,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5863
+     },
+     {
+      "url": "/api/v1/movies",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 2921,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "max-age=60, public",
+      "fromCache": false,
+      "received": 2456
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 132143,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 131873
+     },
+     {
+      "url": "/assets/HomePage-1eATg4yz.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 2589,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 2236
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1030,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 677
+     },
+     {
+      "url": "/assets/MovieCard-i5QwTpKA.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1726,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1373
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1138,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 785
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 449,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 128
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 267,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 156018,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 155748
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 145958,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 145688
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24760,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24492
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34266,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33998
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24413,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24145
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 22278,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22010
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 9317,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9051
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32796,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 32528
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31157,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 30889
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 39316,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 39048
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 36163,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 35895
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34138,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33870
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 15087,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 14819
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13148,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 12880
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27734,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 27466
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34826,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 34558
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21762,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21494
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 18611,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 18343
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 2444,
+    "LCP": 4100,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 953.3,
+    "imageKB": 833.9,
+    "requests": 35,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 4100,
+     "element": "IMG. /images/hero/1.jpg",
+     "url": "http://localhost:4173/images/hero/1.jpg"
+    },
+    "requests": [
+     {
+      "url": "/",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1045,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-Cay795rn.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88585,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88230
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-BkyPjFum.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6210,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5863
+     },
+     {
+      "url": "/api/v1/movies",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 2921,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "max-age=60, public",
+      "fromCache": false,
+      "received": 2456
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 132143,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 131873
+     },
+     {
+      "url": "/assets/HomePage-1eATg4yz.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 2589,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 2236
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1030,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 677
+     },
+     {
+      "url": "/assets/MovieCard-i5QwTpKA.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1726,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1373
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1138,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 785
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 449,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 128
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 267,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24760,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24492
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34266,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33998
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24413,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24145
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 156018,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 155748
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 145958,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 145688
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 22278,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22010
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 9317,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9051
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32796,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 32528
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31157,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 30889
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 39316,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 39048
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 36163,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 35895
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34138,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33870
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 15087,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 14819
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13148,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 12880
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27734,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 27466
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34826,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 34558
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21762,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21494
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 18611,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 18343
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 2456,
+    "LCP": 4104,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 953.3,
+    "imageKB": 833.9,
+    "requests": 35,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 4104,
+     "element": "IMG. /images/hero/1.jpg",
+     "url": "http://localhost:4173/images/hero/1.jpg"
+    },
+    "requests": [
+     {
+      "url": "/",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1045,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-Cay795rn.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88585,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88230
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-BkyPjFum.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6210,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5863
+     },
+     {
+      "url": "/api/v1/movies",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 2921,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "max-age=60, public",
+      "fromCache": false,
+      "received": 2456
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 132143,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 131873
+     },
+     {
+      "url": "/assets/HomePage-1eATg4yz.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 2589,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 2236
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1030,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 677
+     },
+     {
+      "url": "/assets/MovieCard-i5QwTpKA.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1726,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1373
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1138,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 785
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 449,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 128
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 267,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 156018,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 155748
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 145958,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 145688
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24760,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24492
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34266,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33998
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24413,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24145
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 22278,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22010
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 9317,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9051
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32796,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 32528
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31157,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 30889
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 39316,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 39048
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 36163,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 35895
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34138,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33870
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 15087,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 14819
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13148,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 12880
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27734,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 27466
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34826,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 34558
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21762,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21494
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 18611,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 18343
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 2464,
+    "LCP": 4108,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 953.3,
+    "imageKB": 833.9,
+    "requests": 35,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 4108,
+     "element": "IMG. /images/hero/1.jpg",
+     "url": "http://localhost:4173/images/hero/1.jpg"
+    },
+    "requests": [
+     {
+      "url": "/",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1045,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-Cay795rn.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88585,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88230
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-BkyPjFum.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6210,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5863
+     },
+     {
+      "url": "/api/v1/movies",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 2921,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "max-age=60, public",
+      "fromCache": false,
+      "received": 2456
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 132143,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 131873
+     },
+     {
+      "url": "/assets/HomePage-1eATg4yz.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 2589,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 2236
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1030,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 677
+     },
+     {
+      "url": "/assets/MovieCard-i5QwTpKA.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1726,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1373
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1138,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 785
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 449,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 128
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 267,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 156018,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 155748
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 145958,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 145688
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24760,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24492
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34266,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33998
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24413,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24145
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 22278,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22010
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 9317,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9051
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32796,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 32528
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31157,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 30889
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 39316,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 39048
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 36163,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 35895
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34138,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33870
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 15087,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 14819
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13148,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 12880
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27734,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 27466
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34826,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 34558
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21762,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21494
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 18611,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 18343
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 2420,
+    "LCP": 4080,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 953.3,
+    "imageKB": 833.9,
+    "requests": 35,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 4080,
+     "element": "IMG. /images/hero/1.jpg",
+     "url": "http://localhost:4173/images/hero/1.jpg"
+    },
+    "requests": [
+     {
+      "url": "/",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1045,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-Cay795rn.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88585,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88230
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-BkyPjFum.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6210,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5863
+     },
+     {
+      "url": "/api/v1/movies",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 2921,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "max-age=60, public",
+      "fromCache": false,
+      "received": 2456
+     },
+     {
+      "url": "/images/hero/1.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 132143,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 131873
+     },
+     {
+      "url": "/assets/HomePage-1eATg4yz.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 2589,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 2236
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/Skeleton-Qx_3dIIT.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1030,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 677
+     },
+     {
+      "url": "/assets/MovieCard-i5QwTpKA.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1726,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1373
+     },
+     {
+      "url": "/assets/Poster-DqSPnXEg.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1138,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 785
+     },
+     {
+      "url": "/assets/select-BBrar8Kk.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 449,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 128
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 267,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "/images/hero/2.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 156018,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 155748
+     },
+     {
+      "url": "/images/hero/3.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 145958,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 145688
+     },
+     {
+      "url": "/images/posters/sertse-stepu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24760,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24492
+     },
+     {
+      "url": "/images/posters/drakon-z-karpat-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34266,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33998
+     },
+     {
+      "url": "/images/posters/liniia-vohnyu-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 24413,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 24145
+     },
+     {
+      "url": "/images/posters/potiah-lviv-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 22278,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 22010
+     },
+     {
+      "url": "/images/posters/kometa-nad-podolom-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 9317,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9051
+     },
+     {
+      "url": "/images/posters/ostannia-orbita-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32796,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 32528
+     },
+     {
+      "url": "/images/posters/try-sestry-ta-kit-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31157,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 30889
+     },
+     {
+      "url": "/images/posters/misto-bez-tinei-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 39316,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 39048
+     },
+     {
+      "url": "/images/posters/hlybyna-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 36163,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 35895
+     },
+     {
+      "url": "/images/posters/mayak-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34138,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 33870
+     },
+     {
+      "url": "/images/posters/zoriani-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 15087,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 14819
+     },
+     {
+      "url": "/images/posters/smikh-bez-perervy-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 13148,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 12880
+     },
+     {
+      "url": "/images/posters/nova-era-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27734,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 27466
+     },
+     {
+      "url": "/images/posters/lito-karpaty-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 34826,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 34558
+     },
+     {
+      "url": "/images/posters/tin-dnipro-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21762,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 21494
+     },
+     {
+      "url": "/images/posters/nichna-zmina-sm.jpg",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 18611,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 18343
+     }
+    ]
+   }
+  }
+ ]
+}

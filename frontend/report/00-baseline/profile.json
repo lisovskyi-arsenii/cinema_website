@@ -1,0 +1,42 @@
+{
+ "H6-filter-and-sort": {
+  "busyMs": 180.4,
+  "selfMs": {
+   "applyFilters": 1.4,
+   "useMovieList": 0.6,
+   "parseFilters": 0.4,
+   "MovieCatalogue": 0.8,
+   "MovieCard": 2
+  },
+  "totalMs": {
+   "applyFilters": 2.4,
+   "useMovieList": 4.2,
+   "parseFilters": 0.4,
+   "MovieCatalogue": 7,
+   "MovieCard": 2.1
+  },
+  "samples": 8597
+ },
+ "screeningsPerDay": 18,
+ "H8-switch-dates": {
+  "busyMs": 274.6,
+  "selfMs": {
+   "SchedulePage": 1.1
+  },
+  "totalMs": {
+   "SchedulePage": 12.1
+  },
+  "samples": 14186
+ },
+ "H7-select-seats": {
+  "busyMs": 69.5,
+  "selfMs": {
+   "BookingPage": 1.5
+  },
+  "totalMs": {
+   "SeatMap": 1,
+   "BookingPage": 7.3
+  },
+  "samples": 8046
+ }
+}

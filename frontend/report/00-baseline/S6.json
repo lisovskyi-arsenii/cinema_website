@@ -1,0 +1,1885 @@
+{
+ "scenario": "S6",
+ "viewport": {
+  "width": 1366,
+  "height": 768
+ },
+ "cpuSlowdown": 4,
+ "summary": {
+  "FCP": {
+   "median": 1932,
+   "runs": [
+    1932,
+    1932,
+    1940,
+    1936,
+    1928
+   ]
+  },
+  "LCP": {
+   "median": 6416,
+   "runs": [
+    6416,
+    6420,
+    6392,
+    6404,
+    6416
+   ]
+  },
+  "CLS": {
+   "median": 0.006,
+   "runs": [
+    0.006,
+    0.006,
+    0.006,
+    0.006,
+    0.006
+   ]
+  },
+  "blockingTime": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "totalKB": {
+   "median": 167.4,
+   "runs": [
+    167.4,
+    167.4,
+    167.4,
+    167.4,
+    167.4
+   ]
+  },
+  "imageKB": {
+   "median": 0,
+   "runs": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "requests": {
+   "median": 13,
+   "runs": [
+    13,
+    13,
+    13,
+    13,
+    13
+   ]
+  },
+  "unfinished": [
+   "POST /api/v1/auth/refresh"
+  ]
+ },
+ "runs": [
+  {
+   "metrics": {
+    "FCP": 1932,
+    "LCP": 6416,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 167.4,
+    "imageKB": 0,
+    "requests": 13,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 6416,
+     "element": "IMG.leaflet-tile leaflet-tile-loaded https://tile.openstreetmap.org/16/38323/22098.png",
+     "url": "https://tile.openstreetmap.org/16/38323/22098.png"
+    },
+    "requests": [
+     {
+      "url": "/contacts",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1048,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88603,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88248
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6205,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5858
+     },
+     {
+      "url": "/assets/ContactsPage-BKlf2wfw.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1256,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 903
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/assets/CinemaMap-HiHDzQEu.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 50981,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 50626
+     },
+     {
+      "url": "/assets/CinemaMap-vh-t_kPv.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6736,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 6389
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33197,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19813, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31859,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=24061, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29786,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16899, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32172,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=21893, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29020,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=15708, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31476,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20043, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27996,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16006, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31111,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16036, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28151,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=13112, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32537,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=10879, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23350,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17714, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33747,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19031, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21201,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17722, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28778,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=14071, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32217,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20086, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAApCAYAAADAk4LOAAAFgUlEQVR4Aa1XA5BjWRTN2oW17d3YaZtr2962HUzbDNpjszW24mRt28p47v7zq/bXZtrp/lWnXr337j3nPCe85NcypgSFdugCpW5YoDAMRaIMqRi6aKq5E3YqDQO3qAwjVWrD8Ncq/RBpykd8oZUb/kaJutow8r1aP9II0WmLKLIsJyv1w/kqw9Ch2MYdB++12Onxee/QMwvf4/Dk/Lfp/i4nxTXtOoQ4pW5Aj7wpici1A9erdAN2OH64x8OSP9j3Ft3b7aWkTg/Fm91siTra0f9on5sQr9INejH6CUUUpavjFNq1B+Oadhxmnfa8RfEmN8VNAsQhPqF55xHkMzz3jSmChWU6f7/XZKNH+9+hBLOHYozuKQPxyMPUKkrX/K0uWnfFaJGS1QPRtZsOPtr3NsW0uyh6NNCOkU3Yz+bXbT3I8G3xE5EXLXtCXbbqwCO9zPQYPRTZ5vIDXD7U+w7rFDEoUUf7ibHIR4y6bLVPXrz8JVZEql13trxwue/uDivd3fkWRbS6/IA2bID4uk0UpF1N8qLlbBlXs4Ee7HLTfV1j54APvODnSfOWBqtKVvjgLKzF5YdEk5ewRkGlK0i33Eofffc7HT56jD7/6U+qH3Cx7SBLNntH5YIPvODnyfIXZYRVDPqgHtLs5ABHD3YzLuespb7t79FY34DjMwrVrcTuwlT55YMPvOBnRrJ4VXTdNnYug5ucHLBjEpt30701A3Ts+HEa73u6dT3FNWwflY86eMHPk+Yu+i6pzUpRrW7SNDg5JHR4KapmM5Wv2E8Tfcb1HoqqHMHU+uWDD7zg54mz5/2BSnizi9T1Dg4QQXLToGNCkb6tb1NU+QAlGr1++eADrzhn/u8Q2YZhQVlZ5+CAOtqfbhmaUCS1ezNFVm2imDbPmPng5wmz+gwh+oHDce0eUtQ6OGDIyR0uUhUsoO3vfDmmgOezH0mZN59x7MBi++WDL1g/eEiU3avlidO671bkLfwbw5XV2P8Pzo0ydy4t2/0eu33xYSOMOD8hTf4CrBtGMSoXfPLchX+J0ruSePw3LZeK0juPJbYzrhkH0io7B3k164hiGvawhOKMLkrQLyVpZg8rHFW7E2uHOL888IBPlNZ1FPzstSJM694fWr6RwpvcJK60+0HCILTBzZLFNdtAzJaohze60T8qBzyh5ZuOg5e7uwQppofEmf2++DYvmySqGBuKaicF1blQjhuHdvCIMvp8whTTfZzI7RldpwtSzL+F1+wkdZ2TBOW2gIF88PBTzD/gpeREAMEbxnJcaJHNHrpzji0gQCS6hdkEeYt9DF/2qPcEC8RM28Hwmr3sdNyht00byAut2k3gufWNtgtOEOFGUwcXWNDbdNbpgBGxEvKkOQsxivJx33iow0Vw5S6SVTrpVq11ysA2Rp7gTfPfktc6zhtXBBC+adRLshf6sG2RfHPZ5EAc4sVZ83yCN00Fk/4kggu40ZTvIEm5g24qtU4KjBrx/BTTH8ifVASAG7gKrnWxJDcU7x8X6Ecczhm3o6YicvsLXWfh3Ch1W0k8x0nXF+0fFxgt4phz8QvypiwCCFKMqXCnqXExjq10beH+UUA7+nG6mdG/Pu0f3LgFcGrl2s0kNNjpmoJ9o4B29CMO8dMT4Q5ox8uitF6fqsrJOr8qnwNbRzv6hSnG5wP+64C7h9lp30hKNtKdWjtdkbuPA19nJ7Tz3zR/ibgARbhb4AlhavcBebmTHcFl2fvYEnW0ox9xMxKBS8btJ+KiEbq9zA4RthQXDhPa0T9TEe69gWupwc6uBUphquXgf+/FrIjweHQS4/pduMe5ERUMHUd9xv8ZR98CxkS4F2n3EUrUZ10EYNw7BWm9x1GiPssi3GgiGRDKWRYZfXlON+dfNbM+GgIwYdwAAAAASUVORK5CYII=",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAQAAAACach9AAACMUlEQVR4Ae3ShY7jQBAE0Aoz/f9/HTMzhg1zrdKUrJbdx+Kd2nD8VNudfsL/Th///dyQN2TH6f3y/BGpC379rV+S+qqetBOxImNQXL8JCAr2V4iMQXHGNJxeCfZXhSRBcQMfvkOWUdtfzlLgAENmZDcmo2TVmt8OSM2eXxBp3DjHSMFutqS7SbmemzBiR+xpKCNUIRkdkkYxhAkyGoBvyQFEJEefwSmmvBfJuJ6aKqKWnAkvGZOaZXTUgFqYULWNSHUckZuR1HIIimUExutRxwzOLROIG4vKmCKQt364mIlhSyzAf1m9lHZHJZrlAOMMztRRiKimp/rpdJDc9Awry5xTZCte7FHtuS8wJgeYGrex28xNTd086Dik7vUMscQOa8y4DoGtCCSkAKlNwpgNtphjrC6MIHUkR6YWxxs6Sc5xqn222mmCRFzIt8lEdKx+ikCtg91qS2WpwVfBelJCiQJwvzixfI9cxZQWgiSJelKnwBElKYtDOb2MFbhmUigbReQBV0Cg4+qMXSxXSyGUn4UbF8l+7qdSGnTC0XLCmahIgUHLhLOhpVCtw4CzYXvLQWQbJNmxoCsOKAxSgBJno75avolkRw8iIAFcsdc02e9iyCd8tHwmeSSoKTowIgvscSGZUOA7PuCN5b2BX9mQM7S0wYhMNU74zgsPBj3HU7wguAfnxxjFQGBE6pwN+GjME9zHY7zGp8wVxMShYX9NXvEWD3HbwJf4giO4CFIQxXScH1/TM+04kkBiAAAAAElFTkSuQmCC",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1932,
+    "LCP": 6420,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 167.4,
+    "imageKB": 0,
+    "requests": 13,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 6420,
+     "element": "IMG.leaflet-tile leaflet-tile-loaded https://tile.openstreetmap.org/16/38323/22098.png",
+     "url": "https://tile.openstreetmap.org/16/38323/22098.png"
+    },
+    "requests": [
+     {
+      "url": "/contacts",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1048,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88603,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88248
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3370
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6205,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5858
+     },
+     {
+      "url": "/assets/ContactsPage-BKlf2wfw.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1256,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 903
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/assets/CinemaMap-HiHDzQEu.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 50981,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 50626
+     },
+     {
+      "url": "/assets/CinemaMap-vh-t_kPv.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6736,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 6389
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33469,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19813, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32136,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=24061, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29786,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16899, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32172,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=21893, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28791,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=15708, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31233,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20043, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27991,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16006, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31111,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16036, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27857,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=13112, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32789,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=10879, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23350,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17714, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33738,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19031, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21235,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17722, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28749,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=14071, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32197,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20086, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAApCAYAAADAk4LOAAAFgUlEQVR4Aa1XA5BjWRTN2oW17d3YaZtr2962HUzbDNpjszW24mRt28p47v7zq/bXZtrp/lWnXr337j3nPCe85NcypgSFdugCpW5YoDAMRaIMqRi6aKq5E3YqDQO3qAwjVWrD8Ncq/RBpykd8oZUb/kaJutow8r1aP9II0WmLKLIsJyv1w/kqw9Ch2MYdB++12Onxee/QMwvf4/Dk/Lfp/i4nxTXtOoQ4pW5Aj7wpici1A9erdAN2OH64x8OSP9j3Ft3b7aWkTg/Fm91siTra0f9on5sQr9INejH6CUUUpavjFNq1B+Oadhxmnfa8RfEmN8VNAsQhPqF55xHkMzz3jSmChWU6f7/XZKNH+9+hBLOHYozuKQPxyMPUKkrX/K0uWnfFaJGS1QPRtZsOPtr3NsW0uyh6NNCOkU3Yz+bXbT3I8G3xE5EXLXtCXbbqwCO9zPQYPRTZ5vIDXD7U+w7rFDEoUUf7ibHIR4y6bLVPXrz8JVZEql13trxwue/uDivd3fkWRbS6/IA2bID4uk0UpF1N8qLlbBlXs4Ee7HLTfV1j54APvODnSfOWBqtKVvjgLKzF5YdEk5ewRkGlK0i33Eofffc7HT56jD7/6U+qH3Cx7SBLNntH5YIPvODnyfIXZYRVDPqgHtLs5ABHD3YzLuespb7t79FY34DjMwrVrcTuwlT55YMPvOBnRrJ4VXTdNnYug5ucHLBjEpt30701A3Ts+HEa73u6dT3FNWwflY86eMHPk+Yu+i6pzUpRrW7SNDg5JHR4KapmM5Wv2E8Tfcb1HoqqHMHU+uWDD7zg54mz5/2BSnizi9T1Dg4QQXLToGNCkb6tb1NU+QAlGr1++eADrzhn/u8Q2YZhQVlZ5+CAOtqfbhmaUCS1ezNFVm2imDbPmPng5wmz+gwh+oHDce0eUtQ6OGDIyR0uUhUsoO3vfDmmgOezH0mZN59x7MBi++WDL1g/eEiU3avlidO671bkLfwbw5XV2P8Pzo0ydy4t2/0eu33xYSOMOD8hTf4CrBtGMSoXfPLchX+J0ruSePw3LZeK0juPJbYzrhkH0io7B3k164hiGvawhOKMLkrQLyVpZg8rHFW7E2uHOL888IBPlNZ1FPzstSJM694fWr6RwpvcJK60+0HCILTBzZLFNdtAzJaohze60T8qBzyh5ZuOg5e7uwQppofEmf2++DYvmySqGBuKaicF1blQjhuHdvCIMvp8whTTfZzI7RldpwtSzL+F1+wkdZ2TBOW2gIF88PBTzD/gpeREAMEbxnJcaJHNHrpzji0gQCS6hdkEeYt9DF/2qPcEC8RM28Hwmr3sdNyht00byAut2k3gufWNtgtOEOFGUwcXWNDbdNbpgBGxEvKkOQsxivJx33iow0Vw5S6SVTrpVq11ysA2Rp7gTfPfktc6zhtXBBC+adRLshf6sG2RfHPZ5EAc4sVZ83yCN00Fk/4kggu40ZTvIEm5g24qtU4KjBrx/BTTH8ifVASAG7gKrnWxJDcU7x8X6Ecczhm3o6YicvsLXWfh3Ch1W0k8x0nXF+0fFxgt4phz8QvypiwCCFKMqXCnqXExjq10beH+UUA7+nG6mdG/Pu0f3LgFcGrl2s0kNNjpmoJ9o4B29CMO8dMT4Q5ox8uitF6fqsrJOr8qnwNbRzv6hSnG5wP+64C7h9lp30hKNtKdWjtdkbuPA19nJ7Tz3zR/ibgARbhb4AlhavcBebmTHcFl2fvYEnW0ox9xMxKBS8btJ+KiEbq9zA4RthQXDhPa0T9TEe69gWupwc6uBUphquXgf+/FrIjweHQS4/pduMe5ERUMHUd9xv8ZR98CxkS4F2n3EUrUZ10EYNw7BWm9x1GiPssi3GgiGRDKWRYZfXlON+dfNbM+GgIwYdwAAAAASUVORK5CYII=",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAQAAAACach9AAACMUlEQVR4Ae3ShY7jQBAE0Aoz/f9/HTMzhg1zrdKUrJbdx+Kd2nD8VNudfsL/Th///dyQN2TH6f3y/BGpC379rV+S+qqetBOxImNQXL8JCAr2V4iMQXHGNJxeCfZXhSRBcQMfvkOWUdtfzlLgAENmZDcmo2TVmt8OSM2eXxBp3DjHSMFutqS7SbmemzBiR+xpKCNUIRkdkkYxhAkyGoBvyQFEJEefwSmmvBfJuJ6aKqKWnAkvGZOaZXTUgFqYULWNSHUckZuR1HIIimUExutRxwzOLROIG4vKmCKQt364mIlhSyzAf1m9lHZHJZrlAOMMztRRiKimp/rpdJDc9Awry5xTZCte7FHtuS8wJgeYGrex28xNTd086Dik7vUMscQOa8y4DoGtCCSkAKlNwpgNtphjrC6MIHUkR6YWxxs6Sc5xqn222mmCRFzIt8lEdKx+ikCtg91qS2WpwVfBelJCiQJwvzixfI9cxZQWgiSJelKnwBElKYtDOb2MFbhmUigbReQBV0Cg4+qMXSxXSyGUn4UbF8l+7qdSGnTC0XLCmahIgUHLhLOhpVCtw4CzYXvLQWQbJNmxoCsOKAxSgBJno75avolkRw8iIAFcsdc02e9iyCd8tHwmeSSoKTowIgvscSGZUOA7PuCN5b2BX9mQM7S0wYhMNU74zgsPBj3HU7wguAfnxxjFQGBE6pwN+GjME9zHY7zGp8wVxMShYX9NXvEWD3HbwJf4giO4CFIQxXScH1/TM+04kkBiAAAAAElFTkSuQmCC",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1940,
+    "LCP": 6392,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 167.4,
+    "imageKB": 0,
+    "requests": 13,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 6392,
+     "element": "IMG.leaflet-tile leaflet-tile-loaded https://tile.openstreetmap.org/16/38323/22098.png",
+     "url": "https://tile.openstreetmap.org/16/38323/22098.png"
+    },
+    "requests": [
+     {
+      "url": "/contacts",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1048,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88603,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88248
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6205,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5858
+     },
+     {
+      "url": "/assets/ContactsPage-BKlf2wfw.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1256,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 903
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/assets/CinemaMap-HiHDzQEu.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 50981,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 50626
+     },
+     {
+      "url": "/assets/CinemaMap-vh-t_kPv.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6736,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 6389
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33198,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19813, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31865,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=24061, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29843,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16899, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32263,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=21893, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28876,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=15708, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31238,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20043, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28128,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16006, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31293,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16036, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28151,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=13112, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32519,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=10879, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23345,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17714, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33718,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19031, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 20963,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17722, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28800,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=14071, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32426,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20086, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAApCAYAAADAk4LOAAAFgUlEQVR4Aa1XA5BjWRTN2oW17d3YaZtr2962HUzbDNpjszW24mRt28p47v7zq/bXZtrp/lWnXr337j3nPCe85NcypgSFdugCpW5YoDAMRaIMqRi6aKq5E3YqDQO3qAwjVWrD8Ncq/RBpykd8oZUb/kaJutow8r1aP9II0WmLKLIsJyv1w/kqw9Ch2MYdB++12Onxee/QMwvf4/Dk/Lfp/i4nxTXtOoQ4pW5Aj7wpici1A9erdAN2OH64x8OSP9j3Ft3b7aWkTg/Fm91siTra0f9on5sQr9INejH6CUUUpavjFNq1B+Oadhxmnfa8RfEmN8VNAsQhPqF55xHkMzz3jSmChWU6f7/XZKNH+9+hBLOHYozuKQPxyMPUKkrX/K0uWnfFaJGS1QPRtZsOPtr3NsW0uyh6NNCOkU3Yz+bXbT3I8G3xE5EXLXtCXbbqwCO9zPQYPRTZ5vIDXD7U+w7rFDEoUUf7ibHIR4y6bLVPXrz8JVZEql13trxwue/uDivd3fkWRbS6/IA2bID4uk0UpF1N8qLlbBlXs4Ee7HLTfV1j54APvODnSfOWBqtKVvjgLKzF5YdEk5ewRkGlK0i33Eofffc7HT56jD7/6U+qH3Cx7SBLNntH5YIPvODnyfIXZYRVDPqgHtLs5ABHD3YzLuespb7t79FY34DjMwrVrcTuwlT55YMPvOBnRrJ4VXTdNnYug5ucHLBjEpt30701A3Ts+HEa73u6dT3FNWwflY86eMHPk+Yu+i6pzUpRrW7SNDg5JHR4KapmM5Wv2E8Tfcb1HoqqHMHU+uWDD7zg54mz5/2BSnizi9T1Dg4QQXLToGNCkb6tb1NU+QAlGr1++eADrzhn/u8Q2YZhQVlZ5+CAOtqfbhmaUCS1ezNFVm2imDbPmPng5wmz+gwh+oHDce0eUtQ6OGDIyR0uUhUsoO3vfDmmgOezH0mZN59x7MBi++WDL1g/eEiU3avlidO671bkLfwbw5XV2P8Pzo0ydy4t2/0eu33xYSOMOD8hTf4CrBtGMSoXfPLchX+J0ruSePw3LZeK0juPJbYzrhkH0io7B3k164hiGvawhOKMLkrQLyVpZg8rHFW7E2uHOL888IBPlNZ1FPzstSJM694fWr6RwpvcJK60+0HCILTBzZLFNdtAzJaohze60T8qBzyh5ZuOg5e7uwQppofEmf2++DYvmySqGBuKaicF1blQjhuHdvCIMvp8whTTfZzI7RldpwtSzL+F1+wkdZ2TBOW2gIF88PBTzD/gpeREAMEbxnJcaJHNHrpzji0gQCS6hdkEeYt9DF/2qPcEC8RM28Hwmr3sdNyht00byAut2k3gufWNtgtOEOFGUwcXWNDbdNbpgBGxEvKkOQsxivJx33iow0Vw5S6SVTrpVq11ysA2Rp7gTfPfktc6zhtXBBC+adRLshf6sG2RfHPZ5EAc4sVZ83yCN00Fk/4kggu40ZTvIEm5g24qtU4KjBrx/BTTH8ifVASAG7gKrnWxJDcU7x8X6Ecczhm3o6YicvsLXWfh3Ch1W0k8x0nXF+0fFxgt4phz8QvypiwCCFKMqXCnqXExjq10beH+UUA7+nG6mdG/Pu0f3LgFcGrl2s0kNNjpmoJ9o4B29CMO8dMT4Q5ox8uitF6fqsrJOr8qnwNbRzv6hSnG5wP+64C7h9lp30hKNtKdWjtdkbuPA19nJ7Tz3zR/ibgARbhb4AlhavcBebmTHcFl2fvYEnW0ox9xMxKBS8btJ+KiEbq9zA4RthQXDhPa0T9TEe69gWupwc6uBUphquXgf+/FrIjweHQS4/pduMe5ERUMHUd9xv8ZR98CxkS4F2n3EUrUZ10EYNw7BWm9x1GiPssi3GgiGRDKWRYZfXlON+dfNbM+GgIwYdwAAAAASUVORK5CYII=",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAQAAAACach9AAACMUlEQVR4Ae3ShY7jQBAE0Aoz/f9/HTMzhg1zrdKUrJbdx+Kd2nD8VNudfsL/Th///dyQN2TH6f3y/BGpC379rV+S+qqetBOxImNQXL8JCAr2V4iMQXHGNJxeCfZXhSRBcQMfvkOWUdtfzlLgAENmZDcmo2TVmt8OSM2eXxBp3DjHSMFutqS7SbmemzBiR+xpKCNUIRkdkkYxhAkyGoBvyQFEJEefwSmmvBfJuJ6aKqKWnAkvGZOaZXTUgFqYULWNSHUckZuR1HIIimUExutRxwzOLROIG4vKmCKQt364mIlhSyzAf1m9lHZHJZrlAOMMztRRiKimp/rpdJDc9Awry5xTZCte7FHtuS8wJgeYGrex28xNTd086Dik7vUMscQOa8y4DoGtCCSkAKlNwpgNtphjrC6MIHUkR6YWxxs6Sc5xqn222mmCRFzIt8lEdKx+ikCtg91qS2WpwVfBelJCiQJwvzixfI9cxZQWgiSJelKnwBElKYtDOb2MFbhmUigbReQBV0Cg4+qMXSxXSyGUn4UbF8l+7qdSGnTC0XLCmahIgUHLhLOhpVCtw4CzYXvLQWQbJNmxoCsOKAxSgBJno75avolkRw8iIAFcsdc02e9iyCd8tHwmeSSoKTowIgvscSGZUOA7PuCN5b2BX9mQM7S0wYhMNU74zgsPBj3HU7wguAfnxxjFQGBE6pwN+GjME9zHY7zGp8wVxMShYX9NXvEWD3HbwJf4giO4CFIQxXScH1/TM+04kkBiAAAAAElFTkSuQmCC",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1936,
+    "LCP": 6404,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 167.4,
+    "imageKB": 0,
+    "requests": 13,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 6404,
+     "element": "IMG.leaflet-tile leaflet-tile-loaded https://tile.openstreetmap.org/16/38323/22098.png",
+     "url": "https://tile.openstreetmap.org/16/38323/22098.png"
+    },
+    "requests": [
+     {
+      "url": "/contacts",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1048,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88603,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88248
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6205,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5858
+     },
+     {
+      "url": "/assets/ContactsPage-BKlf2wfw.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1256,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 903
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/assets/CinemaMap-HiHDzQEu.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 50981,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 50626
+     },
+     {
+      "url": "/assets/CinemaMap-vh-t_kPv.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6736,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 6389
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33198,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19813, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31865,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=24061, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29787,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16899, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32173,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=21893, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29072,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=15708, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31239,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20043, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28260,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16006, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31107,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16036, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27872,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=13112, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32515,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=10879, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23632,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17714, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33719,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19031, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 21235,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17722, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28750,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=14071, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32202,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20086, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAApCAYAAADAk4LOAAAFgUlEQVR4Aa1XA5BjWRTN2oW17d3YaZtr2962HUzbDNpjszW24mRt28p47v7zq/bXZtrp/lWnXr337j3nPCe85NcypgSFdugCpW5YoDAMRaIMqRi6aKq5E3YqDQO3qAwjVWrD8Ncq/RBpykd8oZUb/kaJutow8r1aP9II0WmLKLIsJyv1w/kqw9Ch2MYdB++12Onxee/QMwvf4/Dk/Lfp/i4nxTXtOoQ4pW5Aj7wpici1A9erdAN2OH64x8OSP9j3Ft3b7aWkTg/Fm91siTra0f9on5sQr9INejH6CUUUpavjFNq1B+Oadhxmnfa8RfEmN8VNAsQhPqF55xHkMzz3jSmChWU6f7/XZKNH+9+hBLOHYozuKQPxyMPUKkrX/K0uWnfFaJGS1QPRtZsOPtr3NsW0uyh6NNCOkU3Yz+bXbT3I8G3xE5EXLXtCXbbqwCO9zPQYPRTZ5vIDXD7U+w7rFDEoUUf7ibHIR4y6bLVPXrz8JVZEql13trxwue/uDivd3fkWRbS6/IA2bID4uk0UpF1N8qLlbBlXs4Ee7HLTfV1j54APvODnSfOWBqtKVvjgLKzF5YdEk5ewRkGlK0i33Eofffc7HT56jD7/6U+qH3Cx7SBLNntH5YIPvODnyfIXZYRVDPqgHtLs5ABHD3YzLuespb7t79FY34DjMwrVrcTuwlT55YMPvOBnRrJ4VXTdNnYug5ucHLBjEpt30701A3Ts+HEa73u6dT3FNWwflY86eMHPk+Yu+i6pzUpRrW7SNDg5JHR4KapmM5Wv2E8Tfcb1HoqqHMHU+uWDD7zg54mz5/2BSnizi9T1Dg4QQXLToGNCkb6tb1NU+QAlGr1++eADrzhn/u8Q2YZhQVlZ5+CAOtqfbhmaUCS1ezNFVm2imDbPmPng5wmz+gwh+oHDce0eUtQ6OGDIyR0uUhUsoO3vfDmmgOezH0mZN59x7MBi++WDL1g/eEiU3avlidO671bkLfwbw5XV2P8Pzo0ydy4t2/0eu33xYSOMOD8hTf4CrBtGMSoXfPLchX+J0ruSePw3LZeK0juPJbYzrhkH0io7B3k164hiGvawhOKMLkrQLyVpZg8rHFW7E2uHOL888IBPlNZ1FPzstSJM694fWr6RwpvcJK60+0HCILTBzZLFNdtAzJaohze60T8qBzyh5ZuOg5e7uwQppofEmf2++DYvmySqGBuKaicF1blQjhuHdvCIMvp8whTTfZzI7RldpwtSzL+F1+wkdZ2TBOW2gIF88PBTzD/gpeREAMEbxnJcaJHNHrpzji0gQCS6hdkEeYt9DF/2qPcEC8RM28Hwmr3sdNyht00byAut2k3gufWNtgtOEOFGUwcXWNDbdNbpgBGxEvKkOQsxivJx33iow0Vw5S6SVTrpVq11ysA2Rp7gTfPfktc6zhtXBBC+adRLshf6sG2RfHPZ5EAc4sVZ83yCN00Fk/4kggu40ZTvIEm5g24qtU4KjBrx/BTTH8ifVASAG7gKrnWxJDcU7x8X6Ecczhm3o6YicvsLXWfh3Ch1W0k8x0nXF+0fFxgt4phz8QvypiwCCFKMqXCnqXExjq10beH+UUA7+nG6mdG/Pu0f3LgFcGrl2s0kNNjpmoJ9o4B29CMO8dMT4Q5ox8uitF6fqsrJOr8qnwNbRzv6hSnG5wP+64C7h9lp30hKNtKdWjtdkbuPA19nJ7Tz3zR/ibgARbhb4AlhavcBebmTHcFl2fvYEnW0ox9xMxKBS8btJ+KiEbq9zA4RthQXDhPa0T9TEe69gWupwc6uBUphquXgf+/FrIjweHQS4/pduMe5ERUMHUd9xv8ZR98CxkS4F2n3EUrUZ10EYNw7BWm9x1GiPssi3GgiGRDKWRYZfXlON+dfNbM+GgIwYdwAAAAASUVORK5CYII=",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAQAAAACach9AAACMUlEQVR4Ae3ShY7jQBAE0Aoz/f9/HTMzhg1zrdKUrJbdx+Kd2nD8VNudfsL/Th///dyQN2TH6f3y/BGpC379rV+S+qqetBOxImNQXL8JCAr2V4iMQXHGNJxeCfZXhSRBcQMfvkOWUdtfzlLgAENmZDcmo2TVmt8OSM2eXxBp3DjHSMFutqS7SbmemzBiR+xpKCNUIRkdkkYxhAkyGoBvyQFEJEefwSmmvBfJuJ6aKqKWnAkvGZOaZXTUgFqYULWNSHUckZuR1HIIimUExutRxwzOLROIG4vKmCKQt364mIlhSyzAf1m9lHZHJZrlAOMMztRRiKimp/rpdJDc9Awry5xTZCte7FHtuS8wJgeYGrex28xNTd086Dik7vUMscQOa8y4DoGtCCSkAKlNwpgNtphjrC6MIHUkR6YWxxs6Sc5xqn222mmCRFzIt8lEdKx+ikCtg91qS2WpwVfBelJCiQJwvzixfI9cxZQWgiSJelKnwBElKYtDOb2MFbhmUigbReQBV0Cg4+qMXSxXSyGUn4UbF8l+7qdSGnTC0XLCmahIgUHLhLOhpVCtw4CzYXvLQWQbJNmxoCsOKAxSgBJno75avolkRw8iIAFcsdc02e9iyCd8tHwmeSSoKTowIgvscSGZUOA7PuCN5b2BX9mQM7S0wYhMNU74zgsPBj3HU7wguAfnxxjFQGBE6pwN+GjME9zHY7zGp8wVxMShYX9NXvEWD3HbwJf4giO4CFIQxXScH1/TM+04kkBiAAAAAElFTkSuQmCC",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     }
+    ]
+   }
+  },
+  {
+   "metrics": {
+    "FCP": 1928,
+    "LCP": 6416,
+    "CLS": 0.006,
+    "blockingTime": 0,
+    "totalKB": 167.4,
+    "imageKB": 0,
+    "requests": 13,
+    "unfinished": [
+     "POST /api/v1/auth/refresh"
+    ]
+   },
+   "detail": {
+    "lcp": {
+     "time": 6416,
+     "element": "IMG.leaflet-tile leaflet-tile-loaded https://tile.openstreetmap.org/16/38323/22098.png",
+     "url": "https://tile.openstreetmap.org/16/38323/22098.png"
+    },
+    "requests": [
+     {
+      "url": "/contacts",
+      "method": "GET",
+      "type": "Document",
+      "bytes": 1048,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "/assets/index-DxeMB6jx.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 88603,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 88248
+     },
+     {
+      "url": "/assets/jsx-runtime-D_Haqy6R.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 3728,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 3375
+     },
+     {
+      "url": "/assets/httpClient-1kimkoeL.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 9773,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 9419
+     },
+     {
+      "url": "/assets/index-XSqz0IV4.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6205,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 5858
+     },
+     {
+      "url": "/assets/ContactsPage-BKlf2wfw.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1256,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 903
+     },
+     {
+      "url": "/assets/cinema-B9EWwbKD.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 1496,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 1143
+     },
+     {
+      "url": "/assets/usePageTitle-DeGAZXXm.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 592,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 271
+     },
+     {
+      "url": "/api/v1/me",
+      "method": "GET",
+      "type": "Fetch",
+      "bytes": 336,
+      "finished": true,
+      "status": 204,
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false
+     },
+     {
+      "url": "/favicon.svg",
+      "method": "GET",
+      "type": "Other",
+      "bytes": 576,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 309
+     },
+     {
+      "url": "/assets/CinemaMap-HiHDzQEu.js",
+      "method": "GET",
+      "type": "Script",
+      "bytes": 50981,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 50626
+     },
+     {
+      "url": "/assets/CinemaMap-vh-t_kPv.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "bytes": 6736,
+      "finished": true,
+      "status": 200,
+      "encoding": "gzip",
+      "cacheControl": "no-cache",
+      "fromCache": false,
+      "received": 6389
+     },
+     {
+      "url": "/api/v1/auth/refresh",
+      "method": "POST",
+      "type": "Fetch",
+      "bytes": 0,
+      "finished": false,
+      "status": 401,
+      "encoding": "gzip",
+      "cacheControl": "no-cache, no-store, max-age=0, must-revalidate",
+      "fromCache": false,
+      "received": 118
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33198,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19813, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31864,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=24061, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29786,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16899, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32172,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=21893, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38324/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 29078,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=15708, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31510,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20043, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28005,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16006, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38323/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 31111,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=16036, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38325/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 27871,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=13112, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32798,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=10879, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22098.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 23631,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17714, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 33718,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=19031, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22097.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 20935,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=17722, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38322/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 28764,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=14071, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "https://tile.openstreetmap.org/16/38326/22099.png",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 32203,
+      "finished": true,
+      "status": 200,
+      "cacheControl": "max-age=20086, stale-while-revalidate=604800, stale-if-error=604800",
+      "fromCache": false,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAApCAYAAADAk4LOAAAFgUlEQVR4Aa1XA5BjWRTN2oW17d3YaZtr2962HUzbDNpjszW24mRt28p47v7zq/bXZtrp/lWnXr337j3nPCe85NcypgSFdugCpW5YoDAMRaIMqRi6aKq5E3YqDQO3qAwjVWrD8Ncq/RBpykd8oZUb/kaJutow8r1aP9II0WmLKLIsJyv1w/kqw9Ch2MYdB++12Onxee/QMwvf4/Dk/Lfp/i4nxTXtOoQ4pW5Aj7wpici1A9erdAN2OH64x8OSP9j3Ft3b7aWkTg/Fm91siTra0f9on5sQr9INejH6CUUUpavjFNq1B+Oadhxmnfa8RfEmN8VNAsQhPqF55xHkMzz3jSmChWU6f7/XZKNH+9+hBLOHYozuKQPxyMPUKkrX/K0uWnfFaJGS1QPRtZsOPtr3NsW0uyh6NNCOkU3Yz+bXbT3I8G3xE5EXLXtCXbbqwCO9zPQYPRTZ5vIDXD7U+w7rFDEoUUf7ibHIR4y6bLVPXrz8JVZEql13trxwue/uDivd3fkWRbS6/IA2bID4uk0UpF1N8qLlbBlXs4Ee7HLTfV1j54APvODnSfOWBqtKVvjgLKzF5YdEk5ewRkGlK0i33Eofffc7HT56jD7/6U+qH3Cx7SBLNntH5YIPvODnyfIXZYRVDPqgHtLs5ABHD3YzLuespb7t79FY34DjMwrVrcTuwlT55YMPvOBnRrJ4VXTdNnYug5ucHLBjEpt30701A3Ts+HEa73u6dT3FNWwflY86eMHPk+Yu+i6pzUpRrW7SNDg5JHR4KapmM5Wv2E8Tfcb1HoqqHMHU+uWDD7zg54mz5/2BSnizi9T1Dg4QQXLToGNCkb6tb1NU+QAlGr1++eADrzhn/u8Q2YZhQVlZ5+CAOtqfbhmaUCS1ezNFVm2imDbPmPng5wmz+gwh+oHDce0eUtQ6OGDIyR0uUhUsoO3vfDmmgOezH0mZN59x7MBi++WDL1g/eEiU3avlidO671bkLfwbw5XV2P8Pzo0ydy4t2/0eu33xYSOMOD8hTf4CrBtGMSoXfPLchX+J0ruSePw3LZeK0juPJbYzrhkH0io7B3k164hiGvawhOKMLkrQLyVpZg8rHFW7E2uHOL888IBPlNZ1FPzstSJM694fWr6RwpvcJK60+0HCILTBzZLFNdtAzJaohze60T8qBzyh5ZuOg5e7uwQppofEmf2++DYvmySqGBuKaicF1blQjhuHdvCIMvp8whTTfZzI7RldpwtSzL+F1+wkdZ2TBOW2gIF88PBTzD/gpeREAMEbxnJcaJHNHrpzji0gQCS6hdkEeYt9DF/2qPcEC8RM28Hwmr3sdNyht00byAut2k3gufWNtgtOEOFGUwcXWNDbdNbpgBGxEvKkOQsxivJx33iow0Vw5S6SVTrpVq11ysA2Rp7gTfPfktc6zhtXBBC+adRLshf6sG2RfHPZ5EAc4sVZ83yCN00Fk/4kggu40ZTvIEm5g24qtU4KjBrx/BTTH8ifVASAG7gKrnWxJDcU7x8X6Ecczhm3o6YicvsLXWfh3Ch1W0k8x0nXF+0fFxgt4phz8QvypiwCCFKMqXCnqXExjq10beH+UUA7+nG6mdG/Pu0f3LgFcGrl2s0kNNjpmoJ9o4B29CMO8dMT4Q5ox8uitF6fqsrJOr8qnwNbRzv6hSnG5wP+64C7h9lp30hKNtKdWjtdkbuPA19nJ7Tz3zR/ibgARbhb4AlhavcBebmTHcFl2fvYEnW0ox9xMxKBS8btJ+KiEbq9zA4RthQXDhPa0T9TEe69gWupwc6uBUphquXgf+/FrIjweHQS4/pduMe5ERUMHUd9xv8ZR98CxkS4F2n3EUrUZ10EYNw7BWm9x1GiPssi3GgiGRDKWRYZfXlON+dfNbM+GgIwYdwAAAAASUVORK5CYII=",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     },
+     {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAQAAAACach9AAACMUlEQVR4Ae3ShY7jQBAE0Aoz/f9/HTMzhg1zrdKUrJbdx+Kd2nD8VNudfsL/Th///dyQN2TH6f3y/BGpC379rV+S+qqetBOxImNQXL8JCAr2V4iMQXHGNJxeCfZXhSRBcQMfvkOWUdtfzlLgAENmZDcmo2TVmt8OSM2eXxBp3DjHSMFutqS7SbmemzBiR+xpKCNUIRkdkkYxhAkyGoBvyQFEJEefwSmmvBfJuJ6aKqKWnAkvGZOaZXTUgFqYULWNSHUckZuR1HIIimUExutRxwzOLROIG4vKmCKQt364mIlhSyzAf1m9lHZHJZrlAOMMztRRiKimp/rpdJDc9Awry5xTZCte7FHtuS8wJgeYGrex28xNTd086Dik7vUMscQOa8y4DoGtCCSkAKlNwpgNtphjrC6MIHUkR6YWxxs6Sc5xqn222mmCRFzIt8lEdKx+ikCtg91qS2WpwVfBelJCiQJwvzixfI9cxZQWgiSJelKnwBElKYtDOb2MFbhmUigbReQBV0Cg4+qMXSxXSyGUn4UbF8l+7qdSGnTC0XLCmahIgUHLhLOhpVCtw4CzYXvLQWQbJNmxoCsOKAxSgBJno75avolkRw8iIAFcsdc02e9iyCd8tHwmeSSoKTowIgvscSGZUOA7PuCN5b2BX9mQM7S0wYhMNU74zgsPBj3HU7wguAfnxxjFQGBE6pwN+GjME9zHY7zGp8wVxMShYX9NXvEWD3HbwJf4giO4CFIQxXScH1/TM+04kkBiAAAAAElFTkSuQmCC",
+      "method": "GET",
+      "type": "Image",
+      "bytes": 0,
+      "finished": true,
+      "fromCache": false,
+      "status": 200,
+      "received": 0
+     }
+    ]
+   }
+  }
+ ]
+}
