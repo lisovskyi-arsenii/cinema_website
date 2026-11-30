@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { GALLERY_PHOTOS, type GalleryPhoto } from '../data/photos'
 
 export function Gallery() {
-  const [active, setActive] = useState<GalleryPhoto | null>(null)
+  const [active, setActive] = useState<{ photo: GalleryPhoto; preview: string } | null>(null)
   const dialogRef = useRef<HTMLDialogElement>(null)
 
   useEffect(() => {
@@ -20,12 +20,18 @@ export function Gallery() {
     return () => dialog.removeEventListener('click', closeOnBackdropClick)
   }, [])
 
+  function open(photo: GalleryPhoto, tile: HTMLButtonElement) {
+    // the file the tile shows is already downloaded: it stands in until the original arrives
+    const preview = tile.querySelector('img')?.currentSrc || photo.thumb
+    setActive({ photo, preview })
+  }
+
   return (
     <>
       <ul className="gallery">
         {GALLERY_PHOTOS.map((photo) => (
           <li key={photo.id}>
-            <button type="button" className="gallery__tile" onClick={() => setActive(photo)} aria-label={`Збільшити: ${photo.alt}`}>
+            <button type="button" className="gallery__tile" onClick={(event) => open(photo, event.currentTarget)} aria-label={`Збільшити: ${photo.alt}`}>
               <img src={photo.thumb} alt={photo.alt} width={300} height={300} loading="lazy" decoding="async" />
             </button>
           </li>
@@ -35,8 +41,10 @@ export function Gallery() {
       <dialog ref={dialogRef} className="lightbox" onClose={() => setActive(null)}>
         {active && (
           <figure>
-            <img src={active.src} alt={active.alt} width={active.width} height={active.height} />
-            <figcaption>{active.alt}</figcaption>
+            {/* `key`: a new element, so the previous photo is not shown while this one loads */}
+            <img key={active.photo.id} src={active.photo.src} alt={active.photo.alt} width={active.photo.width} height={active.photo.height}
+                 style={{ '--ratio': active.photo.width / active.photo.height, backgroundImage: `url("${active.preview}")` } as CSSProperties} />
+            <figcaption>{active.photo.alt}</figcaption>
             <button type="button" className="btn btn--secondary" onClick={() => dialogRef.current?.close()}>Закрити</button>
           </figure>
         )}

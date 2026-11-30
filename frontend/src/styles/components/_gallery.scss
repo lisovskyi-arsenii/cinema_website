@@ -52,10 +52,12 @@
     justify-items: center;
   }
 
+  // as large as the window allows without changing the proportions; sized before the file
+  // arrives, so the preview in the background fills the same frame
   img {
-    max-width: 100%;
-    max-height: 70vh;
+    width: min(calc(92vw - #{$space * 3}), calc(70vh * var(--ratio)), calc(70rem - #{$space * 3}));
     height: auto;
     border-radius: 8px;
+    background: center / cover;
   }
 }
