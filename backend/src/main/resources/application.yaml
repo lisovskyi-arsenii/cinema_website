@@ -1,11 +1,34 @@
 spring:
   application:
     name: backend
+  config:
+    import: optional:file:.env[.properties]
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/cinema}
     username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:}
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: ${GOOGLE_CLIENT_ID:not-configured}
+            client-secret: ${GOOGLE_CLIENT_SECRET:not-configured}
+            scope: openid,profile,email
   jpa:
     open-in-view: false
     hibernate:
       ddl-auto: validate
+
+server:
+  compression:
+    enabled: true
+    min-response-size: 1KB
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+  timezone: ${APP_TIMEZONE:Europe/Kyiv}
+  jwt:
+    signing-key: ${JWT_SIGNING_KEY}
+  seed:
+    enabled: ${SEED_ENABLED:true}

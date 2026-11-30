@@ -1,0 +1,7 @@
+.neon
+node_modules/
+
+# secrets pulled from Neon
+.env
+.env.*
+!.env.example

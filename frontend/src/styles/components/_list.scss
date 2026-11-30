@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+
+.list {
+  @include list-reset;
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $space;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid $color-border;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    &--top {
+      align-items: flex-start;
+    }
+
+    > span {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+.chips {
+  @include list-reset;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+
+  li {
+    padding: 0.2rem 0.65rem;
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: $color-muted;
+  }
+}

@@ -1,0 +1,8 @@
+@use '../abstracts' as *;
+
+.card {
+  padding: $space * 1.25;
+  background: linear-gradient(180deg, $color-surface-raised, $color-surface);
+  border: 1px solid $color-border;
+  border-radius: $radius;
+}

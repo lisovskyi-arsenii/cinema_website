@@ -1,7 +1,6 @@
 package com.lisovskyi.backend.shared.model;
 
 public final class MoneyConstants {
-
     private MoneyConstants() {
         throw new UnsupportedOperationException();
     }

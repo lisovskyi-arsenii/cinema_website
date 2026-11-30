@@ -1,7 +1,6 @@
 package com.lisovskyi.backend.hall.internal.model;
 
 public final class HallConstants {
-
     private HallConstants() {
         throw new UnsupportedOperationException();
     }

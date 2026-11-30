@@ -1,0 +1,85 @@
+// States of the interface: loading, error, empty result, notification
+@use '../abstracts' as *;
+
+.loader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: $space;
+  color: $color-muted;
+
+  &__spinner {
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 2px solid $color-border;
+    border-top-color: $color-accent;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.skeleton {
+  min-height: 1rem;
+  border-radius: 8px;
+  background: linear-gradient(100deg, $color-surface 30%, $color-surface-raised 50%, $color-surface 70%) 0 0 / 200% 100%;
+  animation: shimmer 1.3s ease-in-out infinite;
+
+  &--poster {
+    aspect-ratio: 2 / 3;
+    width: 100%;
+    border-radius: $radius;
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.error-state {
+  padding: $space;
+  color: $color-danger;
+}
+
+.empty {
+  display: grid;
+  gap: $space;
+  justify-items: start;
+  padding: $space * 2;
+  border: 1px dashed $color-border;
+  border-radius: $radius;
+}
+
+.banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $space;
+  padding: $space;
+  border: 1px solid $color-accent;
+  border-radius: $radius;
+
+  p,
+  span {
+    margin: 0;
+    flex: 1;
+  }
+
+  &--success {
+    border-color: $color-success;
+  }
+}
+
+@include reduced-motion {
+  .skeleton,
+  .loader__spinner {
+    animation: none;
+  }
+}

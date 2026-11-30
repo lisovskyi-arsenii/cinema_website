@@ -1,0 +1,75 @@
+@use '../abstracts' as *;
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border: 1px solid transparent;
+  border-radius: $radius;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  &--primary {
+    background: $color-accent;
+    color: $color-accent-contrast;
+
+    &:hover:not(:disabled) {
+      background: #ffc21f;
+      box-shadow: 0 6px 18px rgba(245, 179, 1, 0.25);
+    }
+  }
+
+  &--secondary {
+    background: transparent;
+    border-color: $color-border;
+    color: $color-text;
+
+    &:hover:not(:disabled) {
+      border-color: #3a4660;
+      background: rgba(255, 255, 255, 0.04);
+    }
+  }
+
+  &--google {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    background: #fff;
+    border-color: #dadce0;
+    color: #3c4043;
+
+    &:hover {
+      background: #f8f9fa;
+    }
+  }
+}
+
+.btn-link {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: $color-muted;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@include reduced-motion {
+  .btn {
+    transition: none;
+  }
+}

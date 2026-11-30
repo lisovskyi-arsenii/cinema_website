@@ -1,0 +1,108 @@
+@use '../abstracts' as *;
+
+// Full-height frame: only the content area scrolls, header and breadcrumbs stay in place
+.layout {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+
+  &__header {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $space;
+    padding: $space * 0.6 $space;
+    background: rgba(19, 24, 34, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid $color-border;
+
+    @include below($breakpoint-tablet) {
+      gap: 0.5rem;
+    }
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: $color-text;
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+  }
+
+  &__logo {
+    position: relative;
+    width: 1.5rem;
+    height: 1.1rem;
+    border-radius: 4px;
+    background: $color-accent;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0.55rem;
+      top: 0.28rem;
+      border-left: 0.5rem solid $color-accent-contrast;
+      border-top: 0.27rem solid transparent;
+      border-bottom: 0.27rem solid transparent;
+    }
+  }
+
+  &__content {
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-width: 0;
+    overscroll-behavior: contain;
+  }
+
+  &__inner {
+    width: 100%;
+    max-width: $content-width;
+    margin: 0 auto;
+    padding: $space * 1.25 $space $space * 3;
+    min-width: 0;
+  }
+}
+
+.page {
+  animation: page-in 0.25s ease both;
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: -4rem;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  border-radius: $radius;
+  background: $color-accent;
+  color: $color-accent-contrast;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.15s ease;
+
+  &:focus {
+    top: 0.5rem;
+  }
+}
+
+@include reduced-motion {
+  .page {
+    animation: none;
+  }
+
+  .skip-link {
+    transition: none;
+  }
+}

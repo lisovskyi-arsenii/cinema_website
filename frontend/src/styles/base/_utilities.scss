@@ -1,0 +1,32 @@
+@use '../abstracts' as *;
+
+.stack {
+  display: grid;
+  gap: $space;
+  min-width: 0;
+
+  &--large {
+    gap: $space * 2.5;
+  }
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: $space;
+}
+
+.muted {
+  margin: 0;
+  color: $color-muted;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

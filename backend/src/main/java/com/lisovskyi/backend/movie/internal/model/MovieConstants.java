@@ -1,7 +1,6 @@
 package com.lisovskyi.backend.movie.internal.model;
 
 public final class MovieConstants {
-
     private MovieConstants() {
         throw new UnsupportedOperationException();
     }

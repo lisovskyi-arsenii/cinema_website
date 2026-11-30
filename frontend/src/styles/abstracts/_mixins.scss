@@ -1,0 +1,36 @@
+@use 'variables' as *;
+
+// Styles for viewports not wider than the breakpoint
+@mixin below($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+// Styles for users who asked the system to minimise animations
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin list-reset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// A raised block on top of the page background
+@mixin surface {
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+}
+
+// The chosen item in a group: seat, page number, date tab
+@mixin selected {
+  background: $color-accent;
+  border-color: $color-accent;
+  color: $color-accent-contrast;
+  font-weight: 700;
+}

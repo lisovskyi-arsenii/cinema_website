@@ -1,0 +1,35 @@
+@use '../abstracts' as *;
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: $space * 0.75;
+  margin-left: auto;
+
+  &__profile {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: $color-text;
+    text-decoration: none;
+  }
+
+  &__name {
+    max-width: 9rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+.avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, $color-accent, #ff9f1a);
+  color: $color-accent-contrast;
+  font-size: 0.9rem;
+  font-weight: 800;
+}

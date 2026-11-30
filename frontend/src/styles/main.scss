@@ -1,0 +1,32 @@
+// The only stylesheet imported by the app: it just assembles the partials.
+// Order defines the cascade: from general rules to specific ones.
+
+@use 'base/global';
+@use 'base/typography';
+@use 'base/utilities';
+
+@use 'layout/layout';
+@use 'layout/main-menu';
+@use 'layout/user-menu';
+@use 'layout/breadcrumbs';
+@use 'layout/side-menu';
+
+@use 'components/button';
+@use 'components/form';
+@use 'components/card';
+@use 'components/list';
+@use 'components/feedback';
+@use 'components/pagination';
+@use 'components/poster';
+@use 'components/movie-card';
+@use 'components/hero';
+@use 'components/gallery';
+@use 'components/share';
+
+@use 'features/movies';
+@use 'features/schedule';
+@use 'features/booking';
+@use 'features/reviews';
+
+@use 'pages/halls';
+@use 'pages/contacts';

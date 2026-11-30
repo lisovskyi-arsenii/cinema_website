@@ -1,0 +1,30 @@
+@use '../abstracts' as *;
+
+.filters {
+  @include surface;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: $space * 0.75;
+  align-items: end;
+  padding: $space;
+}
+
+.movie-details {
+  display: grid;
+  grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
+  gap: $space * 2;
+  align-items: start;
+
+  &__poster .poster {
+    border-radius: $radius;
+    box-shadow: $shadow-raised;
+  }
+
+  @include below($breakpoint-tablet) {
+    grid-template-columns: minmax(0, 1fr);
+
+    &__poster {
+      max-width: 14rem;
+    }
+  }
+}

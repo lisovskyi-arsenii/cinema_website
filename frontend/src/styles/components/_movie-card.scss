@@ -1,0 +1,55 @@
+@use '../abstracts' as *;
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  gap: $space * 1.25;
+}
+
+.movie-card {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+  min-width: 0;
+  // skip rendering of off-screen cards
+  content-visibility: auto;
+  contain-intrinsic-size: auto 18rem;
+
+  &__link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &__poster {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 2 / 3;
+    border-radius: $radius;
+    background: $color-surface;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  &__link:hover &__poster,
+  &__link:focus-visible &__poster {
+    transform: translateY(-4px);
+    box-shadow: $shadow-raised;
+  }
+
+  &__title {
+    margin: 0.4rem 0 0;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+
+  &__meta {
+    margin: 0;
+    color: $color-muted;
+    font-size: 0.85rem;
+  }
+}
+
+@include reduced-motion {
+  .movie-card__poster {
+    transition: none;
+  }
+}

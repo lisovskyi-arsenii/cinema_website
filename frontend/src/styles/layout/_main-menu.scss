@@ -1,0 +1,155 @@
+@use '../abstracts' as *;
+
+.main-menu {
+  flex: 1;
+  min-width: 0;
+
+  &__burger {
+    display: none;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    background: transparent;
+    color: $color-text;
+    font: inherit;
+  }
+
+  &__list {
+    @include list-reset;
+    display: flex;
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 $space * 0.9;
+
+    + .main-menu__item {
+      border-left: 1px solid $color-border;
+    }
+
+    > a {
+      position: relative;
+      padding: 0.4rem 0;
+      color: $color-muted;
+      text-decoration: none;
+      transition: color 0.15s ease;
+
+      &:hover,
+      &.active {
+        color: $color-text;
+      }
+
+      // underline of the current page
+      &.active::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -0.3rem;
+        height: 2px;
+        border-radius: 2px;
+        background: $color-accent;
+      }
+    }
+  }
+
+  &__toggle {
+    margin-left: 0.25rem;
+    padding: 0.25rem;
+    border: 0;
+    background: transparent;
+    color: $color-muted;
+    cursor: pointer;
+  }
+
+  &__sub {
+    @include list-reset;
+    @include surface;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 30;
+    display: none;
+    min-width: 12rem;
+    padding: 0.4rem;
+    box-shadow: $shadow-raised;
+
+    a {
+      display: block;
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      color: $color-text;
+      text-decoration: none;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.06);
+      }
+    }
+  }
+
+  &__item.has-sub:hover > &__sub,
+  &__item.has-sub:focus-within > &__sub,
+  &__item.is-open > &__sub {
+    display: block;
+  }
+
+  &__item.has-sub.is-dismissed > &__sub {
+    display: none;
+  }
+}
+
+// Mobile: burger button, vertical list, submenus open only by tap.
+// Keep this block last: it overrides rules of the same specificity above.
+@include below($breakpoint-tablet) {
+  .main-menu {
+    order: 3;
+    flex-basis: 100%;
+
+    &__burger {
+      display: inline-block;
+    }
+
+    &__list {
+      display: none;
+      flex-direction: column;
+      margin-top: 0.5rem;
+
+      &.is-open {
+        display: flex;
+      }
+    }
+
+    &__item {
+      flex-wrap: wrap;
+      padding: 0;
+
+      + .main-menu__item {
+        border-left: 0;
+        border-top: 1px solid $color-border;
+      }
+
+      > a {
+        flex: 1;
+        padding: 0.7rem 0.25rem;
+      }
+    }
+
+    &__sub {
+      position: static;
+      flex-basis: 100%;
+      border: 0;
+      box-shadow: none;
+    }
+
+    &__item.has-sub:hover > &__sub,
+    &__item.has-sub:focus-within > &__sub {
+      display: none;
+    }
+
+    &__item.has-sub.is-open > &__sub {
+      display: block;
+    }
+  }
+}

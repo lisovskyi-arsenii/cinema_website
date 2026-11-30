@@ -5,7 +5,6 @@ import org.hibernate.Hibernate;
 
 @MappedSuperclass
 public abstract class BaseEntity<ID> {
-
     public abstract ID getId();
 
     @Override

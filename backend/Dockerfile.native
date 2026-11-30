@@ -1,0 +1,31 @@
+FROM ghcr.io/graalvm/native-image-community:25 AS builder
+WORKDIR /build
+
+ARG BUILD_WORKERS=8
+ARG MEM_PERCENT=75
+ENV NATIVE_IMAGE_OPTIONS="--parallelism=${BUILD_WORKERS} -J-XX:MaxRAMPercentage=${MEM_PERCENT} -march=compatibility"
+
+COPY --chmod=755 gradlew ./
+COPY gradle gradle
+COPY settings.gradle.kts build.gradle.kts ./
+COPY src src
+
+RUN microdnf install -y findutils
+
+RUN --mount=type=cache,target=/root/.gradle \
+    ./gradlew nativeCompile --no-daemon --max-workers=${BUILD_WORKERS}
+
+
+FROM debian:bookworm-slim AS runner
+WORKDIR /application
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends zlib1g ca-certificates && \
+    rm -rf /var/lib/apt/lists/* && \
+    useradd --system --user-group app
+
+COPY --from=builder /build/build/native/nativeCompile/backend ./app
+
+USER app:app
+EXPOSE 8080
+ENTRYPOINT ["./app"]

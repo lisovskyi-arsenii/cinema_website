@@ -22,7 +22,7 @@ import static com.lisovskyi.backend.shared.model.MoneyConstants.PRICE_SCALE;
 @AllArgsConstructor
 @Builder
 public class Screening extends BaseEntity<Long> {
-
+    
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "screenings_id_seq")
     @SequenceGenerator(name = "screenings_id_seq", sequenceName = "screenings_id_seq", allocationSize = 1)

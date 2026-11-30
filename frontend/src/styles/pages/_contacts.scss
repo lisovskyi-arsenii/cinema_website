@@ -1,0 +1,16 @@
+@use '../abstracts' as *;
+
+.contacts {
+  font-style: normal;
+
+  p {
+    margin: 0.3rem 0;
+  }
+}
+
+.map {
+  height: 24rem;
+  border-radius: $radius;
+  // keeps Leaflet layers below the header and its submenus
+  z-index: 0;
+}

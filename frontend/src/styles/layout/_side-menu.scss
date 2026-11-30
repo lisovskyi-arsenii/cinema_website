@@ -1,0 +1,51 @@
+@use '../abstracts' as *;
+
+$side-width: 16rem;
+// each nesting level is indented by this value more than the previous one
+$side-indent: 1rem;
+
+.with-side-menu {
+  display: grid;
+  grid-template-columns: $side-width minmax(0, 1fr);
+  gap: $space * 1.5;
+  align-items: start;
+
+  &__content {
+    min-width: 0;
+  }
+
+  @include below($breakpoint-tablet) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.side-menu {
+  @include surface;
+  position: sticky;
+  top: 0;
+  // a menu taller than the page scrolls on its own
+  max-height: calc(100dvh - 9rem);
+  overflow-y: auto;
+  padding: 0.5rem 0;
+
+  &__list {
+    @include list-reset;
+  }
+
+  &__link {
+    display: block;
+    padding: 0.45rem $space 0.45rem calc($space + var(--level, 0) * #{$side-indent});
+    color: $color-muted;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-text;
+      background: rgba(255, 255, 255, 0.05);
+    }
+  }
+
+  @include below($breakpoint-tablet) {
+    position: static;
+    max-height: 14rem;
+  }
+}

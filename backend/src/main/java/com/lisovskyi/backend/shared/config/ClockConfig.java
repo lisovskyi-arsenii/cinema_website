@@ -7,7 +7,6 @@ import java.time.Clock;
 
 @Configuration(proxyBeanMethods = false)
 public class ClockConfig {
-
     @Bean
     public Clock clock() {
         return Clock.systemUTC();

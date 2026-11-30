@@ -1,7 +1,7 @@
 package com.lisovskyi.backend.user.internal.model;
 
-import com.lisovskyi.backend.user.api.Provider;
 import com.lisovskyi.backend.shared.model.BaseEntity;
+import com.lisovskyi.backend.user.api.Provider;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -32,11 +32,11 @@ public class User extends BaseEntity<UUID> {
     @Column(name = "email", unique = true, nullable = false, length = EMAIL_MAX_LENGTH)
     private String email;
 
-    @Column(name = "password", length = PASSWORD_HASH_MAX_LENGTH)
-    private String password;
-
     @Column(name = "name", nullable = false, length = NAME_MAX_LENGTH)
     private String name;
+
+    @Column(name = "password_hash", length = PASSWORD_HASH_LENGTH)
+    private String password;
 
     @Column(name = "avatar_url", length = AVATAR_URL_MAX_LENGTH)
     private String avatarUrl;

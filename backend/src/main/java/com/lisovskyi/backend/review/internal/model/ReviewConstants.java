@@ -1,7 +1,6 @@
 package com.lisovskyi.backend.review.internal.model;
 
 public final class ReviewConstants {
-
     private ReviewConstants() {
         throw new UnsupportedOperationException();
     }

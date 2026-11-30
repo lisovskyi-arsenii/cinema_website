@@ -49,21 +49,4 @@ public class Booking extends BaseEntity<UUID> {
     private Instant createdAt;
 
     protected Booking() {}
-
-    public void confirm() {
-        transitionTo(BookingStatus.CONFIRMED);
-    }
-
-    public void cancelled() {
-        transitionTo(BookingStatus.CANCELLED);
-    }
-
-    private void transitionTo(BookingStatus next) {
-        if (!this.status.canTransitionTo(next)) {
-            throw new IllegalStateException(
-                    "Cannot transition booking from %s to %s".formatted(this.status, next)
-            );
-        }
-        this.status = next;
-    }
 }

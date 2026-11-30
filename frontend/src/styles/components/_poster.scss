@@ -1,0 +1,60 @@
+// Movie poster with the labels shown on top of it
+@use '../abstracts' as *;
+
+.poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: $color-surface;
+
+  &--fallback {
+    display: grid;
+    place-items: center;
+    padding: $space;
+    text-align: center;
+    background: linear-gradient(160deg, #2b3550, #161a24);
+    color: $color-muted;
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 0.5rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  &--age {
+    left: 0.5rem;
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  &--soon {
+    right: 0.5rem;
+    background: $color-accent;
+    color: $color-accent-contrast;
+  }
+
+  &--rating {
+    top: auto;
+    right: 0.5rem;
+    bottom: 0.5rem;
+    background: rgba(0, 0, 0, 0.72);
+    color: $color-accent;
+    backdrop-filter: blur(4px);
+  }
+}
+
+.rating {
+  color: $color-accent;
+  font-weight: 700;
+
+  small {
+    display: inline;
+    color: $color-muted;
+    font-weight: 400;
+  }
+}

@@ -1,10 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <meta name="theme-color" content="#0b0e14" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Афіша, розклад сеансів, онлайн-квитки та бонуси для постійних глядачів." />
+    <title>Кінотеатр</title>
+    <script>
+      if (location.pathname === '/' || location.pathname === '/movies') {
+        var movies = document.createElement('link')
+        movies.rel = 'preload'
+        movies.as = 'fetch'
+        movies.href = '/api/v1/movies'
+        movies.setAttribute('crossorigin', '')
+        document.head.appendChild(movies)
+      }
+      if (location.pathname === '/') {
+        var hero = document.createElement('link')
+        hero.rel = 'preload'
+        hero.as = 'image'
+        hero.setAttribute('imagesrcset', '/images/hero/1-sm.jpg 800w, /images/hero/1.jpg 1600w')
+        hero.setAttribute('imagesizes', '(max-width: 62rem) 100vw, 960px')
+        hero.setAttribute('fetchpriority', 'high')
+        document.head.appendChild(hero)
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

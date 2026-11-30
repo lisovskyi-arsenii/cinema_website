@@ -1,0 +1,40 @@
+@use '../abstracts' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2c364b transparent;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(60rem 28rem at 85% -8%, rgba(245, 179, 1, 0.07), transparent 70%), $color-bg;
+  color-scheme: dark;
+  color: $color-text;
+  font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: $color-accent;
+}
+
+:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(245, 179, 1, 0.35);
+}

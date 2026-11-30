@@ -71,15 +71,4 @@ public class Movie extends BaseEntity<Long> {
     public void addGenre(Genre genre) {
         this.genres.add(genre);
     }
-
-    public void removeGenre(Genre genre) {
-        this.genres.remove(genre);
-    }
-
-    public void setGenres(Set<Genre> genres) {
-        this.genres.clear();
-        if (genres != null) {
-            this.genres.addAll(genres);
-        }
-    }
 }

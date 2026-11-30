@@ -5,19 +5,21 @@ import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
 import java.util.Collection;
+import java.util.List;
 import java.util.UUID;
 
 public record SecurityUser(
         UUID id,
         String email,
         String password,
-        boolean enabled,
-        Collection<? extends GrantedAuthority> authorities
+        String name,
+        String avatarUrl
+
 ) implements UserDetails {
 
     @Override
     public @NonNull Collection<? extends GrantedAuthority> getAuthorities() {
-        return authorities;
+        return List.of();
     }
 
     @Override
@@ -31,22 +33,7 @@ public record SecurityUser(
     }
 
     @Override
-    public boolean isAccountNonExpired() {
-        return UserDetails.super.isAccountNonExpired();
-    }
-
-    @Override
-    public boolean isAccountNonLocked() {
-        return UserDetails.super.isAccountNonLocked();
-    }
-
-    @Override
-    public boolean isCredentialsNonExpired() {
-        return UserDetails.super.isCredentialsNonExpired();
-    }
-
-    @Override
-    public boolean isEnabled() {
-        return enabled;
+    public @NonNull String toString() {
+        return "SecurityUser[id=" + id + ", email=" + email + ", password=[PROTECTED]]";
     }
 }

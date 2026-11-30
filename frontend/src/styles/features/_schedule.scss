@@ -1,0 +1,72 @@
+@use '../abstracts' as *;
+
+.day-title {
+  margin: 0 0 0.5rem;
+
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.date-tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding-bottom: 0.4rem;
+  overflow-x: auto;
+
+  &__tab {
+    flex: none;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid $color-border;
+    border-radius: 999px;
+    background: transparent;
+    color: $color-text;
+    font: inherit;
+    cursor: pointer;
+
+    &.is-selected {
+      @include selected;
+    }
+  }
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: $space;
+  padding: $space 0;
+  border-bottom: 1px solid $color-border;
+
+  h3 {
+    margin: 0;
+  }
+}
+
+.times {
+  @include list-reset;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.time-chip {
+  @include surface;
+  display: grid;
+  gap: 0.1rem;
+  min-width: 5.5rem;
+  padding: 0.5rem 0.75rem;
+  color: $color-text;
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    border-color: $color-accent;
+    background: rgba(245, 179, 1, 0.1);
+  }
+
+  strong {
+    font-size: 1.1rem;
+  }
+}

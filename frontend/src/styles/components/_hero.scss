@@ -1,0 +1,91 @@
+// Image slider on the home page
+@use '../abstracts' as *;
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: $radius * 1.5;
+  background: $color-surface;
+  box-shadow: $shadow-raised;
+  aspect-ratio: 5 / 2;
+  min-height: 14rem;
+
+  &__slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease, visibility 0.6s;
+
+    &.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    display: grid;
+    gap: 0.5rem;
+    justify-items: start;
+    padding: $space * 2 $space * 1.5 $space * 2.5;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+    }
+
+    p {
+      margin: 0;
+      max-width: 36rem;
+      color: #d4dae6;
+    }
+  }
+
+  &__dots {
+    position: absolute;
+    right: $space * 0.5;
+    bottom: $space * 0.25;
+    display: flex;
+
+    button {
+      position: relative;
+      width: 1.75rem;
+      height: 1.75rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0.5rem;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.45);
+      }
+
+      &.is-active::after {
+        background: $color-accent;
+      }
+    }
+  }
+
+  @include below($breakpoint-tablet) {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@include reduced-motion {
+  .hero__slide {
+    transition: none;
+  }
+}

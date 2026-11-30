@@ -1,0 +1,5 @@
+app:
+  seed:
+    enabled: false
+  jwt:
+    signing-key: dGVzdC1vbmx5LXNpZ25pbmcta2V5LWZvci1jaW5lbWEtYmFja2VuZC10ZXN0cw==

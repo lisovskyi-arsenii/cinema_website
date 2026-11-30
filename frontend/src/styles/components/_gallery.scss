@@ -1,0 +1,61 @@
+@use '../abstracts' as *;
+
+// Tiles are always 300×300 (narrower only on very small screens);
+// object-fit crops originals of any size and ratio
+.gallery {
+  @include list-reset;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 300px));
+  gap: $space;
+  justify-content: center;
+
+  &__tile {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: $radius;
+    overflow: hidden;
+    background: $color-surface;
+    cursor: zoom-in;
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.25s ease;
+    }
+
+    &:hover img,
+    &:focus-visible img {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.lightbox {
+  @include surface;
+  max-width: min(92vw, 70rem);
+  padding: $space;
+  color: $color-text;
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  figure {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    justify-items: center;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 70vh;
+    height: auto;
+    border-radius: 8px;
+  }
+}

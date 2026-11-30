@@ -1,0 +1,25 @@
+@use '../abstracts' as *;
+
+.hall-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: $space * 1.25;
+}
+
+.hall {
+  display: grid;
+  gap: 0.5rem;
+
+  img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+    border-radius: $radius;
+  }
+
+  h2,
+  p {
+    margin: 0;
+  }
+}

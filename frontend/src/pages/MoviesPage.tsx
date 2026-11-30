@@ -1,0 +1,52 @@
+import { useSearchParams } from 'react-router'
+import { ErrorState } from '../components/ErrorState'
+import { MovieGridSkeleton } from '../components/Skeleton'
+import { MovieCard } from '../components/MovieCard'
+import { Pagination } from '../components/Pagination'
+import { MovieFilters } from '../features/movies/MovieFilters'
+import { useMovieList } from '../features/movies/useMovieList'
+import { useMovies } from '../hooks/useCatalog'
+import { usePageTitle } from '../hooks/usePageTitle'
+import { useState } from 'react'
+
+export default function MoviesPage() {
+  usePageTitle('Афіша')
+  const { data: movies, isPending, error, refetch } = useMovies()
+
+  if (isPending) return <MovieGridSkeleton />
+  if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
+  return <MovieCatalogue movies={movies} />
+}
+
+function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovieList>[0] }>) {
+  const [, setParams] = useSearchParams()
+  const [resetCount, setResetCount] = useState(0)
+  const { filters, genres, items, total, pageCount, update } = useMovieList(movies)
+
+  function resetFilters() {
+    setParams({}, { replace: true })
+    setResetCount((count) => count + 1)
+  }
+
+  return (
+    <div className="stack">
+      <h1>Афіша</h1>
+      <MovieFilters key={resetCount} filters={filters} genres={genres} onChange={update} onReset={resetFilters} />
+
+      <p className="muted" aria-live="polite">{total} {total === 1 ? 'фільм' : 'фільмів'}</p>
+
+      {items.length === 0 ? (
+        <div className="empty">
+          <p>За вашим запитом нічого не знайдено.</p>
+          <button type="button" className="btn btn--secondary" onClick={resetFilters}>Скинути фільтри</button>
+        </div>
+      ) : (
+        <div className="movie-grid">
+          {items.map((movie, index) => <MovieCard key={movie.id} movie={movie} priority={index < 5} headingLevel={2} />)}
+        </div>
+      )}
+
+      <Pagination page={filters.page} pageCount={pageCount} onChange={(page) => update({ page: String(page) })} />
+    </div>
+  )
+}
