@@ -23,7 +23,7 @@ export function Poster({ src, title, width, height, priority = false, sizes }: R
   }
 
   const srcSet = LOCAL_POSTER.test(src)
-    ? `${src.replace(/\.jpg$/, '-sm.jpg')} 300w, ${src.replace(/\.jpg$/, '-md.jpg')} 450w, ${src} 600w`
+    ? `${src.replace(/\.jpg$/, '-sm.jpg')} 300w, ${src.replace(/\.jpg$/, '-360.jpg')} 360w, ${src.replace(/\.jpg$/, '-md.jpg')} 450w, ${src} 600w`
     : undefined
 
   return (
