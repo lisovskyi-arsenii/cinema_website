@@ -28,7 +28,6 @@
     margin: 0;
   }
 
-  // tablet: the photo sits beside the text instead of filling the whole width
   @include from($breakpoint-phone) {
     grid-template-columns: 14rem minmax(0, 1fr);
     grid-template-rows: auto 1fr;
@@ -38,7 +37,6 @@
     }
   }
 
-  // desktop: three narrow cards side by side, photo on top again
   @include from($breakpoint-desktop) {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: none;

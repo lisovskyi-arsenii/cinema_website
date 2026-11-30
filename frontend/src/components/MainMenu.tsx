@@ -46,7 +46,7 @@ export function MainMenu() {
               onMouseLeave={() => setDismissedItem((current) => (current === item.label ? null : current))}
               onFocus={() => setDismissedItem((current) => (current === item.label ? null : current))}>
             <NavLink to={item.to ?? '/'} end={item.to === '/'} onClick={(event) => closeAll(event, item.label)}
-                     onMouseEnter={() => preloadRoute(item.to ?? '/')} onFocus={() => preloadRoute(item.to ?? '/')}>{item.label}</NavLink>
+                    onMouseEnter={() => preloadRoute(item.to ?? '/')} onFocus={() => preloadRoute(item.to ?? '/')}>{item.label}</NavLink>
             {item.children && (
               <>
                 <button type="button" className="main-menu__toggle" aria-label={`Підменю «${item.label}»`}
@@ -58,7 +58,7 @@ export function MainMenu() {
                   {item.children.map((child) => (
                     <li key={child.label}>
                       <NavLink to={child.to ?? '/'} onClick={(event) => closeAll(event, item.label)}
-                               onMouseEnter={() => preloadRoute(child.to ?? '/')} onFocus={() => preloadRoute(child.to ?? '/')}>{child.label}</NavLink>
+                              onMouseEnter={() => preloadRoute(child.to ?? '/')} onFocus={() => preloadRoute(child.to ?? '/')}>{child.label}</NavLink>
                     </li>
                   ))}
                 </ul>

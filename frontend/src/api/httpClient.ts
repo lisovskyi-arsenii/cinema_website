@@ -34,6 +34,7 @@ function readCookie(name: string): string | undefined {
 
 async function toApiError(response: Response): Promise<ApiError> {
   const body = (await response.json().catch(() => ({}))) as ApiErrorBody
+  
   return new ApiError(
     response.status,
     body.code ?? 'UNKNOWN_ERROR',

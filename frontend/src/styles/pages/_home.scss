@@ -8,19 +8,16 @@ $soon-poster: 6.5rem;
   gap: $space * 2.5;
   align-items: start;
 
-  // narrow screens keep the list short
   &__now .movie-grid > .movie-card:nth-of-type(n + 6) {
     display: none;
   }
 }
 
-// Desktop: "now showing" on the left, "coming soon" as a side column
 @include from($breakpoint-desktop) {
   .home-showcase {
     grid-template-columns: minmax(0, 1fr) clamp(17rem, 22vw, 24rem);
     gap: $space * 2;
 
-    // 12 cards fill 4 or 6 columns without an incomplete row
     &__now .movie-grid {
       grid-template-columns: repeat(4, minmax(0, 1fr));
 
@@ -33,7 +30,6 @@ $soon-poster: 6.5rem;
       grid-template-columns: minmax(0, 1fr);
     }
 
-    // a horizontal card: poster on the left, title and genres beside it
     &__soon .movie-card {
       grid-template-columns: $soon-poster minmax(0, 1fr);
       grid-template-rows: auto 1fr;
@@ -51,7 +47,6 @@ $soon-poster: 6.5rem;
         grid-row: 1 / -1;
       }
 
-      // the column is already titled "coming soon"; on a small poster the label hides the age rating
       .badge--soon {
         display: none;
       }

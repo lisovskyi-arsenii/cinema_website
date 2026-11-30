@@ -2,11 +2,9 @@
 
 .booking {
   display: grid;
-  // without minmax(0, …) the wide seat map would stretch the column past the screen
   grid-template-columns: minmax(0, 1fr);
   gap: $space * 1.25;
 
-  // desktop: the total and the button stay beside the seat map while it scrolls
   @include from($breakpoint-desktop) {
     grid-template-columns: minmax(0, 1fr) minmax(18rem, 22rem);
     align-items: start;
@@ -25,7 +23,6 @@
     }
   }
 
-  // on mobile the total and the button stick to the bottom of the screen
   &__checkout {
     display: grid;
     gap: $space;
@@ -46,7 +43,6 @@
 }
 
 .seat-map {
-  // reset the fieldset defaults; by default it can't be narrower than its content
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -102,7 +98,6 @@
     height: 2rem;
   }
 
-  // seats grow with the window, limited by its height so that the whole hall stays visible
   @include from($breakpoint-desktop) {
     width: clamp(2.25rem, min(2.6vw, 5.2vh), 3.5rem);
     height: clamp(2.25rem, min(2.6vw, 5.2vh), 3.5rem);
@@ -124,11 +119,10 @@
 
   &--taken {
     background: #2b2f3a;
-    color: #5d6678;
+    color: $color-muted;
     cursor: not-allowed;
   }
 
-  // must stay after the phone size and `--taken`: it overrides both
   &--legend {
     width: 1.1rem;
     height: 1.1rem;

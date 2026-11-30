@@ -9,9 +9,11 @@ import { safeRedirectPath } from './redirect'
 export function LoginForm() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+
   const login = useLogin()
   const navigate = useNavigate()
   const [params] = useSearchParams()
+  
   const oauthError = params.get('error')
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
@@ -32,14 +34,14 @@ export function LoginForm() {
       <label className="form__field">
         Електронна пошта{' '}
         <input type="email" autoComplete="email" value={email} required
-               onChange={(event) => setEmail(event.target.value)} />
+              onChange={(event) => setEmail(event.target.value)} />
         {fieldErrors.email && <span className="form__hint">{fieldErrors.email}</span>}
       </label>
 
       <label className="form__field">
         Пароль{' '}
         <input type="password" autoComplete="current-password" value={password} required
-               onChange={(event) => setPassword(event.target.value)} />
+              onChange={(event) => setPassword(event.target.value)} />
       </label>
 
       <FormError error={login.error} />

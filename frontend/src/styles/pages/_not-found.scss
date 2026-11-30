@@ -1,6 +1,5 @@
 @use '../abstracts' as *;
 
-// the five suggestions make one row on desktop
 .not-found .movie-grid {
   @include from($breakpoint-desktop) {
     grid-template-columns: repeat(5, minmax(0, 1fr));

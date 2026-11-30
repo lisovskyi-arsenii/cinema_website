@@ -42,7 +42,6 @@
   }
 }
 
-// Shared look of controls in filters and forms. Must stay after `.form input`.
 .field input,
 .field select,
 .form__field input,
@@ -63,7 +62,6 @@
   }
 }
 
-// "or" separator between the login form and social sign-in
 .divider {
   display: flex;
   align-items: center;

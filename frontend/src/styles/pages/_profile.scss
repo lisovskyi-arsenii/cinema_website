@@ -1,6 +1,5 @@
 @use '../abstracts' as *;
 
-// Banner of the account: photo, avatar, name and a few totals
 .profile-hero {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -34,13 +33,11 @@
     gap: $space * 0.75;
     margin: 0;
 
-    // phones: the money spent can be long, so it takes a row of its own
     div:last-child {
       grid-column: 1 / -1;
     }
 
     div {
-      // the number above its label, while the label stays first for screen readers
       display: flex;
       flex-direction: column-reverse;
       padding: $space * 0.75;

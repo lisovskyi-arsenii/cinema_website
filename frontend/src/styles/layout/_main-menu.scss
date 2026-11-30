@@ -1,7 +1,6 @@
 @use '../abstracts' as *;
 
 .main-menu {
-  // never narrower than its items: on a tight header the user menu wraps instead of overlapping
   flex: 1 0 auto;
 
   &__burger {
@@ -41,7 +40,6 @@
         color: $color-text;
       }
 
-      // underline of the current page
       &.active::after {
         content: '';
         position: absolute;
@@ -100,8 +98,6 @@
   }
 }
 
-// Mobile: burger button, vertical list, submenus open only by tap.
-// Keep this block last: it overrides rules of the same specificity above.
 @include below($breakpoint-tablet) {
   .main-menu {
     order: 3;

@@ -1,7 +1,5 @@
 @use '../abstracts' as *;
 
-// Tiles are always 300×300 (narrower only on very small screens);
-// object-fit crops originals of any size and ratio
 .gallery {
   @include list-reset;
   display: grid;

@@ -1,4 +1,3 @@
-// Image slider on the home page
 @use '../abstracts' as *;
 
 .hero {
@@ -83,7 +82,6 @@
     aspect-ratio: 4 / 3;
   }
 
-  // across a wide window a fixed ratio would push the movies below the fold
   @include from($breakpoint-desktop) {
     aspect-ratio: auto;
     height: clamp(20rem, 55vh, 36rem);

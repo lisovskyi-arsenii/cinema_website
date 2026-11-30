@@ -4,7 +4,6 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 
-  // not displayed on narrow screens, so the browser does not download the picture there
   &__photo {
     display: none;
   }

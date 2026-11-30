@@ -1,6 +1,5 @@
 @use '../abstracts' as *;
 
-// Full-height frame: only the content area scrolls, header and breadcrumbs stay in place
 .layout {
   height: 100dvh;
   display: grid;
@@ -60,7 +59,6 @@
   }
 
   &__inner {
-    // the content takes all the width the window offers
     width: 100%;
     padding: $space * 1.25 $space $space * 3;
     min-width: 0;

@@ -14,6 +14,7 @@ export function RegisterForm() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
+  
   const passwordsMatch = password === confirmPassword
   const register = useRegister()
   const navigate = useNavigate()
@@ -35,29 +36,29 @@ export function RegisterForm() {
       <label className="form__field">
         Імʼя{' '}
         <input type="text" autoComplete="name" value={name} required
-               onChange={(event) => setName(event.target.value)} />
+              onChange={(event) => setName(event.target.value)} />
         {fieldErrors.name && <span className="form__hint">{fieldErrors.name}</span>}
       </label>
 
       <label className="form__field">
         Електронна пошта{' '}
         <input type="email" autoComplete="email" value={email} required
-               onChange={(event) => setEmail(event.target.value)} />
+              onChange={(event) => setEmail(event.target.value)} />
         {fieldErrors.email && <span className="form__hint">{fieldErrors.email}</span>}
       </label>
 
       <label className="form__field">
         Пароль ({MIN_PASSWORD_LENGTH}–{MAX_PASSWORD_LENGTH} символів){' '}
         <input type="password" autoComplete="new-password" value={password} required
-               minLength={MIN_PASSWORD_LENGTH} maxLength={MAX_PASSWORD_LENGTH}
-               onChange={(event) => setPassword(event.target.value)} />
+              minLength={MIN_PASSWORD_LENGTH} maxLength={MAX_PASSWORD_LENGTH}
+              onChange={(event) => setPassword(event.target.value)} />
         {fieldErrors.password && <span className="form__hint">{fieldErrors.password}</span>}
       </label>
 
       <label className="form__field">
         Повторіть пароль{' '}
         <input type="password" autoComplete="new-password" value={confirmPassword} required
-               maxLength={MAX_PASSWORD_LENGTH} onChange={(event) => setConfirmPassword(event.target.value)} />
+              maxLength={MAX_PASSWORD_LENGTH} onChange={(event) => setConfirmPassword(event.target.value)} />
         {confirmPassword && !passwordsMatch && <span className="form__hint" role="alert">Паролі не збігаються</span>}
       </label>
 

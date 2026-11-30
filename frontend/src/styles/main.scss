@@ -1,6 +1,3 @@
-// The only stylesheet imported by the app: it just assembles the partials.
-// Order defines the cascade: from general rules to specific ones.
-
 @use 'base/global';
 @use 'base/typography';
 @use 'base/utilities';

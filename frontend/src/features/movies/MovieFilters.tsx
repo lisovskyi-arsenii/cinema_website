@@ -18,7 +18,7 @@ export function MovieFilters({ filters, genres, onChange, onReset }: Readonly<Mo
   return (
     <form className="filters" role="search" aria-label="Пошук і фільтри афіші" onSubmit={(event) => event.preventDefault()}>
       <SearchInput label="Назва фільму" placeholder="Назва…" value={filters.query}
-                   onSearch={(q) => onChange({ q })} />
+                  onSearch={(q) => onChange({ q })} />
 
       <label className="field">
         <span>Жанр</span>

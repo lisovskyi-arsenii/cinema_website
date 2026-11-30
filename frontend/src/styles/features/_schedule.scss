@@ -48,7 +48,6 @@
   gap: $space;
 }
 
-// desktop: movies of the day become cards, as many in a row as fit
 @include from($breakpoint-desktop) {
   .schedule-list {
     grid-template-columns: repeat(auto-fill, minmax(28rem, 1fr));
@@ -61,7 +60,6 @@
     padding: $space;
   }
 
-  // one movie's screenings: the days stand side by side instead of one long column
   .screening-days {
     grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
     align-items: start;
