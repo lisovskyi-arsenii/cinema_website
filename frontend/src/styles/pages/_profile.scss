@@ -1,39 +1,87 @@
 @use '../abstracts' as *;
 
-.profile {
+// Banner of the account: photo, avatar, name and a few totals
+.profile-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: $space;
-  align-items: start;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: $space $space * 1.25;
+  align-items: center;
+  padding: $space * 1.5 $space;
+  border: 1px solid $color-border;
+  border-radius: $radius * 1.5;
+  background:
+    linear-gradient(90deg, rgba(11, 14, 20, 0.94), rgba(11, 14, 20, 0.6)),
+    url('/images/hero/2-sm.jpg') center / cover;
 
-  &__user {
-    display: grid;
-    gap: $space;
+  &__who {
+    min-width: 0;
     overflow-wrap: anywhere;
-  }
 
-  // desktop: the user on the left, tickets as cards in the remaining space
-  @include from($breakpoint-desktop) {
-    grid-template-columns: 18rem minmax(0, 1fr);
-
-    &__user {
-      @include surface;
-      gap: 0.25rem;
-      padding: $space * 1.25;
-
-      p {
-        margin: 0;
-      }
+    h1,
+    p {
+      margin: 0;
     }
 
-    .tickets {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
-      gap: $space;
+    p {
+      color: #d4dae6;
+    }
+  }
 
-      .list__row {
-        @include surface;
-        padding: $space;
+  &__stats {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $space * 0.75;
+    margin: 0;
+
+    // phones: the money spent can be long, so it takes a row of its own
+    div:last-child {
+      grid-column: 1 / -1;
+    }
+
+    div {
+      // the number above its label, while the label stays first for screen readers
+      display: flex;
+      flex-direction: column-reverse;
+      padding: $space * 0.75;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: $radius;
+      background: rgba(11, 14, 20, 0.6);
+      text-align: center;
+    }
+
+    dt {
+      color: $color-muted;
+      font-size: 0.8rem;
+    }
+
+    dd {
+      margin: 0;
+      color: $color-accent;
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+  }
+
+  @include from($breakpoint-desktop) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    min-height: 13rem;
+    padding: $space * 2;
+    background-image:
+      linear-gradient(90deg, rgba(11, 14, 20, 0.94), rgba(11, 14, 20, 0.45)),
+      url('/images/hero/2.jpg');
+
+    &__stats {
+      grid-column: auto;
+      grid-template-columns: repeat(3, minmax(8rem, auto));
+      align-self: end;
+
+      div:last-child {
+        grid-column: auto;
+      }
+
+      dd {
+        font-size: 1.75rem;
       }
     }
   }

@@ -1,0 +1,151 @@
+// Purchased tickets, drawn like paper ones: poster, details and a tear-off stub
+@use '../abstracts' as *;
+
+$notch: 0.75rem;
+
+.tickets-section > h3 {
+  margin: 0;
+}
+
+.tickets {
+  @include list-reset;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 34rem), 1fr));
+  gap: $space * 1.25;
+
+  > li {
+    display: grid;
+  }
+}
+
+.ticket {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid $color-border;
+  border-radius: $radius * 1.5;
+  background: linear-gradient(135deg, $color-surface-raised, $color-surface);
+
+  &__poster {
+    .poster {
+      height: 100%;
+      aspect-ratio: auto;
+    }
+  }
+
+  &__body {
+    display: grid;
+    gap: 0.5rem;
+    align-content: center;
+    padding: $space;
+
+    h4 {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.25;
+    }
+
+    p {
+      font-size: 0.9rem;
+    }
+  }
+
+  // phones: the stub is a strip under the ticket
+  &__stub {
+    position: relative;
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $space;
+    padding: $space * 0.75 $space;
+    border-top: 2px dashed $color-border;
+  }
+
+  &__date {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+
+    strong {
+      color: $color-accent;
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+  }
+
+  &__time {
+    font-weight: 700;
+  }
+
+  &__price {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  &--past {
+    opacity: 0.65;
+
+    .poster {
+      filter: grayscale(1);
+    }
+  }
+
+  @include from($breakpoint-phone) {
+    grid-template-columns: 7rem minmax(0, 1fr) 8.5rem;
+
+    &__stub {
+      grid-column: auto;
+      flex-direction: column;
+      justify-content: center;
+      border-top: 0;
+      border-left: 2px dashed $color-border;
+
+      // half-circles cut out where the stub tears off
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        left: -$notch - 0.0625rem;
+        width: $notch * 2;
+        height: $notch * 2;
+        border: 1px solid $color-border;
+        border-radius: 50%;
+        background: $color-bg;
+      }
+
+      &::before {
+        top: -$notch - 0.0625rem;
+      }
+
+      &::after {
+        bottom: -$notch - 0.0625rem;
+      }
+    }
+
+    &__date {
+      flex-direction: column;
+      align-items: center;
+      gap: 0;
+
+      strong {
+        font-size: 2.25rem;
+      }
+    }
+  }
+}
+
+.tickets-empty {
+  justify-items: center;
+  text-align: center;
+
+  img {
+    width: min(100%, 14rem);
+    height: auto;
+    border-radius: $radius;
+  }
+
+  p {
+    margin: 0;
+  }
+}

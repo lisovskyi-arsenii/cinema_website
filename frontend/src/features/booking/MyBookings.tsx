@@ -1,38 +1,46 @@
-import { ErrorState } from '../../components/ErrorState'
-import { Loader } from '../../components/Loader'
-import { formatDateTime, formatMoney } from '../../utils/format'
-import { ScreeningLabel } from './ScreeningLabel'
-import { useMyBookings } from './useBooking'
+import { useState } from 'react'
+import { Link } from 'react-router'
+import { TicketCard } from './TicketCard'
+import { splitTickets, type Ticket } from './tickets'
 
-export function MyBookings() {
-  const { data: bookings, isPending, error, refetch } = useMyBookings()
-
-  if (isPending) {
-    return <Loader />
-  }
-  if (error) {
-    return <ErrorState error={error} onRetry={() => void refetch()} />
+function TicketList({ title, tickets, past = false }: Readonly<{ title: string; tickets: Ticket[]; past?: boolean }>) {
+  if (tickets.length === 0) {
+    return null
   }
 
   return (
-    <section className="card" aria-labelledby="bookings-title">
-      <h2 id="bookings-title">Мої квитки</h2>
-      {bookings.length === 0 ? (
-        <p>Ви ще нічого не купували.</p>
-      ) : (
-        <ul className="list tickets">
-          {bookings.map((booking) => (
-            <li key={booking.id} className="list__row list__row--top">
-              <span>
-                <ScreeningLabel screeningId={booking.screeningId} />
-                <small>Придбано {formatDateTime(booking.createdAt)}</small>
-                <small>{booking.seats.map((seat) => `ряд ${seat.row}, місце ${seat.number}`).join('; ')}</small>
-                <small>Сплачено {formatMoney(booking.totalPrice)}</small>
-              </span>
-            </li>
-          ))}
-        </ul>
-      )}
-    </section>
+    <div className="stack tickets-section">
+      <h3>{title}</h3>
+      <ul className="tickets">
+        {tickets.map((ticket) => <li key={ticket.booking.id}><TicketCard ticket={ticket} past={past} /></li>)}
+      </ul>
+    </div>
+  )
+}
+
+function NoTickets() {
+  return (
+    <div className="empty tickets-empty">
+      <img src="/images/gallery/g4-thumb.jpg" alt="" width={600} height={574} loading="lazy" decoding="async" />
+      <p>Ви ще нічого не купували.</p>
+      <Link className="btn btn--primary" to="/schedule">Обрати сеанс</Link>
+    </div>
+  )
+}
+
+export function MyBookings({ tickets }: Readonly<{ tickets: Ticket[] }>) {
+  // read once: rendering must not depend on a clock that changes between renders
+  const [now] = useState(() => Date.now())
+
+  if (tickets.length === 0) {
+    return <NoTickets />
+  }
+  const { upcoming, past } = splitTickets(tickets, now)
+
+  return (
+    <>
+      <TicketList title="Майбутні сеанси" tickets={upcoming} />
+      <TicketList title="Минулі сеанси" tickets={past} past />
+    </>
   )
 }

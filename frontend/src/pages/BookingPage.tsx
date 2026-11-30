@@ -8,6 +8,7 @@ import { SeatMap } from '../features/booking/SeatMap'
 import { sameSeat } from '../features/booking/seats'
 import { useCreateBooking, useSeatMap } from '../features/booking/useBooking'
 import { formatScreeningDateTime } from '../features/schedule/dates'
+import { FORMAT_LABELS } from '../features/schedule/formats'
 import { useMovie, useScreening } from '../hooks/useCatalog'
 import { usePageTitle } from '../hooks/usePageTitle'
 import type { Booking, Seat } from '../types/api'
@@ -63,7 +64,7 @@ export default function BookingPage() {
         <h1>{movie.data?.title ?? `Сеанс №${screeningId}`}</h1>
         <p className="muted">
           {formatScreeningDateTime(screening.data.startTime)} · {screening.data.hallName} ·{' '}
-          {screening.data.format === 'THREE_D' ? '3D' : '2D'} · {formatMoney(screening.data.basePrice)} за квиток
+          {FORMAT_LABELS[screening.data.format]} · {formatMoney(screening.data.basePrice)} за квиток
         </p>
       </header>
 

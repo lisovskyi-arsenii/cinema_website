@@ -14,8 +14,10 @@ export const useMovie = (id: number) =>
 export const useHalls = () =>
   useQuery({ queryKey: ['halls'], queryFn: catalogApi.halls, staleTime: TEN_MINUTES_MS })
 
-export const useScreening = (id: number) =>
-  useQuery({ queryKey: ['screening', id], queryFn: () => catalogApi.screening(id), staleTime: ONE_MINUTE_MS, enabled: Number.isInteger(id) })
+/** Shared by single and parallel loading, so both use the same cache entry. */
+export const screeningQuery = (id: number) => ({ queryKey: ['screening', id], queryFn: () => catalogApi.screening(id), staleTime: ONE_MINUTE_MS })
+
+export const useScreening = (id: number) => useQuery({ ...screeningQuery(id), enabled: Number.isInteger(id) })
 
 export const useScreenings = (params: { movieId?: number; date?: string } = {}) =>
   useQuery({ queryKey: ['screenings', params], queryFn: () => catalogApi.screenings(params), staleTime: ONE_MINUTE_MS })

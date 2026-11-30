@@ -2,8 +2,7 @@ import { Link } from 'react-router'
 import { formatMoney } from '../../utils/format'
 import type { Screening } from '../../types/api'
 import { formatTime } from './dates'
-
-const FORMAT_LABELS: Record<Screening['format'], string> = { TWO_D: '2D', THREE_D: '3D' }
+import { FORMAT_LABELS } from './formats'
 
 export function ScreeningTimes({ screenings }: Readonly<{ screenings: Screening[] }>) {
   return (
