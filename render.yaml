@@ -1,24 +1,18 @@
-# Render Blueprint: the backend as a Docker web service. Render asks for every
-# `sync: false` value once, when the Blueprint is created; secrets never live in this file.
+# Render Blueprint: runs the native image that GitHub Actions publishes (.github/workflows/backend.yml).
+# Render asks for every `sync: false` value once, when the Blueprint is created;
+# secrets never live in this file.
 services:
   - type: web
     name: cinema-backend
-    runtime: docker
+    runtime: image
+    image:
+      url: ghcr.io/lisovskyi-arsenii/cinema-backend:latest
     plan: free
     region: frankfurt # next to the Neon database (eu-central-1)
-    rootDir: backend
-    dockerfilePath: ./Dockerfile.native # GraalVM native binary: starts fast and needs little memory
-    dockerContext: .
     healthCheckPath: /api/v1/me # answers without touching the database
     envVars:
       - key: SERVER_PORT
         value: "10000"
-      # Render passes these to the Dockerfile as build arguments: its builder has 2 CPUs and 8 GB,
-      # and compiling on more threads than that needs more memory
-      - key: BUILD_WORKERS
-        value: "2"
-      - key: MEM_PERCENT
-        value: "75"
       - key: JWT_SIGNING_KEY
         generateValue: true
       - key: DB_URL # jdbc:postgresql://<host>/<database>?sslmode=require&channelBinding=require
