@@ -1,0 +1,34 @@
+# Render Blueprint: the backend as a Docker web service. Render asks for every
+# `sync: false` value once, when the Blueprint is created; secrets never live in this file.
+services:
+  - type: web
+    name: cinema-backend
+    runtime: docker
+    plan: free
+    region: frankfurt # next to the Neon database (eu-central-1)
+    rootDir: backend
+    dockerfilePath: ./Dockerfile.jvm
+    dockerContext: .
+    healthCheckPath: /api/v1/me # answers without touching the database
+    envVars:
+      - key: SERVER_PORT
+        value: "10000"
+      - key: JAVA_TOOL_OPTIONS # the free plan has 512 MB of memory
+        value: -Xmx256m -XX:+UseSerialGC
+      - key: JWT_SIGNING_KEY
+        generateValue: true
+      - key: DB_URL # jdbc:postgresql://<host>/<database>?sslmode=require&channelBinding=require
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: FRONTEND_URL # https://<project>.vercel.app, where Google sign-in returns to
+        sync: false
+      # the backend sits behind the Vercel proxy, so it cannot work out its public address itself
+      - key: SPRING_SECURITY_OAUTH2_CLIENT_REGISTRATION_GOOGLE_REDIRECT_URI # https://<project>.vercel.app/login/oauth2/code/google
+        sync: false
