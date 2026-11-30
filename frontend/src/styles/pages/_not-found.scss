@@ -1,10 +1,8 @@
 @use '../abstracts' as *;
 
-.not-found {
+// the five suggestions make one row on desktop
+.not-found .movie-grid {
   @include from($breakpoint-desktop) {
-    display: grid;
-    justify-items: center;
-    padding-block: $space * 4;
-    text-align: center;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }

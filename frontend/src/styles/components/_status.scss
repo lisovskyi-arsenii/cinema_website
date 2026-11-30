@@ -1,0 +1,85 @@
+// A picture with an explanation: unknown address, failed loading, nothing to show
+@use '../abstracts' as *;
+
+.status {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(20rem, 55dvh, 36rem);
+  overflow: hidden;
+  border: 1px solid $color-border;
+  border-radius: $radius * 1.5;
+  background: $color-surface;
+  text-align: center;
+
+  // the picture fills the screen behind the text
+  &__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+  }
+
+  &__body {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: $space * 0.75;
+    max-width: 36rem;
+    padding: $space * 2 $space;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__code {
+    color: $color-accent;
+    font-size: clamp(4rem, 14vw, 9rem);
+    font-weight: 800;
+    line-height: 1;
+    text-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: $space * 0.75;
+    margin-top: 0.5rem;
+  }
+
+  // inside a page: a small picture above the text
+  &--compact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 0;
+    padding: $space * 1.5 $space 0;
+    border-style: dashed;
+    background: transparent;
+
+    .status__image {
+      position: static;
+      width: min(100%, 15rem);
+      height: auto;
+      aspect-ratio: 3 / 2;
+      border-radius: $radius;
+      opacity: 1;
+    }
+
+    .status__body {
+      padding-block: $space $space * 1.5;
+    }
+
+    .status__title {
+      font-size: 1.2rem;
+    }
+  }
+}

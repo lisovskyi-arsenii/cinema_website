@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
+import { StatusScreen } from '../../components/StatusScreen'
 import { TicketCard } from './TicketCard'
 import { splitTickets, type Ticket } from './tickets'
 
@@ -20,11 +21,9 @@ function TicketList({ title, tickets, past = false }: Readonly<{ title: string; 
 
 function NoTickets() {
   return (
-    <div className="empty tickets-empty">
-      <img src="/images/gallery/g4-thumb.jpg" alt="" width={600} height={574} loading="lazy" decoding="async" />
-      <p>Ви ще нічого не купували.</p>
+    <StatusScreen compact title="Ви ще нічого не купували." image="/images/gallery/g4-thumb.jpg">
       <Link className="btn btn--primary" to="/schedule">Обрати сеанс</Link>
-    </div>
+    </StatusScreen>
   )
 }
 

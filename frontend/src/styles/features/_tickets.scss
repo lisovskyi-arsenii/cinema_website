@@ -134,18 +134,3 @@ $notch: 0.75rem;
     }
   }
 }
-
-.tickets-empty {
-  justify-items: center;
-  text-align: center;
-
-  img {
-    width: min(100%, 14rem);
-    height: auto;
-    border-radius: $radius;
-  }
-
-  p {
-    margin: 0;
-  }
-}

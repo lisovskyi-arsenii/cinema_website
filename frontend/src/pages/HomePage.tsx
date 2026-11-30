@@ -3,6 +3,7 @@ import { ErrorState } from '../components/ErrorState'
 import { HeroSlider } from '../components/HeroSlider'
 import { MovieGridSkeleton } from '../components/Skeleton'
 import { MovieCard } from '../components/MovieCard'
+import { topNowShowing } from '../features/movies/select'
 import { useMovies } from '../hooks/useCatalog'
 import { usePageTitle } from '../hooks/usePageTitle'
 import type { Movie } from '../types/api'
@@ -42,8 +43,7 @@ export default function HomePage() {
   usePageTitle()
   const { data: movies, isPending, error, refetch } = useMovies()
 
-  const now = (movies ?? []).filter((movie) => movie.status === 'NOW')
-    .toSorted((a, b) => (b.averageRating ?? 0) - (a.averageRating ?? 0)).slice(0, NOW_LIMIT)
+  const now = topNowShowing(movies ?? [], NOW_LIMIT)
   const soon = (movies ?? []).filter((movie) => movie.status === 'SOON').slice(0, SOON_LIMIT)
 
   return (

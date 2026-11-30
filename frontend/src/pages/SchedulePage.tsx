@@ -2,6 +2,7 @@ import { Link, useSearchParams } from 'react-router'
 import { ErrorState } from '../components/ErrorState'
 import { Loader } from '../components/Loader'
 import { Poster } from '../components/Poster'
+import { StatusScreen } from '../components/StatusScreen'
 import { dayKey, formatDayLong, upcomingDays } from '../features/schedule/dates'
 import { DateTabs } from '../features/schedule/DateTabs'
 import { ScreeningTimes } from '../features/schedule/ScreeningTimes'
@@ -40,7 +41,12 @@ export default function SchedulePage() {
 
       {(screenings.isPending || movies.isPending) && <Loader />}
       {error && <ErrorState error={error} onRetry={() => { void screenings.refetch(); void movies.refetch() }} />}
-      {screenings.data?.length === 0 && <p>На цей день сеансів немає.</p>}
+      {screenings.data?.length === 0 && (
+        <StatusScreen compact title="На цей день сеансів немає." image="/images/gallery/g8-thumb.jpg">
+          <p>Оберіть іншу дату вгорі або перегляньте афішу.</p>
+          <Link className="btn btn--primary" to="/movies">Дивитися афішу</Link>
+        </StatusScreen>
+      )}
 
       <div className="schedule-list">
         {screenings.data && movies.data && groupByMovie(screenings.data).map(([movieId, daily], index) => {

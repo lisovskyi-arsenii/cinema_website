@@ -2,6 +2,8 @@ import { Suspense, useEffect, useRef } from 'react'
 import { Link, Outlet, useLocation } from 'react-router'
 import { UserMenu } from '../features/auth/UserMenu'
 import { Breadcrumbs } from './Breadcrumbs'
+import { CrashScreen } from './CrashScreen'
+import { ErrorBoundary } from './ErrorBoundary'
 import { Loader } from './Loader'
 import { MainMenu } from './MainMenu'
 
@@ -25,11 +27,13 @@ export function Layout() {
       <Breadcrumbs />
       <main id="content" ref={contentRef} className="layout__content" tabIndex={-1}>
         <div className="layout__inner">
-          <Suspense fallback={<Loader />}>
-            <div key={pathname} className="page">
-              <Outlet />
-            </div>
-          </Suspense>
+          <ErrorBoundary resetKey={pathname} fallback={<CrashScreen />}>
+            <Suspense fallback={<Loader />}>
+              <div key={pathname} className="page">
+                <Outlet />
+              </div>
+            </Suspense>
+          </ErrorBoundary>
         </div>
       </main>
     </div>

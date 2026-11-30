@@ -3,6 +3,7 @@ import { ErrorState } from '../components/ErrorState'
 import { MovieGridSkeleton } from '../components/Skeleton'
 import { MovieCard } from '../components/MovieCard'
 import { Pagination } from '../components/Pagination'
+import { StatusScreen } from '../components/StatusScreen'
 import { MovieFilters } from '../features/movies/MovieFilters'
 import { useMovieList } from '../features/movies/useMovieList'
 import { useMovies } from '../hooks/useCatalog'
@@ -52,10 +53,9 @@ function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovi
       <p className="muted" aria-live="polite">{total} {total === 1 ? 'фільм' : 'фільмів'}</p>
 
       {items.length === 0 ? (
-        <div className="empty">
-          <p>За вашим запитом нічого не знайдено.</p>
+        <StatusScreen compact title="За вашим запитом нічого не знайдено." image="/images/gallery/g5-thumb.jpg">
           <button type="button" className="btn btn--secondary" onClick={resetFilters}>Скинути фільтри</button>
-        </div>
+        </StatusScreen>
       ) : (
         <div className="movie-grid">
           {items.map((movie, index) => <MovieCard key={movie.id} movie={movie} priority={index < 5} headingLevel={2} />)}

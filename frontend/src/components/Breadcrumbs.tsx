@@ -15,7 +15,7 @@ function crumbLabel(segments: string[], index: number) {
   const isId = /^\d+$/.test(segment)
   if (previous === 'movies' && isId) return <MovieCrumb id={Number(segment)} />
 
-  const text = previous === 'booking' && isId ? `Сеанс №${segment}` : (CRUMB_LABELS[segment] ?? segment)
+  const text = previous === 'booking' && isId ? `Сеанс №${segment}` : (CRUMB_LABELS[segment] ?? 'Не знайдено')
   return <span>{text}</span>
 }
 

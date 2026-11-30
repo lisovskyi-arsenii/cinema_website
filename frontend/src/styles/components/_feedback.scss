@@ -43,20 +43,6 @@
   }
 }
 
-.error-state {
-  padding: $space;
-  color: $color-danger;
-}
-
-.empty {
-  display: grid;
-  gap: $space;
-  justify-items: start;
-  padding: $space * 2;
-  border: 1px dashed $color-border;
-  border-radius: $radius;
-}
-
 .banner {
   display: flex;
   flex-wrap: wrap;
