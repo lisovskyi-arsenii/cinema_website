@@ -38,3 +38,6 @@ out/
 
 ### Local secrets ###
 .env
+
+# binary copied out of the native Docker image
+/app
