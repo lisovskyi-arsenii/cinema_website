@@ -1,6 +1,7 @@
 import { useState, type SubmitEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router'
 import { ApiError } from '../../api/httpClient'
+import { fieldErrorMessage, oauthErrorMessage } from '../../components/errorMessage'
 import { FormError } from '../../components/FormError'
 import { GoogleButton } from './GoogleButton'
 import { useLogin } from './useAuth'
@@ -14,7 +15,7 @@ export function LoginForm() {
   const navigate = useNavigate()
   const [params] = useSearchParams()
   
-  const oauthError = params.get('error')
+  const oauthError = oauthErrorMessage(params.get('error'))
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -25,23 +26,26 @@ export function LoginForm() {
   }
 
   const fieldErrors = login.error instanceof ApiError ? login.error.fieldErrors : {}
+  const emailError = fieldErrorMessage(fieldErrors.email)
+  const passwordError = fieldErrorMessage(fieldErrors.password)
 
   return (
     <form className="form" onSubmit={handleSubmit} noValidate>
       <h1>Вхід</h1>
-      {oauthError && <p className="form__error" role="alert">Не вдалося увійти через Google ({oauthError})</p>}
+      {oauthError && <p className="form__error" role="alert">{oauthError}</p>}
 
       <label className="form__field">
         Електронна пошта{' '}
         <input type="email" autoComplete="email" value={email} required
               onChange={(event) => setEmail(event.target.value)} />
-        {fieldErrors.email && <span className="form__hint">{fieldErrors.email}</span>}
+        {emailError && <span className="form__hint">{emailError}</span>}
       </label>
 
       <label className="form__field">
         Пароль{' '}
         <input type="password" autoComplete="current-password" value={password} required
               onChange={(event) => setPassword(event.target.value)} />
+        {passwordError && <span className="form__hint">{passwordError}</span>}
       </label>
 
       <FormError error={login.error} />

@@ -38,7 +38,7 @@ async function toApiError(response: Response): Promise<ApiError> {
   return new ApiError(
     response.status,
     body.code ?? 'UNKNOWN_ERROR',
-    body.message ?? response.statusText ?? 'Request failed',
+    body.message || response.statusText || 'Request failed',
     body.fieldErrors,
   )
 }
@@ -64,7 +64,7 @@ async function send(method: string, path: string, body?: unknown): Promise<Respo
       body: body === undefined ? undefined : JSON.stringify(body),
     })
   } catch {
-    throw new ApiError(0, 'NETWORK_ERROR', 'Не вдалося звʼязатися із сервером')
+    throw new ApiError(0, 'NETWORK_ERROR', 'Network request failed')
   }
 }
 

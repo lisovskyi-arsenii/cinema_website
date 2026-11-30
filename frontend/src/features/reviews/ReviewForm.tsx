@@ -1,6 +1,7 @@
 import { useState, type SubmitEvent } from 'react'
 import { Link } from 'react-router'
 import { ApiError } from '../../api/httpClient'
+import { fieldErrorMessage } from '../../components/errorMessage'
 import { FormError } from '../../components/FormError'
 import { useCurrentUser } from '../auth/useAuth'
 import { useCreateReview } from '../../hooks/useCatalog'
@@ -28,6 +29,7 @@ export function ReviewForm({ movieId }: Readonly<{ movieId: number }>) {
   }
 
   const fieldErrors = createReview.error instanceof ApiError ? createReview.error.fieldErrors : {}
+  const textError = fieldErrorMessage(fieldErrors.text)
 
   return (
     <form className="form" onSubmit={handleSubmit}>
@@ -41,7 +43,7 @@ export function ReviewForm({ movieId }: Readonly<{ movieId: number }>) {
       <label className="form__field">
         Коментар{' '}
         <textarea value={text} rows={4} maxLength={MAX_TEXT_LENGTH} required onChange={(event) => setText(event.target.value)} />
-        {fieldErrors.text && <span className="form__hint">{fieldErrors.text}</span>}
+        {textError && <span className="form__hint">{textError}</span>}
       </label>
       <FormError error={createReview.error} />
       <button className="btn btn--primary" type="submit" disabled={createReview.isPending || text.trim() === ''}>

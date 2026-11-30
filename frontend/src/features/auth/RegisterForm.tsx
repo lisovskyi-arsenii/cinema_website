@@ -1,6 +1,7 @@
 import { useState, type SubmitEvent } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { ApiError } from '../../api/httpClient'
+import { fieldErrorMessage } from '../../components/errorMessage'
 import { FormError } from '../../components/FormError'
 import { GoogleButton } from './GoogleButton'
 import { useRegister } from './useAuth'
@@ -28,6 +29,9 @@ export function RegisterForm() {
   }
 
   const fieldErrors = register.error instanceof ApiError ? register.error.fieldErrors : {}
+  const nameError = fieldErrorMessage(fieldErrors.name)
+  const emailError = fieldErrorMessage(fieldErrors.email)
+  const passwordError = fieldErrorMessage(fieldErrors.password)
 
   return (
     <form className="form" onSubmit={handleSubmit} noValidate>
@@ -37,14 +41,14 @@ export function RegisterForm() {
         Імʼя{' '}
         <input type="text" autoComplete="name" value={name} required
               onChange={(event) => setName(event.target.value)} />
-        {fieldErrors.name && <span className="form__hint">{fieldErrors.name}</span>}
+        {nameError && <span className="form__hint">{nameError}</span>}
       </label>
 
       <label className="form__field">
         Електронна пошта{' '}
         <input type="email" autoComplete="email" value={email} required
               onChange={(event) => setEmail(event.target.value)} />
-        {fieldErrors.email && <span className="form__hint">{fieldErrors.email}</span>}
+        {emailError && <span className="form__hint">{emailError}</span>}
       </label>
 
       <label className="form__field">
@@ -52,7 +56,7 @@ export function RegisterForm() {
         <input type="password" autoComplete="new-password" value={password} required
               minLength={MIN_PASSWORD_LENGTH} maxLength={MAX_PASSWORD_LENGTH}
               onChange={(event) => setPassword(event.target.value)} />
-        {fieldErrors.password && <span className="form__hint">{fieldErrors.password}</span>}
+        {passwordError && <span className="form__hint">{passwordError}</span>}
       </label>
 
       <label className="form__field">

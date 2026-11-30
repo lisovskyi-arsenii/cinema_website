@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router'
+import { ApiError } from '../api/httpClient'
 import { FormError } from '../components/FormError'
 import { ErrorState } from '../components/ErrorState'
 import { Loader } from '../components/Loader'
@@ -34,7 +35,7 @@ export default function BookingPage() {
   }
 
   if (!Number.isInteger(screeningId) || screeningId <= 0) {
-    return <ErrorState error={new Error('Невірний сеанс')} />
+    return <ErrorState error={new ApiError(400, 'SCREENING_NOT_FOUND', 'Invalid screening id')} />
   }
   if (seatMap.isPending || screening.isPending) {
     return <Loader />
