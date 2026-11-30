@@ -71,7 +71,11 @@ let pendingRefresh: Promise<boolean> | null = null
 
 export function refreshSession(): Promise<boolean> {
   pendingRefresh ??= send('POST', REFRESH_PATH)
-    .then((response) => response.ok)
+    .then(async (response) => {
+      // only the status matters, but an unread body keeps the request open in the browser
+      await response.text().catch(() => '')
+      return response.ok
+    })
     .finally(() => {
       pendingRefresh = null
     })

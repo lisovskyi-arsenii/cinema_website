@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { authApi } from './auth'
-import { ApiError, http } from './httpClient'
+import { ApiError, http, refreshSession } from './httpClient'
 
 const USER = { id: '1', email: 'viewer@example.com', name: 'Viewer', avatarUrl: null }
 const REFRESH_URL = '/api/v1/auth/refresh'
@@ -49,6 +49,16 @@ describe('expired access token', () => {
     serve({ '/api/v1/bookings/me': [unauthorized()], [REFRESH_URL]: [unauthorized()] })
 
     await expect(http.get('/api/v1/bookings/me')).rejects.toMatchObject({ status: 401 })
+  })
+
+  // an unread body keeps the request open in the browser: it never finishes loading
+  it.each([200, 401])('reads the body of a %i refresh response', async (status) => {
+    const response = json(status, USER)
+    serve({ [REFRESH_URL]: [response] })
+
+    await refreshSession()
+
+    expect(response.bodyUsed).toBe(true)
   })
 
   it('does not refresh after a wrong password', async () => {
