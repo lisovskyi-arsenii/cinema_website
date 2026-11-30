@@ -4,8 +4,8 @@ import { CinemaLayout } from '../components/CinemaLayout'
 import { Layout } from '../components/Layout'
 import { RequireAuth } from '../features/auth/RequireAuth'
 import { routeLoaders } from './routeLoaders'
+import HomePage from '../pages/HomePage'
 
-const HomePage = lazy(routeLoaders.home)
 const MoviesPage = lazy(routeLoaders.movies)
 const MovieDetailsPage = lazy(routeLoaders.movieDetails)
 const SchedulePage = lazy(routeLoaders.schedule)
