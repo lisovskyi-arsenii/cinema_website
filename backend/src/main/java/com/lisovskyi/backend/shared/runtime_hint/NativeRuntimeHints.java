@@ -1,4 +1,4 @@
-package com.lisovskyi.backend.shared.runtime_hints;
+package com.lisovskyi.backend.shared.runtime_hint;
 
 import com.lisovskyi.backend.review.internal.repository.RatingRow;
 import com.lisovskyi.backend.shared.security.SecurityOidcUser;

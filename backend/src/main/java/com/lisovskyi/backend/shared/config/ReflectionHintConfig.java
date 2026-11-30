@@ -1,6 +1,6 @@
 package com.lisovskyi.backend.shared.config;
 
-import com.lisovskyi.backend.shared.runtime_hints.NativeRuntimeHints;
+import com.lisovskyi.backend.shared.runtime_hint.NativeRuntimeHints;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.ImportRuntimeHints;
 
