@@ -1,22 +1,28 @@
+import { ABOUT_SECTIONS } from '../data/cinema'
+import { GALLERY_PHOTOS } from '../data/photos'
 import { usePageTitle } from '../hooks/usePageTitle'
+import { useScrollToHash } from '../hooks/useScrollToHash'
+
+const photoById = new Map(GALLERY_PHOTOS.map((photo) => [photo.id, photo]))
 
 export default function AboutPage() {
   usePageTitle('Про нас')
+  useScrollToHash()
   return (
     <div className="stack">
       <h1>Про нас</h1>
-      <section id="history" className="stack">
-        <h2>Наша історія</h2>
-        <p>Ми відкрилися як невеликий міський кінотеатр і за роки виросли до трьох залів. Наша мета проста: щоб кожен візит до кіно залишав приємні враження.</p>
-      </section>
-      <section id="technology" className="stack">
-        <h2>Технології</h2>
-        <p>Лазерна проєкція, об’ємний звук Dolby Digital та зручні крісла з регульованим нахилом. У залі IMAX показуємо найбільші прем’єри у форматі 3D.</p>
-      </section>
-      <section id="service" className="stack">
-        <h2>Сервіс</h2>
-        <p>Зареєстровані глядачі купують квитки онлайн, обирають місця на схемі залу, бачать свої квитки в кабінеті та залишають відгуки про фільми.</p>
-      </section>
+      <div className="about-grid">
+        {ABOUT_SECTIONS.map((section) => {
+          const photo = photoById.get(section.photoId)
+          return (
+            <section key={section.id} id={section.id} className="card about-card">
+              {photo && <img src={photo.thumb} alt={photo.alt} width={600} height={400} loading="lazy" decoding="async" />}
+              <h2>{section.title}</h2>
+              <p>{section.text}</p>
+            </section>
+          )
+        })}
+      </div>
     </div>
   )
 }

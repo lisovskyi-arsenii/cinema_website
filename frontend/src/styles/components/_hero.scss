@@ -82,6 +82,12 @@
   @include below($breakpoint-tablet) {
     aspect-ratio: 4 / 3;
   }
+
+  // across a wide window a fixed ratio would push the movies below the fold
+  @include from($breakpoint-desktop) {
+    aspect-ratio: auto;
+    height: clamp(20rem, 55vh, 36rem);
+  }
 }
 
 @include reduced-motion {

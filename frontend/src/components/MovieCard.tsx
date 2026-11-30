@@ -10,9 +10,11 @@ interface MovieCardProps {
   movie: Movie
   priority?: boolean
   headingLevel?: 2 | 3
+  /** Rendered poster width; pass it when the card sits in a grid unlike the catalogue one. */
+  sizes?: string
 }
 
-export function MovieCard({ movie, priority = false, headingLevel = 3 }: Readonly<MovieCardProps>) {
+export function MovieCard({ movie, priority = false, headingLevel = 3, sizes = CARD_SIZES }: Readonly<MovieCardProps>) {
   const Heading = `h${headingLevel}` as const
   const prefetch = usePrefetchMovie()
 
@@ -21,7 +23,7 @@ export function MovieCard({ movie, priority = false, headingLevel = 3 }: Readonl
       <Link to={`/movies/${movie.id}`} className="movie-card__link"
             onMouseEnter={() => prefetch(movie.id)} onFocus={() => prefetch(movie.id)} onTouchStart={() => prefetch(movie.id)}>
         <div className="movie-card__poster">
-          <Poster src={movie.posterUrl} title={movie.title} width={300} height={450} sizes={CARD_SIZES} priority={priority} />
+          <Poster src={movie.posterUrl} title={movie.title} width={300} height={450} sizes={sizes} priority={priority} />
           <span className="badge badge--age">{AGE_LABELS[movie.ageRating]}</span>
           {movie.averageRating !== null && (
             <span className="badge badge--rating"><span aria-hidden>★</span> {movie.averageRating.toFixed(1)}</span>

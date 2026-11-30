@@ -66,6 +66,12 @@
     padding: $space * 1.25 $space $space * 3;
     min-width: 0;
   }
+
+  // the content and the breadcrumbs take all the width the window offers
+  &--wide &__inner,
+  &--wide .breadcrumbs ol {
+    max-width: none;
+  }
 }
 
 .page {

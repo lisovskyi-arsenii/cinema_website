@@ -7,6 +7,13 @@
   }
 }
 
+// Styles for viewports at least as wide as the breakpoint
+@mixin from($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}
+
 // Styles for users who asked the system to minimise animations
 @mixin reduced-motion {
   @media (prefers-reduced-motion: reduce) {

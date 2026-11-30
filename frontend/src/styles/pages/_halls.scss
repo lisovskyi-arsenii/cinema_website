@@ -4,21 +4,41 @@
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
   gap: $space * 1.25;
+
+  // four halls: two or four columns, never three with one left over
+  @include from($breakpoint-desktop) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include from($breakpoint-wide) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 .hall {
   display: grid;
   gap: 0.5rem;
+  align-content: start;
 
   img {
     width: 100%;
     height: auto;
-    aspect-ratio: 8 / 5;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: $radius;
   }
 
   h2,
+  p {
+    margin: 0;
+  }
+}
+
+.hall-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: $space * 1.25;
+
   p {
     margin: 0;
   }

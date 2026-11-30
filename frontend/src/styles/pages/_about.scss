@@ -1,0 +1,50 @@
+@use '../abstracts' as *;
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $space * 1.25;
+
+  @include from($breakpoint-desktop) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.about-card {
+  display: grid;
+  gap: $space * 0.75;
+  align-content: start;
+
+  img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: $radius;
+  }
+
+  h2,
+  p {
+    margin: 0;
+  }
+
+  // tablet: the photo sits beside the text instead of filling the whole width
+  @include from($breakpoint-phone) {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+
+    img {
+      grid-row: 1 / -1;
+    }
+  }
+
+  // desktop: three narrow cards side by side, photo on top again
+  @include from($breakpoint-desktop) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+
+    img {
+      grid-row: auto;
+    }
+  }
+}

@@ -1,0 +1,75 @@
+@use '../abstracts' as *;
+
+$soon-poster: 6.5rem;
+
+.home-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $space * 2.5;
+  align-items: start;
+
+  // narrow screens keep the list short
+  &__now .movie-grid > .movie-card:nth-of-type(n + 6) {
+    display: none;
+  }
+}
+
+// Desktop: "now showing" on the left, "coming soon" as a side column
+@include from($breakpoint-desktop) {
+  .home-showcase {
+    grid-template-columns: minmax(0, 1fr) clamp(17rem, 22vw, 24rem);
+    gap: $space * 2;
+
+    // 12 cards fill 4 or 6 columns without an incomplete row
+    &__now .movie-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+
+      > .movie-card:nth-of-type(n + 6) {
+        display: grid;
+      }
+    }
+
+    &__soon .movie-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    // a horizontal card: poster on the left, title and genres beside it
+    &__soon .movie-card {
+      grid-template-columns: $soon-poster minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      column-gap: $space;
+      contain-intrinsic-size: auto $soon-poster * 1.5;
+
+      .movie-card__link {
+        grid-area: 1 / 1 / -1 / -1;
+        display: grid;
+        grid-template-columns: subgrid;
+        grid-template-rows: subgrid;
+      }
+
+      .movie-card__poster {
+        grid-row: 1 / -1;
+      }
+
+      // the column is already titled "coming soon"; on a small poster the label hides the age rating
+      .badge--soon {
+        display: none;
+      }
+
+      .movie-card__title {
+        grid-column: 2;
+        margin: 0;
+      }
+
+      .movie-card__meta {
+        grid-area: 2 / 2;
+      }
+    }
+  }
+}
+
+@include from($breakpoint-wide) {
+  .home-showcase__now .movie-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}

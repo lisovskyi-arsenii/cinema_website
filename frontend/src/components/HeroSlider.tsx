@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { HERO_SLIDES } from '../data/cinema'
+import { HERO_SIZES, HERO_SLIDES } from '../data/cinema'
 import { useReducedMotion } from '../hooks/useReducedMotion'
 
 const AUTOPLAY_MS = 6000
@@ -24,7 +24,7 @@ export function HeroSlider() {
         <article key={slide.id} className={`hero__slide${slideIndex === index ? ' is-active' : ''}`}
                  aria-roledescription="slide" aria-label={`${slideIndex + 1} з ${HERO_SLIDES.length}`}
                  aria-hidden={slideIndex !== index} inert={slideIndex !== index}>
-          <img src={slide.image} srcSet={`${slide.image.replace('.jpg', '-sm.jpg')} 800w, ${slide.image} 1600w`} sizes="(max-width: 62rem) 100vw, 960px" alt={slide.alt} width={1600} height={640}
+          <img src={slide.image} srcSet={`${slide.image.replace('.jpg', '-sm.jpg')} 800w, ${slide.image} 1600w`} sizes={HERO_SIZES} alt={slide.alt} width={1600} height={640}
                loading={slideIndex === 0 ? 'eager' : 'lazy'} fetchPriority={slideIndex === 0 ? 'high' : 'auto'} decoding="async" />
           <div className="hero__caption">
             <h2>{slide.title}</h2>
