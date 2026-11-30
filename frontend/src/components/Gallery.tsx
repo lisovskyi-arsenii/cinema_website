@@ -32,7 +32,9 @@ export function Gallery() {
         {GALLERY_PHOTOS.map((photo) => (
           <li key={photo.id}>
             <button type="button" className="gallery__tile" onClick={(event) => open(photo, event.currentTarget)} aria-label={`Збільшити: ${photo.alt}`}>
-              <img src={photo.thumb} alt={photo.alt} width={300} height={300} loading="lazy" decoding="async" />
+              {/* the smaller file covers a 300px tile on a standard screen */}
+              <img src={photo.thumb} srcSet={`${photo.thumb.replace('-thumb', '-small')} 1x, ${photo.thumb} 2x`} alt={photo.alt}
+                   width={300} height={300} loading="lazy" decoding="async" />
             </button>
           </li>
         ))}
