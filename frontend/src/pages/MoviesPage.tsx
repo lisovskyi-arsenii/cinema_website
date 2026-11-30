@@ -1,4 +1,3 @@
-import { useSearchParams } from 'react-router'
 import { ErrorState } from '../components/ErrorState'
 import { MovieGridSkeleton } from '../components/Skeleton'
 import { MovieCard } from '../components/MovieCard'
@@ -8,7 +7,7 @@ import { MovieFilters } from '../features/movies/MovieFilters'
 import { useMovieList } from '../features/movies/useMovieList'
 import { useMovies } from '../hooks/useCatalog'
 import { usePageTitle } from '../hooks/usePageTitle'
-import { useState, type ReactNode } from 'react'
+import type { ReactNode } from 'react'
 
 export default function MoviesPage() {
   usePageTitle('Афіша')
@@ -37,24 +36,17 @@ function CatalogueFrame({ filters, children }: Readonly<{ filters: ReactNode; ch
 }
 
 function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovieList>[0] }>) {
-  const [, setParams] = useSearchParams()
-  const [resetCount, setResetCount] = useState(0)
-  const { filters, genres, items, total, pageCount, update } = useMovieList(movies)
-
-  function resetFilters() {
-    setParams({}, { replace: true })
-    setResetCount((count) => count + 1)
-  }
+  const { filters, genres, items, total, pageCount, update, reset } = useMovieList(movies)
 
   return (
     <CatalogueFrame
-      filters={<MovieFilters key={resetCount} filters={filters} genres={genres} onChange={update} onReset={resetFilters} />}
+      filters={<MovieFilters filters={filters} genres={genres} onChange={update} onReset={reset} />}
     >
       <p className="muted" aria-live="polite">{total} {total === 1 ? 'фільм' : 'фільмів'}</p>
 
       {items.length === 0 ? (
         <StatusScreen compact title="За вашим запитом нічого не знайдено." image="/images/gallery/g5-thumb.jpg">
-          <button type="button" className="btn btn--secondary" onClick={resetFilters}>Скинути фільтри</button>
+          <button type="button" className="btn btn--secondary" onClick={reset}>Скинути фільтри</button>
         </StatusScreen>
       ) : (
         <div className="movie-grid">

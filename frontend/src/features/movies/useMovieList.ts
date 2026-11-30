@@ -1,5 +1,7 @@
+import { startTransition } from 'react'
 import { useSearchParams } from 'react-router'
 import type { AgeRating, Movie, MovieStatus } from '../../types/api'
+import { useSearchQuery } from './useSearchQuery'
 
 export const PAGE_SIZE = 10
 
@@ -55,9 +57,14 @@ function applyFilters(movies: Movie[], filters: MovieFilters): Movie[] {
     .toSorted(COMPARATORS[filters.sort])
 }
 
+type FilterChanges = Partial<Record<'q' | 'genre' | 'age' | 'status' | 'rating' | 'sort' | 'page', string>>
+
 export function useMovieList(movies: Movie[]) {
   const [params, setParams] = useSearchParams()
-  const filters = parseFilters(params)
+  const address = parseFilters(params)
+  const search = useSearchQuery(address.query, (q) => write({ q }))
+  // a new query starts from the first page, even before the address says so
+  const filters = { ...address, query: search.query, page: search.isWaiting ? 1 : address.page }
 
   const genres = [...new Set(movies.flatMap((movie) => movie.genres))].sort((a, b) => a.localeCompare(b, 'uk'))
   const filtered = applyFilters(movies, filters)
@@ -66,7 +73,7 @@ export function useMovieList(movies: Movie[]) {
   const page = Math.min(filters.page, pageCount)
   const items = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
 
-  function update(changes: Partial<Record<'q' | 'genre' | 'age' | 'status' | 'rating' | 'sort' | 'page', string>>) {
+  function write(changes: FilterChanges) {
     setParams((current) => {
       const next = new URLSearchParams(current)
       for (const [key, value] of Object.entries(changes)) {
@@ -79,5 +86,25 @@ export function useMovieList(movies: Movie[]) {
     }, { replace: true })
   }
 
-  return { filters: { ...filters, page }, genres, items, total: filtered.length, pageCount, update }
+  function update(changes: FilterChanges) {
+    if (changes.q !== undefined) {
+      search.type(changes.q)
+      return
+    }
+    // a query still waiting for the address goes there together with this change
+    const waiting: FilterChanges = search.isWaiting ? { q: search.query } : {}
+    startTransition(() => {
+      search.discard()
+      write({ ...waiting, ...changes })
+    })
+  }
+
+  function reset() {
+    startTransition(() => {
+      search.discard()
+      setParams({}, { replace: true })
+    })
+  }
+
+  return { filters: { ...filters, page }, genres, items, total: filtered.length, pageCount, update, reset }
 }
