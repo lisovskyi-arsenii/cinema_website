@@ -22,10 +22,9 @@ interface MovieRowProps {
   movies: Movie[]
   className: string
   sizes: string
-  prioritizeFirst?: boolean
 }
 
-function MovieRow({ title, to, movies, className, sizes, prioritizeFirst = false }: Readonly<MovieRowProps>) {
+function MovieRow({ title, to, movies, className, sizes }: Readonly<MovieRowProps>) {
   return (
     <section className={className} aria-label={title}>
       <header className="section-head">
@@ -33,7 +32,7 @@ function MovieRow({ title, to, movies, className, sizes, prioritizeFirst = false
         <Link to={to}>Усі →</Link>
       </header>
       <div className="movie-grid">
-        {movies.map((movie, index) => <MovieCard key={movie.id} movie={movie} sizes={sizes} priority={prioritizeFirst && index < 3} />)}
+        {movies.map((movie) => <MovieCard key={movie.id} movie={movie} sizes={sizes} />)}
       </div>
     </section>
   )
@@ -58,7 +57,7 @@ export default function HomePage() {
       {error && <ErrorState error={error} onRetry={() => void refetch()} />}
       {movies && (
         <div className="home-showcase">
-          <MovieRow className="home-showcase__now" title="Зараз у кіно" to="/movies?status=NOW" movies={now} sizes={NOW_SIZES} prioritizeFirst />
+          <MovieRow className="home-showcase__now" title="Зараз у кіно" to="/movies?status=NOW" movies={now} sizes={NOW_SIZES} />
           {soon.length > 0 && <MovieRow className="home-showcase__soon" title="Скоро" to="/movies?status=SOON" movies={soon} sizes={SOON_SIZES} />}
         </div>
       )}
