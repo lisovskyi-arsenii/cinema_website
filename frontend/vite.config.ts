@@ -1,5 +1,4 @@
-import react, { reactCompilerPreset } from '@vitejs/plugin-react'
-import babel from '@rolldown/plugin-babel'
+import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 const BACKEND_URL = process.env.BACKEND_URL ?? 'http://localhost:8080'
@@ -11,10 +10,8 @@ const proxy = {
 }
 
 export default defineConfig({
-  plugins: [
-    react(),
-    babel({ presets: [reactCompilerPreset()] })
-  ],
+  // JSX, TypeScript and React Compiler all run natively (Oxc, written in Rust), without Babel
+  plugins: [react({ compiler: true })],
   server: { proxy },
   preview: { proxy },
 })
