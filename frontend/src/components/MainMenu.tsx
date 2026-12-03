@@ -6,14 +6,19 @@ import { preloadRoute } from '../app/routeLoaders'
 export function MainMenu() {
   const [openItem, setOpenItem] = useState<string | null>(null)
   const [mobileOpen, setMobileOpen] = useState(false)
-  
+
   const navRef = useRef<HTMLElement>(null)
+
+  function closeMenus() {
+    setOpenItem(null)
+    setMobileOpen(false)
+  }
 
   useEffect(() => {
     function onPointerDown(event: PointerEvent) {
-      if (!navRef.current?.contains(event.target as Node)) {
-        setOpenItem(null)
-        setMobileOpen(false)
+      const target = event.target
+      if (target instanceof Node && !navRef.current?.contains(target)) {
+        closeMenus()
       }
     }
 
@@ -26,8 +31,7 @@ export function MainMenu() {
         activeSub.querySelector('a')?.focus()
       }
 
-      setOpenItem(null)
-      setMobileOpen(false)
+      closeMenus()
     }
 
     document.addEventListener('pointerdown', onPointerDown)
@@ -38,11 +42,6 @@ export function MainMenu() {
       document.removeEventListener('keydown', onKeyDown)
     }
   }, [])
-
-  function closeMenus() {
-    setOpenItem(null)
-    setMobileOpen(false)
-  }
 
   function renderLink(item: MenuItem, isRoot = false) {
     const to = item.to ?? '/'
