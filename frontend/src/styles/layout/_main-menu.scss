@@ -87,14 +87,8 @@
     }
   }
 
-  &__item.has-sub:hover > &__sub,
-  &__item.has-sub:focus-within > &__sub,
   &__item.is-open > &__sub {
     display: block;
-  }
-
-  &__item.has-sub.is-dismissed > &__sub {
-    display: none;
   }
 }
 
@@ -137,15 +131,6 @@
       flex-basis: 100%;
       border: 0;
       box-shadow: none;
-    }
-
-    &__item.has-sub:hover > &__sub,
-    &__item.has-sub:focus-within > &__sub {
-      display: none;
-    }
-
-    &__item.has-sub.is-open > &__sub {
-      display: block;
     }
   }
 }
