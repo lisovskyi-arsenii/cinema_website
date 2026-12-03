@@ -28,7 +28,7 @@ function NoTickets() {
 }
 
 export function MyBookings({ tickets }: Readonly<{ tickets: Ticket[] }>) {
-  // read once: rendering must not depend on a clock that changes between renders
+  // read once - rendering must not depend on a clock that changes between renders
   const [now] = useState(() => Date.now())
 
   if (tickets.length === 0) {

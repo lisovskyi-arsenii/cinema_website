@@ -9,7 +9,7 @@ const SUGGESTIONS = 5
 
 export default function NotFoundPage() {
   usePageTitle('Сторінку не знайдено')
-  // a bonus on this page: without the films it still works, so errors are not shown
+
   const { data: movies } = useMovies()
   const suggestions = topNowShowing(movies ?? [], SUGGESTIONS)
 

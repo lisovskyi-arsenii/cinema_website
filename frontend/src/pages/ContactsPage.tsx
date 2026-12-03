@@ -7,6 +7,7 @@ const CinemaMap = lazy(() => import('../features/contacts/CinemaMap'))
 
 export default function ContactsPage() {
   usePageTitle('Контакти')
+  
   return (
     <div className="contacts-page">
       <h1>Контакти</h1>

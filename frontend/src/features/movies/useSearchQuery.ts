@@ -2,12 +2,9 @@ import { startTransition, useEffect, useRef, useState } from 'react'
 
 const ADDRESS_DELAY_MS = 300
 
-/**
- * The search text answers every keystroke at once, but the address is rewritten only after a pause:
- * browsers limit how often history may change (Chrome stops after about 200 changes in 10 seconds).
- */
 export function useSearchQuery(addressQuery: string, writeToAddress: (query: string) => void) {
   // null: nothing is waiting, the address holds the query
+  // so whatever is currently in the URL (?q=...), it will be shown
   const [typed, setTyped] = useState<string | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
 
@@ -16,8 +13,9 @@ export function useSearchQuery(addressQuery: string, writeToAddress: (query: str
   function type(next: string) {
     setTyped(next)
     clearTimeout(timer.current)
+
     timer.current = setTimeout(() => {
-      // one transition, so the address takes over exactly when the typed text is dropped
+      // one transition, so the address takes over when the typed text is dropped
       startTransition(() => {
         writeToAddress(next)
         setTyped(null)

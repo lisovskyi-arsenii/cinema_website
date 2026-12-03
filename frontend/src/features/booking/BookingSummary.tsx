@@ -3,7 +3,7 @@ import type { Seat } from '../../types/api'
 
 interface BookingSummaryProps {
   seats: Seat[]
-  /** Price of one ticket; the server computes the amount actually charged. */
+  /** Price of one ticket, the server computes the amount actually charged. */
   ticketPrice: number
 }
 

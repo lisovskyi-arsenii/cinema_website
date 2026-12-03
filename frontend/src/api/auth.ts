@@ -14,9 +14,7 @@ export const authApi = {
   },
 
   login: (request: LoginRequest) => http.post<User>('/api/v1/auth/login', request),
-
   register: (request: RegisterRequest) => http.post<User>('/api/v1/auth/register', request),
-
   logout: () => http.post<void>('/api/v1/auth/logout'),
 }
 

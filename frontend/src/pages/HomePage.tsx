@@ -40,6 +40,7 @@ function MovieRow({ title, to, movies, className, sizes }: Readonly<MovieRowProp
 
 export default function HomePage() {
   usePageTitle()
+
   const { data: movies, isPending, error, refetch } = useMovies()
 
   const now = topNowShowing(movies ?? [], NOW_LIMIT)
@@ -48,7 +49,6 @@ export default function HomePage() {
   return (
     <div className="stack stack--large">
       <HeroSlider />
-      {/* the skeleton uses the same grid as the content, so nothing jumps when it arrives */}
       {isPending && (
         <div className="home-showcase">
           <div className="home-showcase__now"><MovieGridSkeleton count={NOW_LIMIT} /></div>

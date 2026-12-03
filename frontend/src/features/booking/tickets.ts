@@ -1,6 +1,5 @@
 import type { Booking, Movie, Screening } from '../../types/api'
 
-/** A booking joined with what it was bought for; the last two are missing if they failed to load. */
 export interface Ticket {
   booking: Booking
   screening?: Screening

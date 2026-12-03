@@ -24,7 +24,6 @@ export function TicketCard({ ticket, past = false }: Readonly<{ ticket: Ticket; 
         <small>Придбано {formatDateTime(booking.createdAt)}</small>
       </div>
 
-      {/* the tear-off part of a paper ticket */}
       <div className="ticket__stub">
         {screening && (
           <time className="ticket__date" dateTime={screening.startTime}>

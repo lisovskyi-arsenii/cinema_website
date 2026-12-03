@@ -7,12 +7,14 @@ interface ShareButtonsProps {
 
 export function ShareButtons({ title, url = globalThis.location.href }: Readonly<ShareButtonsProps>) {
   const [copied, setCopied] = useState(false)
+  
   const encodedUrl = encodeURIComponent(url)
   const encodedTitle = encodeURIComponent(title)
 
   async function copyLink() {
     try {
       await navigator.clipboard.writeText(url)
+
       setCopied(true)
       setTimeout(() => setCopied(false), 2000)
     } catch {

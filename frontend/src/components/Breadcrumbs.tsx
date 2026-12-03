@@ -12,6 +12,7 @@ function MovieCrumb({ id }: Readonly<{ id: number }>) {
 function crumbLabel(segments: string[], index: number) {
   const segment = segments[index]
   const previous = segments[index - 1]
+  
   const isId = /^\d+$/.test(segment)
   if (previous === 'movies' && isId) return <MovieCrumb id={Number(segment)} />
 

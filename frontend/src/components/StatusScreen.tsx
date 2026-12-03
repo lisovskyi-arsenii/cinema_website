@@ -3,12 +3,9 @@ import type { ReactNode } from 'react'
 interface StatusScreenProps {
   title: string
   image: string
-  /** Short mark above the title, such as an error number. */
   code?: string
   headingLevel?: 1 | 2
-  /** A block inside a page; without it the screen stands for the whole page. */
   compact?: boolean
-  /** Announce the message to screen readers at once. */
   alert?: boolean
   children?: ReactNode
 }

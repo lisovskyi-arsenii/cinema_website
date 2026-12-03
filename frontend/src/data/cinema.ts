@@ -7,7 +7,6 @@ export const CINEMA = {
   coordinates: [50.4474, 30.5226] as [number, number],
 }
 
-/** `sizes` of the slider images. index.html preloads the first one and must use the same value. */
 export const HERO_SIZES = '100vw'
 
 export const ABOUT_SECTIONS = [

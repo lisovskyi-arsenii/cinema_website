@@ -8,6 +8,7 @@ const photoById = new Map(GALLERY_PHOTOS.map((photo) => [photo.id, photo]))
 export default function AboutPage() {
   usePageTitle('Про нас')
   useScrollToHash()
+  
   return (
     <div className="stack">
       <h1>Про нас</h1>

@@ -14,7 +14,7 @@ export function LoginForm() {
   const login = useLogin()
   const navigate = useNavigate()
   const [params] = useSearchParams()
-  
+
   const oauthError = oauthErrorMessage(params.get('error'))
 
   function handleSubmit(event: SubmitEvent<HTMLFormElement>) {

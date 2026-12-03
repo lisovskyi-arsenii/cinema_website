@@ -17,10 +17,13 @@ import { formatMoney } from '../utils/format'
 
 export default function BookingPage() {
   const screeningId = Number(useParams().screeningId)
+
   const seatMap = useSeatMap(screeningId)
   const screening = useScreening(screeningId)
   const movie = useMovie(screening.data?.movieId ?? Number.NaN)
+  
   usePageTitle(movie.data ? `Бронювання: ${movie.data.title}` : 'Бронювання')
+  
   const createBooking = useCreateBooking()
 
   const [selected, setSelected] = useState<Seat[]>([])

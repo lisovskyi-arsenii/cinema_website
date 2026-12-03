@@ -25,6 +25,7 @@ export function UserMenu() {
   if (isPending) {
     return null
   }
+
   if (!user) {
     return (
       <div className="user-menu">
@@ -33,5 +34,6 @@ export function UserMenu() {
       </div>
     )
   }
+  
   return <SignedInMenu user={user} />
 }

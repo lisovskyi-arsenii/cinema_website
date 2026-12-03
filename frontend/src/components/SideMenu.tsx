@@ -6,7 +6,6 @@ function MenuLevel({ items, level }: Readonly<{ items: MenuItem[]; level: number
     <ul className="side-menu__list">
       {items.map((item) => (
         <li key={item.label}>
-
           <Link to={item.to ?? '#'} className="side-menu__link" style={{ '--level': level } as React.CSSProperties}>
             {item.label}
           </Link>

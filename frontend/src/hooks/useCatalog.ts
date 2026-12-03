@@ -27,6 +27,7 @@ export const useReviews = (movieId: number) =>
 
 export function useCreateReview(movieId: number) {
   const queryClient = useQueryClient()
+
   return useMutation({
     mutationFn: (request: CreateReviewRequest) => catalogApi.createReview(movieId, request),
     onSuccess: () => {

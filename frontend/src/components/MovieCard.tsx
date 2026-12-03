@@ -10,7 +10,6 @@ interface MovieCardProps {
   movie: Movie
   priority?: boolean
   headingLevel?: 2 | 3
-  /** Rendered poster width; pass it when the card sits in a grid unlike the catalogue one. */
   sizes?: string
 }
 

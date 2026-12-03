@@ -37,11 +37,15 @@ function MovieSchedule({ movieId }: Readonly<{ movieId: number }>) {
 export default function MovieDetailsPage() {
   const movieId = Number(useParams().movieId)
   const { data: movie, isPending, error, refetch } = useMovie(movieId)
+
   usePageTitle(movie?.title)
 
   if (!Number.isInteger(movieId)) return <NotFoundPage />
+
   if (isPending) return <DetailsSkeleton />
+  
   if (error instanceof ApiError && error.status === 404) return <NotFoundPage />
+  
   if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
 
   return (

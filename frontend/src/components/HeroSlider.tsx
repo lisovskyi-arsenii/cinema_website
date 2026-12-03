@@ -9,20 +9,23 @@ const PRELOAD_AFTER_MS = 4000
 export function HeroSlider() {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
-  
-  const reducedMotion = useReducedMotion()
 
+  const reducedMotion = useReducedMotion()
+  
   const [loaded, setLoaded] = useState<ReadonlySet<number>>(() => new Set([0]))
+  
   const upcoming = (index + 1) % HERO_SLIDES.length
 
   useEffect(() => {
     if (paused || reducedMotion) return
     const timer = setInterval(() => setIndex((current) => (current + 1) % HERO_SLIDES.length), AUTOPLAY_MS)
+
     return () => clearInterval(timer)
   }, [paused, reducedMotion])
 
   useEffect(() => {
     const timer = setTimeout(() => setLoaded((current) => new Set(current).add(upcoming)), PRELOAD_AFTER_MS)
+
     return () => clearTimeout(timer)
   }, [upcoming])
 

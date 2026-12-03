@@ -15,7 +15,7 @@ export function RegisterForm() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
-  
+
   const passwordsMatch = password === confirmPassword
   const register = useRegister()
   const navigate = useNavigate()
@@ -29,6 +29,7 @@ export function RegisterForm() {
   }
 
   const fieldErrors = register.error instanceof ApiError ? register.error.fieldErrors : {}
+
   const nameError = fieldErrorMessage(fieldErrors.name)
   const emailError = fieldErrorMessage(fieldErrors.email)
   const passwordError = fieldErrorMessage(fieldErrors.password)

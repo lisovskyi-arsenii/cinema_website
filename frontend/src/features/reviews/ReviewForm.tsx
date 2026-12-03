@@ -11,14 +11,17 @@ const RATINGS = Array.from({ length: 10 }, (_, index) => index + 1)
 
 export function ReviewForm({ movieId }: Readonly<{ movieId: number }>) {
   const { data: user } = useCurrentUser()
+
   const [rating, setRating] = useState(8)
   const [text, setText] = useState('')
+  
   const createReview = useCreateReview(movieId)
 
   if (!user) {
     const returnTo = `/movies/${movieId}`
     return <p><Link to={`/login?from=${encodeURIComponent(returnTo)}`}>Увійдіть</Link>, щоб залишити відгук.</p>
   }
+  
   if (createReview.isSuccess) {
     return <p className="banner banner--success">Дякуємо за відгук!</p>
   }

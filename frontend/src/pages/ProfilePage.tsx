@@ -9,8 +9,10 @@ import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function ProfilePage() {
   usePageTitle('Мій кабінет')
+
   const { data: user } = useCurrentUser()
   const { tickets, isPending, error, refetch } = useTickets()
+  
   if (!user) {
     return null
   }

@@ -17,10 +17,12 @@ const icon = L.icon({
 
 function WheelZoomOnClick() {
   const map = useMap()
+
   useMapEvents({
     click: () => map.scrollWheelZoom.enable(),
     mouseout: () => map.scrollWheelZoom.disable(),
   })
+  
   return null
 }
 

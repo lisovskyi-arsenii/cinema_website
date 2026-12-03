@@ -35,6 +35,7 @@ export interface MovieFilters {
 
 function parseFilters(params: URLSearchParams): MovieFilters {
   const sort = params.get('sort') as SortKey | null
+
   return {
     query: params.get('q') ?? '',
     genre: params.get('genre') ?? '',
@@ -48,6 +49,7 @@ function parseFilters(params: URLSearchParams): MovieFilters {
 
 function applyFilters(movies: Movie[], filters: MovieFilters): Movie[] {
   const query = filters.query.trim().toLocaleLowerCase('uk')
+
   return movies
     .filter((movie) => !query || movie.title.toLocaleLowerCase('uk').includes(query))
     .filter((movie) => !filters.genre || movie.genres.includes(filters.genre))
@@ -71,6 +73,7 @@ export function useMovieList(movies: Movie[]) {
 
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
   const page = Math.min(filters.page, pageCount)
+
   const items = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
 
   function write(changes: FilterChanges) {

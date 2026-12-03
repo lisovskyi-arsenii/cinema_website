@@ -71,6 +71,7 @@ export function fieldErrorMessage(rawMessage: string | undefined): string | unde
   if (/blank|empty|null/i.test(rawMessage)) {
     return 'Це поле обовʼязкове'
   }
+
   if (/email/i.test(rawMessage)) {
     return 'Введіть коректну електронну пошту'
   }
@@ -81,6 +82,7 @@ export function fieldErrorMessage(rawMessage: string | undefined): string | unde
     if (min === '1') {
       return `Довжина не має перевищувати ${max} символів`
     }
+
     return `Довжина має бути від ${min} до ${max} символів`
   }
 

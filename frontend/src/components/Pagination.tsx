@@ -9,6 +9,7 @@ type PageEntry = number | `gap-before-${number}`
 function visiblePages(page: number, pageCount: number): PageEntry[] {
   const wanted = new Set([1, pageCount, page - 1, page, page + 1])
   const sorted = [...wanted].filter((n) => n >= 1 && n <= pageCount).sort((a, b) => a - b)
+
   return sorted.flatMap((n, index): PageEntry[] =>
     index > 0 && n - sorted[index - 1] > 1 ? [`gap-before-${n}`, n] : [n],
   )
@@ -18,6 +19,7 @@ export function Pagination({ page, pageCount, onChange }: Readonly<PaginationPro
   if (pageCount <= 1) {
     return null
   }
+
   return (
     <nav className="pagination" aria-label="Сторінки">
       <button type="button" className="btn btn--secondary" disabled={page === 1} onClick={() => onChange(page - 1)}>

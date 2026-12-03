@@ -14,11 +14,11 @@ export const catalogApi = {
     const query = new URLSearchParams()
     if (params.movieId !== undefined) query.set('movieId', String(params.movieId))
     if (params.date) query.set('date', params.date)
-    
+
     const suffix = query.size > 0 ? `?${query}` : ''
     return http.get<Screening[]>(`/api/v1/screenings${suffix}`)
   },
-  
+
   reviews: (movieId: number) => http.get<Review[]>(`/api/v1/movies/${movieId}/reviews`),
   
   createReview: (movieId: number, request: CreateReviewRequest) =>

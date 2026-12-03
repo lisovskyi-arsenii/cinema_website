@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
 
-/** Frame of the sign-in and registration pages: on desktop a photo fills the space beside the form. */
 export function AuthLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <div className="auth">

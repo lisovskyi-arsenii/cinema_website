@@ -7,7 +7,9 @@ export function ReviewList({ movieId }: Readonly<{ movieId: number }>) {
   const { data: reviews, isPending, error, refetch } = useReviews(movieId)
 
   if (isPending) return <Loader />
+
   if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
+  
   if (reviews.length === 0) return <p>Відгуків поки немає. Станьте першим!</p>
 
   return (

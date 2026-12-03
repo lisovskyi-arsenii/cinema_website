@@ -7,12 +7,14 @@ import { usePageTitle } from '../hooks/usePageTitle'
 
 export default function LoginPage() {
   usePageTitle('Вхід')
+
   const { data: user } = useCurrentUser()
   const [params] = useSearchParams()
 
   if (user) {
     return <Navigate to={safeRedirectPath(params.get('from'))} replace />
   }
+  
   return (
     <AuthLayout>
       <LoginForm />

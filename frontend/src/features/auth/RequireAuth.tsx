@@ -18,6 +18,6 @@ export function RequireAuth() {
   if (!user) {
     return <Navigate to={`/login?from=${encodeURIComponent(location.pathname + location.search)}`} replace />
   }
-  
+
   return <Outlet />
 }
