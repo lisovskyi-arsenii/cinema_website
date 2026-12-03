@@ -2,6 +2,8 @@
 
 .hero {
   position: relative;
+  // without a set width, `min-height` is carried over by the ratio and stretches the slider past a narrow window
+  width: 100%;
   overflow: hidden;
   border-radius: $radius * 1.5;
   background: $color-surface;
