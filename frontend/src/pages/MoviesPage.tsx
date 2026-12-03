@@ -7,6 +7,7 @@ import { MovieFilters } from '../features/movies/MovieFilters'
 import { useMovieList } from '../features/movies/useMovieList'
 import { useMovies } from '../hooks/useCatalog'
 import { usePageTitle } from '../hooks/usePageTitle'
+import { formatMovieCount } from '../utils/format'
 import type { ReactNode } from 'react'
 
 export default function MoviesPage() {
@@ -14,14 +15,15 @@ export default function MoviesPage() {
   const { data: movies, isPending, error, refetch } = useMovies()
 
   if (isPending) {
-    // same frame as the loaded page, so nothing moves when the movies arrive
     return (
       <CatalogueFrame filters={<div className="filters skeleton" aria-hidden />}>
         <MovieGridSkeleton />
       </CatalogueFrame>
     )
   }
+
   if (error) return <ErrorState error={error} onRetry={() => void refetch()} />
+  
   return <MovieCatalogue movies={movies} />
 }
 
@@ -42,7 +44,7 @@ function MovieCatalogue({ movies }: Readonly<{ movies: Parameters<typeof useMovi
     <CatalogueFrame
       filters={<MovieFilters filters={filters} genres={genres} onChange={update} onReset={reset} />}
     >
-      <p className="muted" aria-live="polite">{total} {total === 1 ? 'фільм' : 'фільмів'}</p>
+      <p className="muted" aria-live="polite">{formatMovieCount(total)}</p>
 
       {items.length === 0 ? (
         <StatusScreen compact title="За вашим запитом нічого не знайдено." image="/images/gallery/g5-thumb.jpg">
