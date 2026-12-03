@@ -52,6 +52,8 @@
   }
 
   &__content {
+    // named explicitly: the home page has no breadcrumbs, and the content must still take the stretching row
+    grid-row: 3;
     overflow-x: hidden;
     overflow-y: auto;
     min-width: 0;
