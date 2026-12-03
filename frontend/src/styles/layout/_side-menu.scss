@@ -42,8 +42,22 @@ $side-indent: 1rem;
     }
   }
 
+  // narrow screens: the sections stand side by side and the whole menu is visible without a scroll of its own
   @include below($breakpoint-tablet) {
     position: static;
-    max-height: 14rem;
+    max-height: none;
+    overflow-y: visible;
+
+    > .side-menu__list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+      align-items: start;
+    }
+
+    .side-menu__link {
+      padding-block: 0.4rem;
+      padding-right: 0.5rem;
+      padding-left: calc(0.75rem + var(--level, 0) * #{$side-indent});
+    }
   }
 }
