@@ -14,7 +14,7 @@ export function SeatMap({ seatMap, selected, onToggle }: Readonly<SeatMapProps>)
     <fieldset className="seat-map">
       <legend className="visually-hidden">Схема залу</legend>
       <div className="seat-map__screen">Екран</div>
-      <div className="seat-map__scroll">
+      <div className="seat-map__rows">
         {Array.from({ length: seatMap.rows }, (_, rowIndex) => {
           const row = rowIndex + 1
           return (

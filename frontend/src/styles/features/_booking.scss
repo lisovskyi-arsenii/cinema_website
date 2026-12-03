@@ -58,25 +58,39 @@
     border-radius: 50% 50% 0 0 / 12px 12px 0 0;
   }
 
-  &__scroll {
+  &__rows {
     display: grid;
+    // without it the column grows to the widest row, and the seats are cut off instead of shrinking
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.4rem;
-    overflow-x: auto;
     padding-bottom: 0.5rem;
   }
 
+  // seats keep their size while there is room and shrink together on narrow screens, so a row never scrolls
   &__row {
     display: flex;
     align-items: center;
-    gap: 0.4rem;
-    width: max-content;
-    margin: 0 auto;
+    justify-content: center;
+    gap: clamp(2px, 0.8vw, 0.4rem);
+
+    .seat {
+      min-width: 0;
+      height: auto;
+      aspect-ratio: 1;
+      font-size: clamp(0.5rem, 2.4vw, 0.8rem);
+    }
   }
 
   &__label {
+    flex: none;
     width: 1.5rem;
     text-align: center;
     color: $color-muted;
+
+    @include below($breakpoint-phone) {
+      width: 1rem;
+      font-size: 0.8rem;
+    }
   }
 }
 

@@ -8,20 +8,20 @@
   }
 }
 
+// the days wrap onto as many rows as the window needs: nothing is scrolled sideways
 .date-tabs {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
   gap: 0.4rem;
-  padding-bottom: 0.4rem;
-  overflow-x: auto;
 
   &__tab {
-    flex: none;
-    padding: 0.5rem 0.9rem;
+    padding: 0.5rem 0.4rem;
     border: 1px solid $color-border;
     border-radius: 999px;
     background: transparent;
     color: $color-text;
     font: inherit;
+    font-size: 0.9rem;
     cursor: pointer;
 
     &.is-selected {
