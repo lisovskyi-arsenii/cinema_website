@@ -1,8 +1,11 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { MainMenu } from '../components/MainMenu'
+
+// a focused link preloads its page: that import would still be running when the test environment is torn down
+vi.mock('../app/routeLoaders', () => ({ preloadRoute: () => {} }))
 
 beforeEach(() => {
   render(
