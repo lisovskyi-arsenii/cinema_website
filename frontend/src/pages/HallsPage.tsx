@@ -6,8 +6,10 @@ import { useScrollToHash } from '../hooks/useScrollToHash'
 
 export default function HallsPage() {
   usePageTitle('Зали')
-  useScrollToHash()
+
   const { data: halls, isPending, error, refetch } = useHalls()
+  
+  useScrollToHash(!isPending)
 
   return (
     <div className="stack">

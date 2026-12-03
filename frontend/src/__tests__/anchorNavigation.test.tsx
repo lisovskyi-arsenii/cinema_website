@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { cleanup, render } from '@testing-library/react'
+import { cleanup, render, waitFor } from '@testing-library/react'
 import { MemoryRouter } from 'react-router'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import AboutPage from '../pages/AboutPage'
@@ -36,6 +36,18 @@ describe('side menu links to a section', () => {
     )
 
     expect(scrolledTo).toEqual([section])
+  })
+
+  it('scrolls again once the halls above the section have loaded', async () => {
+    render(
+      <QueryClientProvider client={new QueryClient()}>
+        <MemoryRouter initialEntries={['/cinema/halls#family']}>
+          <HallsPage />
+        </MemoryRouter>
+      </QueryClientProvider>,
+    )
+
+    await waitFor(() => expect(scrolledTo).toEqual(['family', 'family']))
   })
 
   it('does not scroll when the address names no section', () => {
