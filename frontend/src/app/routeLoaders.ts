@@ -1,5 +1,5 @@
 export const routeLoaders = {
-  home: () => import('../pages/HomePage'),
+  home: () => Promise.resolve(),
   
   movies: () => import('../pages/MoviesPage'),
   
