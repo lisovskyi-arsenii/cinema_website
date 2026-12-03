@@ -26,7 +26,9 @@ export function groupByDay<T extends { startTime: string }>(items: T[]): [string
   const groups = new Map<string, T[]>()
   for (const item of items) {
     const key = dayKey(item.startTime)
-    groups.set(key, [...(groups.get(key) ?? []), item])
+    const group = groups.get(key)
+    if (group) group.push(item)
+    else groups.set(key, [item])
   }
   return [...groups.entries()]
 }

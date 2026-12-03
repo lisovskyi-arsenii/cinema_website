@@ -14,16 +14,26 @@ const DAYS_SHOWN = 14
 
 function groupByMovie(screenings: Screening[]) {
   const groups = new Map<number, Screening[]>()
+
   for (const screening of screenings) {
-    groups.set(screening.movieId, [...(groups.get(screening.movieId) ?? []), screening])
+    const group = groups.get(screening.movieId)
+
+    if (group) {
+      group.push(screening)
+    } else {
+      groups.set(screening.movieId, [screening])
+    }
   }
+
   return [...groups.entries()]
 }
 
 export default function SchedulePage() {
   usePageTitle('Розклад')
+  
   const days = upcomingDays(DAYS_SHOWN)
   const [params, setParams] = useSearchParams()
+
   const requested = params.get('date')
   const selected = requested && days.includes(requested) ? requested : dayKey(new Date())
 
